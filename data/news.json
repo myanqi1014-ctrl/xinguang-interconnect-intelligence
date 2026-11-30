@@ -58,6 +58,126 @@
     "translation_status": "ready"
   },
   {
+    "id": "bd350760a0a71511",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "url": "https://www.c114.com.cn/news/16/a1321906.html",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "summary": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可,C114讯 11月30日消息（水易）近日，光迅科技公告称，公司境外控股子公司Almae Techno",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-11-30T14:51:47.284230+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "translation_status": "ready"
+  },
+  {
+    "id": "cdd5f71b0ec75344",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "1.5亿，开勒股份买一张光通信行业的入场券",
+    "url": "https://fiber.ofweek.com/2026-11/ART-8100-2100-30714297.html",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-11-30T14:51:49.341176+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "1.5亿，开勒股份买一张光通信行业的入场券",
+    "translation_status": "ready"
+  },
+  {
+    "id": "e0b32b4a28605f3c",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "成交603亿！光模块霸榜，A股这波狂欢到底谁在买单？",
+    "url": "https://fiber.ofweek.com/2026-11/ART-210001-12001-30714266.html",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-11-30T14:51:50.185870+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "成交603亿！光模块霸榜，A股这波狂欢到底谁在买单？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "733fcb85c1c8824f",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "CPO：光通信的“拆骨重组”，和一场从0.05%开始的渗透丨黄金眼",
+    "url": "https://fiber.ofweek.com/2026-11/ART-210001-8420-30714131.html",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-11-30T14:51:52.134399+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光通信",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "CPO：光通信的“拆骨重组”，和一场从0.05%开始的渗透丨黄金眼",
+    "translation_status": "ready"
+  },
+  {
     "id": "036e947f96036bd0",
     "source_id": "tmtpost",
     "source_name": "钛媒体 / TMTPost",
@@ -5677,11 +5797,9 @@
     "source_type": "海外新闻与深度观察",
     "title": "Quantum dot lasers may unlock next era of AI optical interconnects",
     "url": "https://www.laserfocusworld.com/lasers-sources/article/55412860/veeco-instruments-inc-quantum-dot-lasers-may-unlock-next-era-of-ai-optical-interconnects",
-    "published_at": "2026-10-21T04:00:00+00:00",
-    "summary": "A misconception about quantum dot lasers (QDLs) is they’re poised to replace indium phosphide (InP) technology. But InP externally modulated lasers (EMLs) will continue serving optical networking and datacom applications, while QDLs emerge for applications that require power efficiency, thermal resilience, and integration density.",
-    "tags": [
-      "网络与交换"
-    ],
+    "published_at": "2026-10-21T00:00:00+00:00",
+    "summary": "A misconception about quantum dot lasers (QDLs) is they’re poised to replace indium phosphide (InP) technology. But InP externally modulated lasers (EMLs) will continue serving...",
+    "tags": [],
     "collected_at": "2026-11-03T08:15:35.515543+00:00",
     "company_scope": "",
     "company_segment": "",
