@@ -2382,6 +2382,37 @@
   },
   {
     "source_id": "bidcenter",
+    "title": "光模块招标公告",
+    "url": "https://www.bidcenter.com.cn/news-453113249-1.html",
+    "published_at": "2026-11-12T00:00:00+08:00",
+    "summary": "光模块公开询价，公开正文项目名称涉及中国船舶集团有限公司第七一七研究所。数量、规格、金额和截止时间未公开核实。",
+    "verification_note": "已读取采招网公开详情页，核实页面标题及正文日期2026年11月12日；日期仅精确到日，以当日零点表示。询价单位字段和原始来源地址部分遮蔽，未补全；未推断通信速率、应用场景或当前有效状态。",
+    "checked_at": "2026-11-30",
+    "id": "240dc43a7a5d0001",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-11-30T04:03:45.554396+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光模块招标公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
     "title": "黄浦区高密度高速光互连驱动芯片设计与流片服务采购公告",
     "url": "https://sh.bidcenter.com.cn/diqucontent-452902070-1.html",
     "published_at": "2026-11-11T00:00:00+08:00",
