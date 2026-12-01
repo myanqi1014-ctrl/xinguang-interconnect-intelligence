@@ -28,6 +28,340 @@
     "translation_status": "ready"
   },
   {
+    "id": "bd350760a0a71511",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "url": "https://www.c114.com.cn/news/16/a1321906.html",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "summary": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可,C114讯 11月30日消息（水易）近日，光迅科技公告称，公司境外控股子公司Almae Techno",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-11-30T14:51:47.284230+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "translation_status": "ready"
+  },
+  {
+    "id": "99f76a035843dd3f",
+    "source_id": "senko",
+    "source_name": "SENKO 扇港",
+    "source_type": "企业官方新闻中心",
+    "title": "Detachable FAU Solutions for Efficient PIC Testing",
+    "url": "https://www.senko.com/test-early-or-pay-for-it-later/",
+    "published_at": "2026-12-01T20:47:01+00:00",
+    "summary": "Can a detachable optical interface perform consistently across thousands of test cycles? SENKO’s Kazu Takano shares how SENKO, Advantest and VIAVI put CPO testability to the test. The post Detachable FAU Solutions for Efficient PIC Testing appeared first on SENKO Advanced Components, Inc. .",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-01T22:12:06.990720+00:00",
+    "company_scope": "optical",
+    "company_segment": "光器件与连接",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "testing"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "ed33d55b73e069dd",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "SK hynix Prepares PCIe 6.0 SSD Production for 2027",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16064",
+    "published_at": "2026-12-01T08:27:55+00:00",
+    "summary": "Following Samsung Electronics and Micron Technology, SK hynix is preparing to produce enterprise solid-state drives (SSDs) supporting PCI Express (PCIe) 6.0, a high-speed data transfer standard. Industry sources expect SK hynix to begin mass production in the second half of next year.According to in",
+    "tags": [
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-01T22:11:53.830522+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "PCIe"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "33ad887d8fea08db",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "LiComm to Supply Key Components for LIG D&A's Cheongwang Laser Weapon",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16025",
+    "published_at": "2026-12-01T08:27:07+00:00",
+    "summary": "LiComm, a company specializing in optical communications and laser components, said in a regulatory filing Nov. 30 that it had signed a 5.5 billion won contract with LIG Defense & Aerospace (LIG D&A) to mass-produce laser Block-I oscillators. The contract is equivalent to 31.2% of the company\\'s reve",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-01T22:11:53.831569+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "laser"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "e4f6430cf1bc95fe",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "LightCounting：到2028年，CPO/NPO市场规模将达50亿美元",
+    "url": "https://www.c114.com.cn/ftth/5472/a1321975.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "LightCounting：到2028年，CPO/NPO市场规模将达50亿美元,C114讯 12月1日消息（水易）近日，光通信行业市场研究机构LightCounting在最新的市场",
+    "tags": [
+      "NPO",
+      "CPO"
+    ],
+    "collected_at": "2026-12-01T22:11:48.586682+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 96,
+    "matched_terms": [
+      "CPO",
+      "NPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "LightCounting：到2028年，CPO/NPO市场规模将达50亿美元",
+    "translation_status": "ready"
+  },
+  {
+    "id": "a1e86cc9b8404d0f",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "500亿备货、50亿回购：光模块三剑客在赌什么？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30714541.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-01T22:11:49.455616+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "500亿备货、50亿回购：光模块三剑客在赌什么？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "e7bbdad714ce5b2d",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光模块龙头为什么持续押注自己？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30714513.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-01T22:11:50.314488+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "热点问答"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光模块龙头为什么持续押注自己？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "eb6dbe91b80e9553",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "3.2T+CPO，光通信的“终极方案”还有多远？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30714495.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-01T22:11:51.172786+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 100,
+    "matched_terms": [
+      "光通信",
+      "CPO",
+      "3.2T"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "3.2T+CPO，光通信的“终极方案”还有多远？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "081d4551644ecd75",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "Coherent：CPO 掀桌，模块厂退场，谁还能坐稳牌桌？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30714367.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-01T22:11:52.036512+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Coherent：CPO 掀桌，模块厂退场，谁还能坐稳牌桌？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "ae6262118a1de284",
+    "source_id": "openlight",
+    "source_name": "OpenLight",
+    "source_type": "企业官方新闻中心",
+    "title": "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+    "url": "https://openlightphotonics.com/newsroom/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "Collaboration Advances Wafer-Level Reliability Testing for Silicon Photonics Used in Next-Generation AI Optical Interconnects",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-01T22:12:09.476633+00:00",
+    "company_scope": "optical",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [],
+    "selection_reason": "光通信专业企业的产品、合作或经营动态",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "492aebfc98ae2eb1",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Colt Opens 800G Wavelength Service Across Three Regions",
+    "url": "https://convergedigest.com/colt-commercial-800g-wavelength-services/",
+    "published_at": "2026-11-30T21:27:00+00:00",
+    "summary": "Colt Technology Services has opened orders for 800G wavelength services on selected routes across Europe, Asia and the United States, including transatlantic subsea connections. The November 24 launch brings the standardized service forward from Colt’s 2027 roadmap and targets hyperscalers, neocloud providers, wholesale carriers and content companies that need to add capacity between sites. Colt lists the United States, United Kingdom, Japan, Singapore and Hong Kong among the markets where custo",
+    "tags": [
+      "光模块",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-01T22:11:42.008544+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "800G"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
     "source_id": "bidcenter",
     "title": "千兆光模块等询比",
     "url": "https://360982.bidcenter.com.cn/bidinfo-5-a0f73512c37219a951e7838ad8f7b931128e35c047c88f16.html",
@@ -86,37 +420,6 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "搜狐张朝阳辟谣“被出具警示函”；天孚通信拟在南昌投建新一代高速光器件研发和生产制造项目；多品牌宣布下调金饰克价；美方拟禁止中国电信运营商直接获取美国互联网电话号码资源，商务部回应；特斯拉在美推出FSDv 15；美国证券交易委员会据悉正对英伟达潜在会计问题展开调查。",
-    "translation_status": "ready"
-  },
-  {
-    "id": "bd350760a0a71511",
-    "source_id": "c114",
-    "source_name": "C114通信网 / C114",
-    "source_type": "国内行业媒体",
-    "title": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
-    "url": "https://www.c114.com.cn/news/16/a1321906.html",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "summary": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可,C114讯 11月30日消息（水易）近日，光迅科技公告称，公司境外控股子公司Almae Techno",
-    "tags": [
-      "光芯片/器件"
-    ],
-    "collected_at": "2026-11-30T14:51:47.284230+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "光芯片",
-      "InP"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
     "translation_status": "ready"
   },
   {
@@ -7118,7 +7421,7 @@
     "title": "2026-09-22 Accelink at ECOC 2026: Charting the New Future of Optical Communications in the AI Era",
     "url": "https://www.accelink.com/en/lighting_your_dreams/2102602681389441026.html",
     "published_at": "2026-09-22T00:00:00+00:00",
-    "summary": "Accelink | Lighting Your Dreams",
+    "summary": "From September 21 to 23 local time, ECOC 2026 (the European Conference on Optical Communications), Europe's largest and most influential optical…",
     "tags": [],
     "collected_at": "2026-11-20T08:18:57.236736+00:00",
     "company_scope": "optical",
@@ -7352,7 +7655,7 @@
     "title": "2026-09-18 Accelink 12.8T XPO DR Liquid-Cooling Real-World Test: See It Live at ECOC 2026",
     "url": "https://www.accelink.com/en/lighting_your_dreams/2101918999964049409.html",
     "published_at": "2026-09-18T00:00:00+00:00",
-    "summary": "Accelink | Lighting Your Dreams",
+    "summary": "How will 12.8T bandwidth be demonstrated on-site? The 12.8T XPO DR liquid-cooled optical module, on display at the Accelink booth (#1007) at ECOC 2026,…",
     "tags": [],
     "collected_at": "2026-11-20T08:18:57.400911+00:00",
     "company_scope": "optical",
@@ -8088,7 +8391,7 @@
     "title": "2026-09-04 From 3.2T to 6.4T NPO: Accelink Redefines the \"Optical Speed\" of Intelligent Computing!",
     "url": "https://www.accelink.com/en/lighting_your_dreams/2096199655745421313.html",
     "published_at": "2026-09-04T00:00:00+00:00",
-    "summary": "Accelink | Lighting Your Dreams",
+    "summary": "AI computing has gradually entered the era of ultra-large-scale GPU clusters, where massive data interaction within super-nodes has become the norm.",
     "tags": [
       "NPO"
     ],
@@ -8120,9 +8423,10 @@
     "title": "2026-09-02 Accelink's Domestic Debut at CIOE 2026: 800G L Band OSFP ZR/ZR+ Coherent Module Live Demo",
     "url": "https://www.accelink.com/en/lighting_your_dreams/2096197706081927170.html",
     "published_at": "2026-09-02T00:00:00+00:00",
-    "summary": "Accelink | Lighting Your Dreams",
+    "summary": "As AI computing clusters continue to expand, data center interconnect and metro computing scheduling traffic are experiencing explosive growth.",
     "tags": [
-      "光模块"
+      "光模块",
+      "数据中心互联"
     ],
     "collected_at": "2026-11-20T08:18:57.764728+00:00",
     "company_scope": "optical",
@@ -11994,6 +12298,67 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "车载免提通话听不清 WT2605C把AEC和ANS做进一颗芯片",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9f71a7075ea343fd",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
+    "url": "https://www.laoyaoba.com/n/1149402",
+    "published_at": "",
+    "summary": "光模块量价齐升与AI PCB供需紧张构成双重景气支撑。",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-01T22:11:56.631817+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
+    "translation_status": "ready"
+  },
+  {
+    "id": "e5693bf9cde39974",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "在手订单23亿，河北光芯片设备“小巨人”拟IPO",
+    "url": "https://www.laoyaoba.com/n/1149464",
+    "published_at": "",
+    "summary": "光芯片后道设备商圣昊光电提交IPO辅导备案，辅导券商广发证券。公司2025年营收1.45亿元、首次扭亏，截至2026年9月在手订单超23亿元、排期至2028年，2026年营收目标9亿元。其设备加代工的双轮模式，正卡在AI算力驱动光芯片扩产与后道测试设备国产替代的交汇点上。",
+    "tags": [
+      "AI算力",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-01T22:11:57.652619+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO",
     "translation_status": "ready"
   }
 ]
