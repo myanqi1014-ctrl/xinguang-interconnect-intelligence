@@ -85,8 +85,8 @@
     ],
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "用于高效 PIC 测试的可拆卸 FAU 解决方案",
+    "translation_status": "ready"
   },
   {
     "id": "ed33d55b73e069dd",
@@ -115,8 +115,8 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "SK 海力士为 2027 备货 PCIe 6.0 SSD",
+    "translation_status": "ready"
   },
   {
     "id": "33ad887d8fea08db",
@@ -145,8 +145,8 @@
     ],
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "LiComm将为LIG、D和A的Cheongwang激光武器供应关键部件",
+    "translation_status": "ready"
   },
   {
     "id": "e4f6430cf1bc95fe",
@@ -327,8 +327,8 @@
     "matched_terms": [],
     "selection_reason": "光通信专业企业的产品、合作或经营动态",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "Aehr Test Systems 收到来自 OpenLight Photonics 的首笔 FOX-XP 生产晶圆级老化订单",
+    "translation_status": "ready"
   },
   {
     "id": "492aebfc98ae2eb1",
@@ -358,8 +358,8 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "Colt 在三大区域推出 800G 波长服务",
+    "translation_status": "ready"
   },
   {
     "source_id": "bidcenter",
@@ -936,6 +936,38 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "AOI 获得 800G 和 CPO 的 $2.2B 超大规模客户承诺",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "国海证券交换机光模块采购项目询比采购",
+    "url": "https://www.bidcenter.com.cn/news-455570678-1.html",
+    "published_at": "2026-11-25T00:00:00+08:00",
+    "summary": "交换机光模块询比采购，具体需求见采购文件。公开正文列明报价截止时间为2026年12月2日10:00（北京时间）。",
+    "verification_note": "已读取采招网公开详情，核实标题、发布日期及正文报价截止时间。发布日期仅精确到日，以当日零点表示；采购人字段、规格和金额未公开核实，未补全，也未推断当前有效状态。",
+    "checked_at": "2026-12-02",
+    "deadline": "2026-12-02T10:00:00+08:00",
+    "id": "740dac900f7c5b94",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-02T04:06:22.047476+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "国海证券交换机光模块采购项目询比采购",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "询价/比选",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
     "translation_status": "ready"
   },
   {
