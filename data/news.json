@@ -59,14 +59,161 @@
     "translation_status": "ready"
   },
   {
+    "id": "c402a61808cb8555",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "2026.12.18 【预约|参会享好礼】报名无是德科技下一代通信与智算测试技术研讨会，转盘赢好礼，先到先得！",
+    "url": "https://www.eefocus.com/event/2121974.html",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "大会介绍： 当前，生成式 AI 与算力需求的爆发式增长正驱动着通信技术与计算架构迎来空前的变...",
+    "tags": [],
+    "collected_at": "2026-12-03T03:24:53.946542+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "测试"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026.12.18 【预约|参会享好礼】报名无是德科技下一代通信与智算测试技术研讨会，转盘赢好礼，先到先得！",
+    "translation_status": "ready"
+  },
+  {
+    "id": "c0d124581e4831e6",
+    "source_id": "senko",
+    "source_name": "SENKO 扇港",
+    "source_type": "企业官方新闻中心",
+    "title": "Trust the Data: Scaling CPO Testing for HVM",
+    "url": "https://www.senko.com/trust-the-data-scaling-cpo-testing-for-hvm/",
+    "published_at": "2026-12-02T16:49:46+00:00",
+    "summary": "Can a detachable optical interface perform consistently across thousands of test cycles? SENKO’s Kazu Takano shares how SENKO, Advantest and VIAVI put CPO testability to the test. The post Trust the Data: Scaling CPO Testing for HVM appeared first on SENKO Advanced Components, Inc. .",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-03T03:25:05.712294+00:00",
+    "company_scope": "optical",
+    "company_segment": "光器件与连接",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO",
+      "testing"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "相信数据：为 HVM 扩展 CPO 测试",
+    "translation_status": "ready"
+  },
+  {
+    "id": "35a6dbf5bf20f4c8",
+    "source_id": "laser-focus-world",
+    "source_name": "激光世界 / Laser Focus World",
+    "source_type": "海外新闻与深度观察",
+    "title": "Artemis II: Optical communications for space at bandwidth of light",
+    "url": "https://www.laserfocusworld.com/optics/article/55421803/artemis-ii-optical-communications-for-space-at-bandwidth-of-light",
+    "published_at": "2026-12-02T05:00:00+00:00",
+    "summary": "One big highlight of 2026 was seeing Orion and its crew journey safely around the Moon and back—demonstrating a high-bandwidth laser communications system can meet bandwidth/data delivery needs for future deep space missions.",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-03T03:24:22.989263+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical communication"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Artemis II：以光速带宽实现太空光通信",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1b9eaaf8d0cd37ae",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "英伟达的五千亿，光通信分到多少？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30714689.html",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-03T03:24:29.957560+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "英伟达的五千亿，光通信分到多少？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "5f08511c3e606344",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "锐分析：光器件自动化的分水岭，不在设备精度，而在工艺复用能力",
+    "url": "https://www.c-fol.net/news/7_202612/20261202115606.html",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "summary": "光纤在线讯：大干快上是今年光通信产业的主旋律——有订单、有利润，要的就是产能和效率。于是，越来越多的果链、3C自动化企业向光通信延伸，带动行业自动化生产。",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-03T03:24:30.267905+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光器件"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "锐分析：光器件自动化的分水岭，不在设备精度，而在工艺复用能力",
+    "translation_status": "ready"
+  },
+  {
     "id": "99f76a035843dd3f",
     "source_id": "senko",
     "source_name": "SENKO 扇港",
     "source_type": "企业官方新闻中心",
-    "title": "Detachable FAU Solutions for Efficient PIC Testing",
+    "title": "Insertion Point Testing: Test Early. Or Pay for It Later",
     "url": "https://www.senko.com/test-early-or-pay-for-it-later/",
     "published_at": "2026-12-01T20:47:01+00:00",
-    "summary": "Can a detachable optical interface perform consistently across thousands of test cycles? SENKO’s Kazu Takano shares how SENKO, Advantest and VIAVI put CPO testability to the test. The post Detachable FAU Solutions for Efficient PIC Testing appeared first on SENKO Advanced Components, Inc. .",
+    "summary": "Can a detachable optical interface perform consistently across thousands of test cycles? SENKO’s Kazu Takano shares how SENKO, Advantest and VIAVI put CPO testability to the test. The post Insertion Point Testing: Test Early. Or Pay for It Later appeared first on SENKO Advanced Components, Inc. .",
     "tags": [
       "CPO"
     ],
@@ -85,7 +232,7 @@
     ],
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
-    "title_zh": "用于高效 PIC 测试的可拆卸 FAU 解决方案",
+    "title_zh": "插入点测试：尽早测试。否则日后将付出代价",
     "translation_status": "ready"
   },
   {
@@ -331,6 +478,37 @@
     "translation_status": "ready"
   },
   {
+    "id": "bfba8fe69c90a223",
+    "source_id": "tfc",
+    "source_name": "天孚通信",
+    "source_type": "企业官方新闻中心",
+    "title": "2026-12-01 天孚通信落子南昌，加码高速光器件产能建设 了解更多 >",
+    "url": "https://www.tfcsz.com/news/1110.html",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
+    "tags": [
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-03T03:25:00.027604+00:00",
+    "company_scope": "optical",
+    "company_segment": "光器件与连接",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光器件"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026-12-01 天孚通信落子南昌，加码高速光器件产能建设 了解更多 >",
+    "translation_status": "ready"
+  },
+  {
     "id": "492aebfc98ae2eb1",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -509,6 +687,38 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "CPO：光通信的“拆骨重组”，和一场从0.05%开始的渗透丨黄金眼",
+    "translation_status": "ready"
+  },
+  {
+    "id": "354f4cb8492c1af4",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "新品密集落地，国产通信测试设备加速向高速化、智能化演进",
+    "url": "https://www.c-fol.net/news/7_202611/20261130171813.html",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "summary": "光纤在线讯：近期，在 AI 算力网络建设带动 1.6T 光模块规模化量产、NPO/CPO 近封装光学方案持续验证的背景下，国内通信测试设备厂商集中推出新品、推进核心器件自研与方案迭代，行业呈现新品发布节奏加快、订单交付饱满、验证持续提速的特征，国产测试设备正从单点测量工具，逐步向平台化、智能化、全链路测试底座转型。",
+    "tags": [
+      "光模块",
+      "NPO",
+      "CPO"
+    ],
+    "collected_at": "2026-12-03T03:24:31.557049+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "测试"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "新品密集落地，国产通信测试设备加速向高速化、智能化演进",
     "translation_status": "ready"
   },
   {
@@ -1032,6 +1242,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "a8054781524ba73e",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "光通信产业的“割裂时刻”：一边招人扩产，一边股价探底",
+    "url": "https://www.c-fol.net/news/7_202611/20261125193416.html",
+    "published_at": "2026-11-25T00:00:00+00:00",
+    "summary": "光纤在线讯：产业端的需求信号依然很明确：产线大举在扩，团队也在扩。",
+    "tags": [],
+    "collected_at": "2026-12-03T03:24:32.919857+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信产业的“割裂时刻”：一边招人扩产，一边股价探底",
+    "translation_status": "ready"
+  },
+  {
     "id": "fdae664b1f0499b7",
     "source_id": "avicena",
     "source_name": "Avicena",
@@ -1404,6 +1642,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "光模块仍在调整，国产算力开始走强",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1e85c0f330fb7e8d",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "专访新锐鑫：扎根光连接领域，冲刺 AI算力高速互联组件赛道",
+    "url": "https://www.c-fol.net/news/5_202611/20261123161915.html",
+    "published_at": "2026-11-23T00:00:00+00:00",
+    "summary": "光纤在线讯：依托成熟稳定的工艺能力与充足产能空间，新锐鑫期待与更多产业链伙伴交流对接、深化协同，在AI高速互联赛道上同心同行、携手共赢，共创价值",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2026-12-03T03:24:38.306028+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "关键人物访谈"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "高速互联"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "专访新锐鑫：扎根光连接领域，冲刺 AI算力高速互联组件赛道",
     "translation_status": "ready"
   },
   {
@@ -1812,6 +2080,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "LPO 与混合半 DSP：A 计算网络的 AI 全面比较",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9db62ce092f16034",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "专访讯速信远：打造国际一流光通信测试测量一站式服务商",
+    "url": "https://www.c-fol.net/news/5_202611/20261119174120.html",
+    "published_at": "2026-11-19T00:00:00+00:00",
+    "summary": "光纤在线讯：从仪器代理商，成长为具备完整自研能力的系统方案服务商，讯速信远的转型，也是国内光通信测试设备国产替代浪潮的缩影。",
+    "tags": [],
+    "collected_at": "2026-12-03T03:24:40.123885+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察",
+      "关键人物访谈"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信",
+      "测试"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "专访讯速信远：打造国际一流光通信测试测量一站式服务商",
     "translation_status": "ready"
   },
   {
@@ -6909,37 +7207,6 @@
     "translation_status": "ready"
   },
   {
-    "id": "f086aa21d0c76efe",
-    "source_id": "semiconductor-engineering",
-    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
-    "source_type": "海外新闻与深度观察",
-    "title": "CPO Testing Faces A Moving Target Problem",
-    "url": "https://semiengineering.com/cpo-testing-faces-a-moving-target-problem/",
-    "published_at": "2026-10-08T07:01:36+00:00",
-    "summary": "Test vendors are adapting to changing connector architectures and extreme alignment tolerances as co-packaged optics heads toward mainstream.",
-    "tags": [
-      "CPO"
-    ],
-    "collected_at": "2026-11-03T08:15:40.841454+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "知识科普与深度洞察"
-    ],
-    "priority": "优先选题",
-    "relevance_score": 68,
-    "matched_terms": [
-      "CPO",
-      "testing"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "CPO测试面临目标持续变化的难题",
-    "translation_status": "ready"
-  },
-  {
     "id": "0157d3fd22b530e9",
     "source_id": "laser-focus-world",
     "source_name": "激光世界 / Laser Focus World",
@@ -6968,6 +7235,37 @@
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
     "title_zh": "从像素到光链路：Micro-LED转向共封装光学",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f086aa21d0c76efe",
+    "source_id": "semiconductor-engineering",
+    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
+    "source_type": "海外新闻与深度观察",
+    "title": "CPO Testing Faces A Moving Target Problem",
+    "url": "https://semiengineering.com/cpo-testing-faces-a-moving-target-problem/",
+    "published_at": "2026-10-08T00:00:00+00:00",
+    "summary": "Test vendors are adapting to changing connector architectures and extreme alignment tolerances as co-packaged optics heads toward mainstream.",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-11-03T08:15:40.841454+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO",
+      "testing"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "CPO测试面临目标持续变化的难题",
     "translation_status": "ready"
   },
   {
@@ -9256,7 +9554,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "url": "https://www.tfcsz.com/news/1036.html",
     "published_at": "2026-04-20T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -9279,7 +9577,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title_zh": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "translation_status": "ready"
   },
   {
@@ -9289,7 +9587,7 @@
     "source_type": "海外新闻与深度观察",
     "title": "Silicon Photonics Lights The Way To More Efficient Data Centers",
     "url": "https://semiengineering.com/silicon-photonics-lights-the-way-to-more-efficient-data-centers/",
-    "published_at": "2026-04-16T07:08:26+00:00",
+    "published_at": "2026-04-16T00:00:00+00:00",
     "summary": "Optical is the future, but getting there is harder than it looks.",
     "tags": [
       "硅光"
@@ -9719,7 +10017,7 @@
     "source_type": "海外新闻与深度观察",
     "title": "Laser Arrays May Simplify Co-Packaged Optics",
     "url": "https://semiengineering.com/laser-arrays-may-simplify-co-packaged-optics/",
-    "published_at": "2026-02-19T08:02:22+00:00",
+    "published_at": "2026-02-19T00:00:00+00:00",
     "summary": "Monolithic tunable lasers can adapt statically and dynamically.",
     "tags": [
       "CPO",
@@ -12391,6 +12689,68 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9fd11ab4ec37959a",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "长电科技XDFOI®硅光CPO验证与玻璃基光波导新范式",
+    "url": "https://www.eefocus.com/article/2129618.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "硅光",
+      "CPO"
+    ],
+    "collected_at": "2026-12-03T03:24:43.348333+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 96,
+    "matched_terms": [
+      "硅光",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "长电科技XDFOI®硅光CPO验证与玻璃基光波导新范式",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3ef0a959c2963736",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "500亿备货、50亿回购：光模块三剑客在赌什么？",
+    "url": "https://www.eefocus.com/article/2128826.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-03T03:24:48.273119+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "500亿备货、50亿回购：光模块三剑客在赌什么？",
     "translation_status": "ready"
   }
 ]
