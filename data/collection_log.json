@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T04:58:24.030070+00:00",
+  "run_at": "2026-12-04T15:39:27.947211+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -9,10 +9,7 @@
       "group": "海外新闻与深度观察",
       "found": 2,
       "errors": [],
-      "warnings": [
-        "RSS不可用，尝试页面新闻列表",
-        "部分详情页无法读取，保留列表标题与原文入口"
-      ],
+      "warnings": [],
       "status": "ok"
     },
     {
@@ -20,7 +17,7 @@
       "source_id": "pic-magazine",
       "url": "https://picmagazine.net/news",
       "group": "海外新闻与深度观察",
-      "found": 2,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -71,7 +68,7 @@
       "source_id": "laser-focus-world",
       "url": "https://www.laserfocusworld.com/home",
       "group": "海外新闻与深度观察",
-      "found": 3,
+      "found": 2,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -277,11 +274,10 @@
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.c114.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.c114.com.cn', port=443) at 0x73eb388586d0>, 'Connection to www.c114.com.cn timed out. (connect timeout=6"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "维科网光通讯 / OFweek",
@@ -398,11 +394,10 @@
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 0,
+      "found": 2,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "智东西 / Zhidx",
@@ -576,7 +571,7 @@
       "source_id": "eefocus",
       "url": "https://www.eefocus.com/",
       "group": "国内半导体媒体",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -598,7 +593,7 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 4,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -924,9 +919,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [],
-      "warnings": [
-        "部分详情页无法读取，保留列表标题与原文入口"
-      ],
+      "warnings": [],
       "status": "empty",
       "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
@@ -1216,12 +1209,11 @@
       "source_id": "lightwave-logic",
       "url": "https://www.lightwavelogic.com/",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.lightwavelogic.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
-      ],
+      "found": 1,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok",
+      "resolved_news_url": "https://www.lightwavelogic.com/press-releases"
     },
     {
       "source": "POET Technologies",
@@ -1448,10 +1440,12 @@
       "source_id": "fiberhome",
       "url": "https://www.fiberhome.com/xwzx.html",
       "group": "企业官方新闻中心",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "新华三 H3C",
@@ -1509,12 +1503,11 @@
       "source_id": "avicena",
       "url": "https://avicena.tech/",
       "group": "企业官方新闻中心",
-      "found": 7,
+      "found": 8,
       "errors": [],
-      "warnings": [
-        "新闻栏目暂未读取，尝试首页公开条目"
-      ],
-      "status": "ok"
+      "warnings": [],
+      "status": "ok",
+      "resolved_news_url": "https://avicena.tech/press-releases/"
     },
     {
       "source": "Palomino Laboratories",
@@ -1534,7 +1527,7 @@
       "group": "招标采购",
       "found": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://zb.zhaobiao.cn/"
+        "521 Server Error:  for url: https://zb.zhaobiao.cn/"
       ],
       "warnings": [],
       "status": "error"
@@ -1545,11 +1538,10 @@
       "url": "https://www.bidcenter.com.cn/zhaobiao/zbkeyw-86676.html",
       "group": "招标采购",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.bidcenter.com.cn', port=443): Read timed out. (read timeout=6)"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "中国政府采购网",
@@ -1611,8 +1603,8 @@
       "status": "error"
     }
   ],
-  "total_stored": 437,
-  "editorial_selected": 375,
+  "total_stored": 441,
+  "editorial_selected": 379,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,

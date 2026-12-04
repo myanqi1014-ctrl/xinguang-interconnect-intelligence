@@ -5805,6 +5805,36 @@
     "company_scope": ""
   },
   {
+    "id": "3b10e5b9cfde29eb",
+    "source_id": "gazettabyte",
+    "source_name": "光通信深度观察 / Gazettabyte",
+    "source_type": "海外新闻与深度观察",
+    "title": "NewPhotonics foresees a long future for near-packaged optics",
+    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
+    "published_at": "2026-10-30T10:51:42+00:00",
+    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-11-03T08:15:33.603537+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "near-packaged optics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
+    "translation_status": "ready"
+  },
+  {
     "id": "6fffb7f440577a25",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -5860,36 +5890,6 @@
     "tender_stage": "询价/比选",
     "procurement_level": "一般光通信采购",
     "company_scope": "",
-    "translation_status": "ready"
-  },
-  {
-    "id": "3b10e5b9cfde29eb",
-    "source_id": "gazettabyte",
-    "source_name": "光通信深度观察 / Gazettabyte",
-    "source_type": "海外新闻与深度观察",
-    "title": "NewPhotonics foresees a long future for near-packaged optics",
-    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
-    "published_at": "2026-10-30T00:00:00+00:00",
-    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
-    "tags": [
-      "NPO"
-    ],
-    "collected_at": "2026-11-03T08:15:33.603537+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "near-packaged optics"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
     "translation_status": "ready"
   },
   {
@@ -6867,6 +6867,34 @@
     "translation_status": "ready",
     "content_type": "新闻资讯",
     "company_scope": ""
+  },
+  {
+    "id": "3d9665590c48a8e0",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "摘帽不到两个月拟跨界光通信，四通股份转型成色待检验",
+    "url": "https://www.tmtpost.com/8229071.html",
+    "published_at": "2026-10-20T00:00:00+00:00",
+    "summary": "四通股份跨界布局光通信。",
+    "tags": [],
+    "collected_at": "2026-12-04T15:38:43.353768+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "摘帽不到两个月拟跨界光通信，四通股份转型成色待检验",
+    "translation_status": "ready"
   },
   {
     "id": "537d794f086dfe19",
@@ -10432,6 +10460,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "fb76a01568441f6c",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+    "url": "https://www.tmtpost.com/8229664.html",
+    "published_at": "2025-12-08T00:00:00+00:00",
+    "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-04T15:38:42.002227+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+    "translation_status": "ready"
+  },
+  {
     "id": "6bb2f954849c53fc",
     "source_id": "laoyaoba",
     "source_name": "集微网",
@@ -13135,6 +13193,69 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "国有资本加码高端光芯片国产替代",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9a806b45b589b7c8",
+    "source_id": "pic-magazine",
+    "source_name": "光子集成电路杂志 / PIC Magazine",
+    "source_type": "海外新闻与深度观察",
+    "title": "Samsung demonstrates 4nm optical engine",
+    "url": "https://picmagazine.net/article/126045/Samsung_demonstrates_4nm_optical_engine",
+    "published_at": "",
+    "summary": "PIC Magazine",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-04T15:38:32.521573+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical engine"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "三星展示4nm光学引擎",
+    "translation_status": "ready"
+  },
+  {
+    "id": "eae19708b019a1e5",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "19小时前 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
+    "url": "https://www.laoyaoba.com/n/1151036",
+    "published_at": "",
+    "summary": "12月3日，在2026先进封装开发者大会（APDC）上，长电科技正式发布全新光电集成封装平台XDIPE™（X-Dimensional Integration of Photonics and Electronics）。该平台面向人工智能（AI）、高性能计算（HPC）及数据中心对高带宽、低功耗互连日益增长的需求，通过多元化的光电异构集成技术，为新一代高速光互连产品提供先进封装解决方案。",
+    "tags": [
+      "光模块",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-04T15:38:55.337465+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯",
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互连",
+      "封装"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "19小时前 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
     "translation_status": "ready"
   }
 ]
