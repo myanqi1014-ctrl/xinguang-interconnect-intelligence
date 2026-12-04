@@ -87,6 +87,206 @@
     "translation_status": "ready"
   },
   {
+    "id": "4925495f714cc088",
+    "source_id": "trendforce",
+    "source_name": "TrendForce 集邦咨询",
+    "source_type": "市场研究机构",
+    "title": "[News] MediaTek, Ayar Labs Advance CPO, NPO Push with Optical Engine Tape-Outs on TSMC COUPE; Boost AI ASIC Edge",
+    "url": "https://www.trendforce.com/news/2026/12/04/news-mediatek-ayar-labs-advance-cpo-npo-push-with-optical-engine-tape-outs-on-tsmcs-coupe-boost-ai-asic-edge/",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "summary": "MediaTek is advancing its optical interconnect strategy as it seeks to strengthen its competitiveness in the AI ASIC market. According to Commercial T...",
+    "tags": [
+      "NPO",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-04T04:57:30.352359+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 100,
+    "matched_terms": [
+      "CPO",
+      "NPO",
+      "optical engine",
+      "Ayar Labs"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "[新闻] 联发科与 Ayar Labs 推进 CPO、NPO，在 TSMC COUPE 上实现光引擎流片；助力 AI ASIC 边缘",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b82d6f0fcda390f9",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "STMicroelectronics to Acquire PICadvanced for Silicon Photonics",
+    "url": "https://convergedigest.com/stmicroelectronics-to-acquire-picadvanced-silicon-photonics/",
+    "published_at": "2026-12-03T17:08:00+00:00",
+    "summary": "STMicroelectronics has agreed to acquire Portugal-based PICadvanced, adding photonic and electronic chip design, optical testing and prototyping capabilities to its silicon photonics business. ST said the acquisition is intended to help customers develop optical engines for AI infrastructure and data center networks. PICadvanced’s expertise spans photonic integrated circuit (PIC) and electronic integrated circuit (EIC) design, optical packaging, electro-optical validation and prototyping. ST sai",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "硅光",
+      "NPO",
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-04T04:57:14.323497+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "意法半导体将收购 PICadvanced 以进军硅光子领域",
+    "translation_status": "ready"
+  },
+  {
+    "id": "79c82c4930414b95",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Ayar Labs and MediaTek Tape Out Optical Engines on TSMC COUPE for AI Scale-Up",
+    "url": "https://convergedigest.com/ayar-labs-mediatek-optical-engines-tsmc-coupe-oci/",
+    "published_at": "2026-12-03T01:32:00+00:00",
+    "summary": "Ayar Labs and MediaTek have completed the tape-out of a jointly developed portfolio of optical engines on TSMC’s Compact Universal Photonic Engine (COUPE) platform, advancing their efforts to bring optical interconnects into next-generation AI accelerators and switching silicon. Announced December 2, the portfolio supports multiple generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA) architecture, as well as variants targeting 200 Gbps per wavelength. The milestone mo",
+    "tags": [
+      "AI算力",
+      "硅光",
+      "NPO",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联",
+      "网络与交换",
+      "互联封装与材料"
+    ],
+    "collected_at": "2026-12-04T04:57:14.361331+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 56,
+    "matched_terms": [
+      "optical engine",
+      "Ayar Labs"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Ayar Labs 和联发科在 TSMC COUPE 上流片光学引擎，用于 AI 纵向扩展",
+    "translation_status": "ready"
+  },
+  {
+    "id": "17dbdbcb335bc318",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信产能军备赛：光迅补模块，源杰补光源，交汇点在CPO",
+    "url": "https://fiber.ofweek.com/2026-12/ART-8320280-8420-30714878.html",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-04T04:57:21.615754+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光通信",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信产能军备赛：光迅补模块，源杰补光源，交汇点在CPO",
+    "translation_status": "ready"
+  },
+  {
+    "id": "bcfbf1776c5915da",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "两次下注硅光，凌云光加码AI光互联",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210008-12005-30714842.html",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "硅光",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-04T04:57:23.292399+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光互联",
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "两次下注硅光，凌云光加码AI光互联",
+    "translation_status": "ready"
+  },
+  {
+    "id": "bc734866a5df0137",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "净利下滑超五成！瑜欣电子1.6亿元押注光通信",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12005-30714836.html",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-04T04:57:23.989420+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "净利下滑超五成！瑜欣电子1.6亿元押注光通信",
+    "translation_status": "ready"
+  },
+  {
     "id": "c0d124581e4831e6",
     "source_id": "senko",
     "source_name": "SENKO 扇港",
@@ -1744,7 +1944,7 @@
     "title": "Wacker Selected for Government-Backed CPO Optical Interconnect Materials Project",
     "url": "https://www.thelec.net/news/articleView.html?idxno=15805",
     "published_at": "2026-11-22T01:47:34+00:00",
-    "summary": "Wacker Chemicals Korea, the South Korean subsidiary of German chemical company Wacker, has been selected for a government-funded research project to develop materials for co-packaged optics (CPO). The project aims to develop highly directional nano-light-emitting diode (LED) light sources that conce",
+    "summary": "Wacker Chemicals Korea, the South Korean subsidiary of German chemical company Wacker, has",
     "tags": [
       "CPO",
       "数据中心互联"
@@ -5605,36 +5805,6 @@
     "company_scope": ""
   },
   {
-    "id": "3b10e5b9cfde29eb",
-    "source_id": "gazettabyte",
-    "source_name": "光通信深度观察 / Gazettabyte",
-    "source_type": "海外新闻与深度观察",
-    "title": "NewPhotonics foresees a long future for near-packaged optics",
-    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
-    "published_at": "2026-10-30T10:51:42+00:00",
-    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
-    "tags": [
-      "NPO"
-    ],
-    "collected_at": "2026-11-03T08:15:33.603537+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "near-packaged optics"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
-    "translation_status": "ready"
-  },
-  {
     "id": "6fffb7f440577a25",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -5690,6 +5860,36 @@
     "tender_stage": "询价/比选",
     "procurement_level": "一般光通信采购",
     "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3b10e5b9cfde29eb",
+    "source_id": "gazettabyte",
+    "source_name": "光通信深度观察 / Gazettabyte",
+    "source_type": "海外新闻与深度观察",
+    "title": "NewPhotonics foresees a long future for near-packaged optics",
+    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
+    "published_at": "2026-10-30T00:00:00+00:00",
+    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-11-03T08:15:33.603537+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "near-packaged optics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
     "translation_status": "ready"
   },
   {
@@ -7269,6 +7469,37 @@
     "translation_status": "ready"
   },
   {
+    "id": "f086aa21d0c76efe",
+    "source_id": "semiconductor-engineering",
+    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
+    "source_type": "海外新闻与深度观察",
+    "title": "CPO Testing Faces A Moving Target Problem",
+    "url": "https://semiengineering.com/cpo-testing-faces-a-moving-target-problem/",
+    "published_at": "2026-10-08T07:01:36+00:00",
+    "summary": "Test vendors are adapting to changing connector architectures and extreme alignment tolerances as co-packaged optics heads toward mainstream.",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-11-03T08:15:40.841454+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO",
+      "testing"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "CPO测试面临目标持续变化的难题",
+    "translation_status": "ready"
+  },
+  {
     "id": "0157d3fd22b530e9",
     "source_id": "laser-focus-world",
     "source_name": "激光世界 / Laser Focus World",
@@ -7297,37 +7528,6 @@
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
     "title_zh": "从像素到光链路：Micro-LED转向共封装光学",
-    "translation_status": "ready"
-  },
-  {
-    "id": "f086aa21d0c76efe",
-    "source_id": "semiconductor-engineering",
-    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
-    "source_type": "海外新闻与深度观察",
-    "title": "CPO Testing Faces A Moving Target Problem",
-    "url": "https://semiengineering.com/cpo-testing-faces-a-moving-target-problem/",
-    "published_at": "2026-10-08T00:00:00+00:00",
-    "summary": "Test vendors are adapting to changing connector architectures and extreme alignment tolerances as co-packaged optics heads toward mainstream.",
-    "tags": [
-      "CPO"
-    ],
-    "collected_at": "2026-11-03T08:15:40.841454+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "知识科普与深度洞察"
-    ],
-    "priority": "优先选题",
-    "relevance_score": 68,
-    "matched_terms": [
-      "CPO",
-      "testing"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "CPO测试面临目标持续变化的难题",
     "translation_status": "ready"
   },
   {
@@ -9649,7 +9849,7 @@
     "source_type": "海外新闻与深度观察",
     "title": "Silicon Photonics Lights The Way To More Efficient Data Centers",
     "url": "https://semiengineering.com/silicon-photonics-lights-the-way-to-more-efficient-data-centers/",
-    "published_at": "2026-04-16T00:00:00+00:00",
+    "published_at": "2026-04-16T07:08:26+00:00",
     "summary": "Optical is the future, but getting there is harder than it looks.",
     "tags": [
       "硅光"
@@ -10079,7 +10279,7 @@
     "source_type": "海外新闻与深度观察",
     "title": "Laser Arrays May Simplify Co-Packaged Optics",
     "url": "https://semiengineering.com/laser-arrays-may-simplify-co-packaged-optics/",
-    "published_at": "2026-02-19T00:00:00+00:00",
+    "published_at": "2026-02-19T08:02:22+00:00",
     "summary": "Monolithic tunable lasers can adapt statically and dynamically.",
     "tags": [
       "CPO",
@@ -12813,6 +13013,128 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "500亿备货、50亿回购：光模块三剑客在赌什么？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "0456cc280fe9ef87",
+    "source_id": "pic-magazine",
+    "source_name": "光子集成电路杂志 / PIC Magazine",
+    "source_type": "海外新闻与深度观察",
+    "title": "Ayar Labs & MediaTek advance optical engines",
+    "url": "https://picmagazine.net/article/126033/Ayar_Labs_and_MediaTek_advance_optical_engines",
+    "published_at": "",
+    "summary": "PIC Magazine",
+    "tags": [],
+    "collected_at": "2026-12-04T04:57:15.309584+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 56,
+    "matched_terms": [
+      "optical engine",
+      "Ayar Labs"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Ayar Labs与联发科技推进光学引擎发展",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9838e4af133a1324",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "ST to acquire PICadvanced, expanding its silicon photonics design and development",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
+    "published_at": "",
+    "summary": "Optical engine toolbox gains optical lab, IP design prototyping and packaging development capabilities.",
+    "tags": [
+      "硅光",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-04T04:57:15.993993+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "ST 收购 PICadvanced，拓展其硅光子设计和开发业务",
+    "translation_status": "ready"
+  },
+  {
+    "id": "4111a38da16c6251",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+    "published_at": "",
+    "summary": "Collaboration to encompass contract manufacturing, process development and mass production",
+    "tags": [
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-04T04:57:17.679018+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical interconnect",
+      "Micro-LED"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Avicena 和 Ennostar 合作开发基于 LightBundle micro-LED- 的光互连产品",
+    "translation_status": "ready"
+  },
+  {
+    "id": "30813559ebf5323b",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "国有资本加码高端光芯片国产替代",
+    "url": "https://www.eefocus.com/article/2130381.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-04T04:57:34.576088+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "热点问答"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "国有资本加码高端光芯片国产替代",
     "translation_status": "ready"
   }
 ]
