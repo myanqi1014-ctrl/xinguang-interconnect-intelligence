@@ -87,6 +87,37 @@
     "translation_status": "ready"
   },
   {
+    "id": "ac689ae9edb077c5",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "DFAU：国内光器件产业的升级之路",
+    "url": "https://www.c-fol.net/news/7_202612/20261205094232.html",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "summary": "光纤在线讯：CPO 要走向大规模 AI 数据中心部署，可拆卸光纤耦合是绕不开的方向。当前产业界已经就此展开激烈的竞争，各家采用的机械对准、光学架构路线尚未决出最终胜者",
+    "tags": [
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-05T12:53:24.329483+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光器件"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "DFAU：国内光器件产业的升级之路",
+    "translation_status": "ready"
+  },
+  {
     "id": "4925495f714cc088",
     "source_id": "trendforce",
     "source_name": "TrendForce 集邦咨询",
@@ -5805,36 +5836,6 @@
     "company_scope": ""
   },
   {
-    "id": "3b10e5b9cfde29eb",
-    "source_id": "gazettabyte",
-    "source_name": "光通信深度观察 / Gazettabyte",
-    "source_type": "海外新闻与深度观察",
-    "title": "NewPhotonics foresees a long future for near-packaged optics",
-    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
-    "published_at": "2026-10-30T10:51:42+00:00",
-    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
-    "tags": [
-      "NPO"
-    ],
-    "collected_at": "2026-11-03T08:15:33.603537+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "near-packaged optics"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
-    "translation_status": "ready"
-  },
-  {
     "id": "6fffb7f440577a25",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -5890,6 +5891,36 @@
     "tender_stage": "询价/比选",
     "procurement_level": "一般光通信采购",
     "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3b10e5b9cfde29eb",
+    "source_id": "gazettabyte",
+    "source_name": "光通信深度观察 / Gazettabyte",
+    "source_type": "海外新闻与深度观察",
+    "title": "NewPhotonics foresees a long future for near-packaged optics",
+    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
+    "published_at": "2026-10-30T00:00:00+00:00",
+    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-11-03T08:15:33.603537+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "near-packaged optics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
     "translation_status": "ready"
   },
   {
@@ -13230,7 +13261,7 @@
     "source_id": "laoyaoba",
     "source_name": "集微网",
     "source_type": "国内半导体媒体",
-    "title": "19小时前 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
+    "title": "12-04 05:04 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
     "url": "https://www.laoyaoba.com/n/1151036",
     "published_at": "",
     "summary": "12月3日，在2026先进封装开发者大会（APDC）上，长电科技正式发布全新光电集成封装平台XDIPE™（X-Dimensional Integration of Photonics and Electronics）。该平台面向人工智能（AI）、高性能计算（HPC）及数据中心对高带宽、低功耗互连日益增长的需求，通过多元化的光电异构集成技术，为新一代高速光互连产品提供先进封装解决方案。",
@@ -13255,7 +13286,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "19小时前 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
+    "title_zh": "12-04 05:04 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
     "translation_status": "ready"
   }
 ]
