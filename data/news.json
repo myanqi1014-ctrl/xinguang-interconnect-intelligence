@@ -5836,6 +5836,36 @@
     "company_scope": ""
   },
   {
+    "id": "3b10e5b9cfde29eb",
+    "source_id": "gazettabyte",
+    "source_name": "光通信深度观察 / Gazettabyte",
+    "source_type": "海外新闻与深度观察",
+    "title": "NewPhotonics foresees a long future for near-packaged optics",
+    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
+    "published_at": "2026-10-30T10:51:42+00:00",
+    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-11-03T08:15:33.603537+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "near-packaged optics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
+    "translation_status": "ready"
+  },
+  {
     "id": "6fffb7f440577a25",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -5891,36 +5921,6 @@
     "tender_stage": "询价/比选",
     "procurement_level": "一般光通信采购",
     "company_scope": "",
-    "translation_status": "ready"
-  },
-  {
-    "id": "3b10e5b9cfde29eb",
-    "source_id": "gazettabyte",
-    "source_name": "光通信深度观察 / Gazettabyte",
-    "source_type": "海外新闻与深度观察",
-    "title": "NewPhotonics foresees a long future for near-packaged optics",
-    "url": "https://gazettabyte.com/newphotonics-foresees-a-long-future-for-near-packaged-optics/",
-    "published_at": "2026-10-30T00:00:00+00:00",
-    "summary": "The post NewPhotonics foresees a long future for near-packaged optics appeared first on Gazettabyte .",
-    "tags": [
-      "NPO"
-    ],
-    "collected_at": "2026-11-03T08:15:33.603537+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "near-packaged optics"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "NewPhotonics看好近封装光学（NPO）的长期前景",
     "translation_status": "ready"
   },
   {

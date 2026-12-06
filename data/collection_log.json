@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T12:54:28.813474+00:00",
+  "run_at": "2026-12-06T12:51:54.830590+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -9,10 +9,7 @@
       "group": "海外新闻与深度观察",
       "found": 2,
       "errors": [],
-      "warnings": [
-        "RSS不可用，尝试页面新闻列表",
-        "部分详情页无法读取，保留列表标题与原文入口"
-      ],
+      "warnings": [],
       "status": "ok"
     },
     {
@@ -61,12 +58,10 @@
       "source_id": "semiconductor-today",
       "url": "https://semiconductor-today.com/",
       "group": "海外新闻与深度观察",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='semiconductor-today.com', port=443): Read timed out. (read timeout=6)"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "激光世界 / Laser Focus World",
@@ -94,11 +89,10 @@
       "url": "https://optics.org/",
       "group": "海外新闻与深度观察",
       "found": 0,
-      "errors": [
-        "页面未返回可解析的新闻列表"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "NVIDIA",
@@ -117,22 +111,21 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Marvell",
       "source_id": "marvell",
       "url": "https://www.marvell.com/company/newsroom/press-releases.html",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.marvell.com/company/newsroom/press-releases.html"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "Coherent",
@@ -140,10 +133,11 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Lumentum",
@@ -236,12 +230,10 @@
       "source_id": "oif",
       "url": "https://www.oiforum.com/",
       "group": "技术标准与学术研究",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.oiforum.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.oiforum.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "以太网联盟 / Ethernet Alliance",
@@ -282,11 +274,10 @@
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.c114.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.c114.com.cn', port=443) at 0x70887cc8fe10>, 'Connection to www.c114.com.cn timed out. (connect timeout=6"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "维科网光通讯 / OFweek",
@@ -403,10 +394,11 @@
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 1,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "智东西 / Zhidx",
@@ -537,10 +529,11 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 1,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "ETNews 电子新闻",
@@ -602,7 +595,7 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 3,
+      "found": 2,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -804,7 +797,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.linkteltech.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linkteltech.com.cn', port=443) at 0x7088684bb450>, 'Connection to www.linkteltech.com.cn timed ou"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -859,11 +852,12 @@
       "source_id": "tfc",
       "url": "https://www.tfcsz.com/",
       "group": "企业官方新闻中心",
-      "found": 4,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Read timed out. (read timeout=6)"
+      ],
       "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://www.tfcsz.com/news1.html"
+      "status": "error"
     },
     {
       "source": "太辰光",
@@ -1143,11 +1137,11 @@
       "url": "https://www.tsmc.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://www.tsmc.com/"
+      ],
       "warnings": [],
-      "status": "empty",
-      "resolved_news_url": "https://pr.tsmc.com/english/latest-news",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "意法半导体 ST",
@@ -1155,11 +1149,11 @@
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "resolved_news_url": "https://newsroom.st.com/",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "OpenLight",
@@ -1545,11 +1539,10 @@
       "url": "https://www.bidcenter.com.cn/zhaobiao/zbkeyw-86676.html",
       "group": "招标采购",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.bidcenter.com.cn', port=443): Read timed out. (read timeout=6)"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "中国政府采购网",
