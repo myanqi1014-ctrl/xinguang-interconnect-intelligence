@@ -87,6 +87,67 @@
     "translation_status": "ready"
   },
   {
+    "id": "d1ec335d674a5450",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "马斯克要做太空光通信和海底光缆竞争",
+    "url": "https://www.c-fol.net/news/7_202612/20261207103618.html",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "summary": "光纤在线讯：马斯克说他的V4性能超越光缆，我看资料说单星支持100条激光链路，每条10Tbps，但是计划至少在后年才能开始实验。SpaceX现在的V3单星支持6条400Gbps链路。",
+    "tags": [],
+    "collected_at": "2026-12-07T08:10:35.554539+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "马斯克要做太空光通信和海底光缆竞争",
+    "translation_status": "ready"
+  },
+  {
+    "id": "355836fb3502b82f",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "IP Infusion Claims Lossless Congestion Control for 800G AI Fabrics",
+    "url": "https://convergedigest.com/ip-infusion-ocnos-7-1-800g-ai-fabrics-evpn/",
+    "published_at": "2026-12-06T16:20:00+00:00",
+    "summary": "IP Infusion has released OcNOS 7.1, extending its open network operating system with EVPN service stitching between VXLAN-based data center fabrics and MPLS wide area networks, alongside enhanced congestion management for 800G AI infrastructure. Announced on December 1, the generally available release addresses two increasingly connected networking requirements: maintaining predictable performance for GPU-intensive workloads inside Ethernet fabrics and extending network services across data cent",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "数据中心互联",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-07T08:10:27.434301+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "800G"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "IP Infusion声称800G AI交换矩阵具有无损拥塞控制功能",
+    "translation_status": "ready"
+  },
+  {
     "id": "ac689ae9edb077c5",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
@@ -13047,7 +13108,7 @@
     "source_id": "laoyaoba",
     "source_name": "集微网",
     "source_type": "国内半导体媒体",
-    "title": "在手订单23亿，河北光芯片设备“小巨人”拟IPO",
+    "title": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 22:15",
     "url": "https://www.laoyaoba.com/n/1149464",
     "published_at": "",
     "summary": "光芯片后道设备商圣昊光电提交IPO辅导备案，辅导券商广发证券。公司2025年营收1.45亿元、首次扭亏，截至2026年9月在手订单超23亿元、排期至2028年，2026年营收目标9亿元。其设备加代工的双轮模式，正卡在AI算力驱动光芯片扩产与后道测试设备国产替代的交汇点上。",
@@ -13070,7 +13131,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO",
+    "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 22:15",
     "translation_status": "ready"
   },
   {
@@ -13318,6 +13379,41 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "12-04 05:04 长电科技正式发布XDIPE™光电集成封装平台，拓展高速光互连技术布局",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d5412db5478f2efd",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "豪威集团84.29亿元收购镭芯光电，剑指下一代CPO光互联",
+    "url": "https://www.laoyaoba.com/n/1152391",
+    "published_at": "",
+    "summary": "12月4日晚间，豪威集团公告拟以现金84.29亿元收购镭芯光电99.1671%股份，标的公司主攻AI数据中心硅光模块上游激光器芯片，交易将补齐其“光电一体化”布局，打开AI算力基础设施成长空间。",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "硅光",
+      "CPO",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-07T08:10:50.284716+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光互联",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "豪威集团84.29亿元收购镭芯光电，剑指下一代CPO光互联",
     "translation_status": "ready"
   }
 ]
