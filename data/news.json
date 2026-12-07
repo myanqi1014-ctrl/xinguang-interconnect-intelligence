@@ -410,6 +410,37 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "中国电信广西公司2026年光模块应急设备直接采购公示",
+    "url": "https://www.bidcenter.com.cn/news-457100971-4.html",
+    "published_at": "2026-12-02T00:00:00+08:00",
+    "summary": "光模块应急设备转直接采购公示，公开正文涉及1.25G等33个型号光模块，用于抢险救灾及重建；公示期为2026年12月3日至7日。",
+    "verification_note": "已读取采招网公开详情，核实标题、发布时间及正文日期。发布日期仅精确到日，以当日零点表示；数量、供应商名称及采购人字段部分遮蔽，未补全。公示期不作为投标截止时间，未推断当前有效状态。",
+    "checked_at": "2026-12-07",
+    "id": "6ee2dbe3597cb74a",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-07T04:01:40.989491+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "中国电信广西公司2026年光模块应急设备直接采购公示",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "1b9eaaf8d0cd37ae",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",
