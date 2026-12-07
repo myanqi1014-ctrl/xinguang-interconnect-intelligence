@@ -13108,7 +13108,7 @@
     "source_id": "laoyaoba",
     "source_name": "集微网",
     "source_type": "国内半导体媒体",
-    "title": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 22:15",
+    "title": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 14:15",
     "url": "https://www.laoyaoba.com/n/1149464",
     "published_at": "",
     "summary": "光芯片后道设备商圣昊光电提交IPO辅导备案，辅导券商广发证券。公司2025年营收1.45亿元、首次扭亏，截至2026年9月在手订单超23亿元、排期至2028年，2026年营收目标9亿元。其设备加代工的双轮模式，正卡在AI算力驱动光芯片扩产与后道测试设备国产替代的交汇点上。",
@@ -13131,7 +13131,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 22:15",
+    "title_zh": "在手订单23亿，河北光芯片设备“小巨人”拟IPO 12-01 14:15",
     "translation_status": "ready"
   },
   {
@@ -13414,6 +13414,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "豪威集团84.29亿元收购镭芯光电，剑指下一代CPO光互联",
+    "translation_status": "ready"
+  },
+  {
+    "id": "297b079d16b53a5b",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "超亿元A轮落定！这家AI光互连厂商一年狂揽超2亿",
+    "url": "https://www.eefocus.com/article/2131367.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-07T14:37:49.244402+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互连"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "超亿元A轮落定！这家AI光互连厂商一年狂揽超2亿",
     "translation_status": "ready"
   }
 ]
