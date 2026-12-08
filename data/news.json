@@ -1,5 +1,35 @@
 [
   {
+    "id": "b76583a25e7e5ed7",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "前次改建未完工，铭普光磁再募12.83亿押注光模块，产能消化隐忧引问询",
+    "url": "https://www.tmtpost.com/8233409.html",
+    "published_at": "2027-06-30T00:00:00+00:00",
+    "summary": "铭普光磁拟募资12.83亿扩产，新增产能消化受问询。",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-08T15:08:40.984204+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "前次改建未完工，铭普光磁再募12.83亿押注光模块，产能消化隐忧引问询",
+    "translation_status": "ready"
+  },
+  {
     "id": "e6b982f0621cc34c",
     "source_id": "tmtpost",
     "source_name": "钛媒体 / TMTPost",
@@ -87,6 +117,198 @@
     "translation_status": "ready"
   },
   {
+    "id": "14864b427b827274",
+    "source_id": "marvell",
+    "source_name": "Marvell",
+    "source_type": "企业官方新闻中心",
+    "title": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
+    "url": "https://www.marvell.com/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "Marvell Launches Active Electrical Cable Product Line With Industry-Leading Copper Reach and 15-Second Bring-Up for AI Data Centers.",
+    "tags": [
+      "AI算力",
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-08T15:08:32.477113+00:00",
+    "company_scope": "related",
+    "company_segment": "互联芯片与系统",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "active electrical cable"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "迈威尔推出业界领先的有源电缆产品线，以扩展 AI 基础设施的铜缆覆盖范围",
+    "translation_status": "ready"
+  },
+  {
+    "id": "2354bfca6c6db383",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "Yole预测：到2031年，硅光模块市场将达到近2100亿美元",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322332.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "Yole预测：到2031年，硅光模块市场将达到近2100亿美元,C114讯 12月8日消息（水易）市场研究机构Yole Group表示，AI集群推动硅光PIC裸片到",
+    "tags": [
+      "光模块",
+      "硅光"
+    ],
+    "collected_at": "2026-12-08T15:08:36.040729+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光模块",
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Yole预测：到2031年，硅光模块市场将达到近2100亿美元",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1060236da232ce37",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "祝贺猎奇智能登陆创业板：高速光模块贴片龙头迎来资本新起点",
+    "url": "https://www.c-fol.net/news/7_202612/20261208093247.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "光纤在线讯：猎奇智能上市首日开盘涨幅达361.40%，高增长的背后，是市场对其硬核实力的笃定和对未来成长空间的看好。",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-08T15:08:36.371291+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "祝贺猎奇智能登陆创业板：高速光模块贴片龙头迎来资本新起点",
+    "translation_status": "ready"
+  },
+  {
+    "id": "6ea3e4c91f6a129f",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "Panmnesia Appoints Former KETI Research Center Head as CPO",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16222",
+    "published_at": "2026-12-07T23:42:25+00:00",
+    "summary": "Panmnesia said on Dec. 7 that it had appointed Kim Byung-soo, former head of the System Semiconductor Research Center at the Korea Electronics Technology Institute (KETI), as its chief product officer (CPO).Kim will oversee the company\\'s product strategy and roadmap.Kim spent more than a decade at K",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-08T15:08:44.339442+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Panmnesia 任命前 KETI 研究中心负责人担任 CPO",
+    "translation_status": "ready"
+  },
+  {
+    "id": "e82a57e1762513ae",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Edgecore and PANTHEON.tech Bring Open SONiC to 800G AI Fabrics",
+    "url": "https://convergedigest.com/edgecore-pantheon-sonic-800g-ai-fabrics/",
+    "published_at": "2026-12-07T19:04:00+00:00",
+    "summary": "Edgecore Networks and PANTHEON.tech have introduced a joint data center networking solution that combines open, bare-metal Ethernet switching with intent-based SONiC fabric orchestration. The solution spans conventional 10G and 25G server access networks through 800G AI fabrics, supporting 51.2 Tbps of switching capacity per node, with a planned extension to 102.4 Tbps platforms featuring 1.6 TbE interfaces. The partnership brings together Edgecore’s Broadcom-based switching platforms and PANTHE",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-08T15:08:31.038797+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "800G"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Edgecore 和 PANTHEON.tech 将 Open SONiC 引入 800G AI 交换矩阵",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b295e996d4e22641",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "JCET Delivers 3.2T Optical Engine Packages",
+    "url": "https://convergedigest.com/jcet-xdipe-3-2t-optical-engines/",
+    "published_at": "2026-12-07T15:52:00+00:00",
+    "summary": "JCET Group, a major Chinese semiconductor assembly and test services provider headquartered in Jiangyin, Jiangsu Province, is expanding its advanced packaging capabilities into high-bandwidth optical engines for AI infrastructure. Founded in 1972, JCET has grown into one of the world’s largest outsourced semiconductor assembly and test (OSAT) companies, with an international manufacturing footprint established in part through its 2015 acquisition of Singapore-based STATS ChipPAC. The company’s e",
+    "tags": [
+      "AI算力",
+      "硅光",
+      "NPO",
+      "CPO",
+      "光芯片/器件",
+      "网络与交换",
+      "互联封装与材料"
+    ],
+    "collected_at": "2026-12-08T15:08:31.063410+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "3.2T",
+      "optical engine"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "JCET 提供 3.2T 光学引擎封装",
+    "translation_status": "ready"
+  },
+  {
     "id": "d1ec335d674a5450",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
@@ -112,6 +334,68 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "马斯克要做太空光通信和海底光缆竞争",
+    "translation_status": "ready"
+  },
+  {
+    "id": "86af6508c3f5ce62",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "硅光芯片厂商熹联光芯启动IPO辅导 12/7 17:05",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322305.html",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "summary": "硅光芯片厂商熹联光芯启动IPO辅导,C114讯 12月7日消息（南山）证监会IPO辅导备案公示信息显示，江苏熹联光芯科技股份有限公司启动",
+    "tags": [
+      "硅光",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-08T15:08:39.050183+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光芯片",
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "硅光芯片厂商熹联光芯启动IPO辅导 12/7 17:05",
+    "translation_status": "ready"
+  },
+  {
+    "id": "457e02c4bad4cb97",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "光芯片设备厂商圣昊光电启动IPO辅导 12/7 17:04",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322303.html",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "summary": "光芯片设备厂商圣昊光电启动IPO辅导,C114讯 12月7日消息（南山）证监会IPO辅导备案公示信息显示，河北圣昊光电股份有限公司已向河北",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-08T15:08:39.763172+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光芯片设备厂商圣昊光电启动IPO辅导 12/7 17:04",
     "translation_status": "ready"
   },
   {
@@ -6297,36 +6581,6 @@
     "translation_status": "ready"
   },
   {
-    "id": "4f3a4c26dbca70fb",
-    "source_id": "laser-focus-world",
-    "source_name": "激光世界 / Laser Focus World",
-    "source_type": "海外新闻与深度观察",
-    "title": "Standardizing CPO won't matter if the substrate supply chain can’t keep up",
-    "url": "https://www.laserfocusworld.com/optics/article/55413556/standardizing-cpo-wont-matter-if-the-substrate-supply-chain-cant-keep-up",
-    "published_at": "2026-10-28T04:00:00+00:00",
-    "summary": "The success of copackaged optics (CPO) for AI architecture depends on being able to scale the photonics-grade substrate supply chain several times faster than the pluggable-optics supply chain it’s replacing.",
-    "tags": [
-      "CPO"
-    ],
-    "collected_at": "2026-11-03T08:15:35.512930+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "知识科普与深度洞察"
-    ],
-    "priority": "优先选题",
-    "relevance_score": 88,
-    "matched_terms": [
-      "CPO"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "如果基板供应链跟不上，CPO标准化也难奏效",
-    "translation_status": "ready"
-  },
-  {
     "id": "40cb4cc93103157f",
     "source_id": "etnews",
     "source_name": "ETNews 电子新闻",
@@ -6354,6 +6608,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "LaserApps 推进用于 CPO 的低损耗光波导技术",
+    "translation_status": "ready"
+  },
+  {
+    "id": "4f3a4c26dbca70fb",
+    "source_id": "laser-focus-world",
+    "source_name": "激光世界 / Laser Focus World",
+    "source_type": "海外新闻与深度观察",
+    "title": "Standardizing CPO won't matter if the substrate supply chain can’t keep up",
+    "url": "https://www.laserfocusworld.com/optics/article/55413556/standardizing-cpo-wont-matter-if-the-substrate-supply-chain-cant-keep-up",
+    "published_at": "2026-10-28T00:00:00+00:00",
+    "summary": "The success of copackaged optics (CPO) for AI architecture depends on being able to scale the photonics-grade substrate supply chain several times faster than the pluggable-optics...",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-11-03T08:15:35.512930+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 88,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "如果基板供应链跟不上，CPO标准化也难奏效",
     "translation_status": "ready"
   },
   {
@@ -13444,6 +13728,66 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "超亿元A轮落定！这家AI光互连厂商一年狂揽超2亿",
+    "translation_status": "ready"
+  },
+  {
+    "id": "040c463f0c610a3f",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "千亿半导体龙头，超84亿买下一家光芯片企业",
+    "url": "https://www.eefocus.com/article/2131937.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-08T15:08:47.683851+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "千亿半导体龙头，超84亿买下一家光芯片企业",
+    "translation_status": "ready"
+  },
+  {
+    "id": "2c55560295d9a6c6",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "英伟达CPO 26-27年产业节奏与封测物料瓶颈",
+    "url": "https://www.eefocus.com/article/2132019.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-08T15:08:49.420386+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "热点问答"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "英伟达CPO 26-27年产业节奏与封测物料瓶颈",
     "translation_status": "ready"
   }
 ]
