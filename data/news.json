@@ -117,6 +117,255 @@
     "translation_status": "ready"
   },
   {
+    "id": "7cd72e583f4519f1",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "OE Solutions Develops High-Power Lasers for CPO",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16293",
+    "published_at": "2026-12-09T14:44:11+00:00",
+    "summary": "OE Solutions is strengthening its high-power semiconductor laser business for co-packaged optics (CPO).The company expects demand for high-power lasers to grow as optical communications expand across artificial intelligence (AI) data centers. It plans to meet rising demand by developing proprietary",
+    "tags": [
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:45.965994+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "OE Solutions 为 CPO 开发大功率激光器",
+    "translation_status": "ready"
+  },
+  {
+    "id": "834f74f6d41bd5f5",
+    "source_id": "globalfoundries",
+    "source_name": "格芯 GlobalFoundries",
+    "source_type": "企业官方新闻中心",
+    "title": "Learn more : PsiQuantum and GlobalFoundries expand silicon photonics partnership to advance utility-scale quantum computing",
+    "url": "https://gf.com/news-and-events/news/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing/",
+    "published_at": "2026-12-09T14:39:52+00:00",
+    "summary": "PsiQuantum and GF announced a three-year extension and expansion of their partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale quantum computing",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-09T17:37:06.083934+00:00",
+    "company_scope": "related",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "了解详情：PsiQuantum和格芯扩大硅光子学合作伙伴关系，以推进公用事业规模的量子计算",
+    "translation_status": "ready"
+  },
+  {
+    "id": "01f04d384fe84af0",
+    "source_id": "globalfoundries",
+    "source_name": "格芯 GlobalFoundries",
+    "source_type": "企业官方新闻中心",
+    "title": "Learn more : GlobalFoundries and U.S. Department of Commerce finalize $300 million R&D award to advance American silicon photonics leadership",
+    "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
+    "published_at": "2026-12-09T14:02:51+00:00",
+    "summary": "The latest news and insights from GlobalFoundries.",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-09T17:37:06.572880+00:00",
+    "company_scope": "related",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "了解详情：GlobalFoundries 和 U.S。美国商务部敲定 300 百万美元的 R 和 D 资助，以提升美国在硅光子学领域的领先地位",
+    "translation_status": "ready"
+  },
+  {
+    "id": "2e8f72be6468f8d2",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Marvell Extends 1.6T Copper Links to 9M With New Active Electrical Cables",
+    "url": "https://convergedigest.com/marvell-800g-1-6t-active-electrical-cables-copper-reach/",
+    "published_at": "2026-12-09T02:16:45+00:00",
+    "summary": "Marvell has begun sampling its own 800G and 1.6T active electrical cables (AECs), giving AI data center operators a copper option for links that can span neighboring racks. Marvell rates its standard 25 AWG assemblies for up to 9 meters at 800 Gbps and 6 meters at 1.6 Tbps. An optional in-line equalizer raises those limits to 12 meters and 9 meters, respectively. Marvell expects general availability in the first quarter of 2027. The launch adds finished Marvell-branded cable assemblies to an exi",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "CPO",
+      "数据中心互联",
+      "网络与交换",
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-09T17:36:29.411041+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "1.6T",
+      "active electrical cable"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "迈威尔通过新型有源电缆将 1.6T 铜缆扩展至 9M",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d2f9781e5d993700",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "东山精密51亿元加码光模块、光芯片等项目",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322413.html",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "summary": "东山精密51亿元加码光模块、光芯片等项目,C114讯 12月9日消息（南山）12月8日，东山精密公告，公司与苏州市吴中区人民政府签订《东山精密",
+    "tags": [
+      "光模块",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:34.576822+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 56,
+    "matched_terms": [
+      "光模块",
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "东山精密51亿元加码光模块、光芯片等项目",
+    "translation_status": "ready"
+  },
+  {
+    "id": "91d8d46092ac7a5d",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "跨界追“光”：阿莱德拟3.6亿元收购光模块外壳制造商 12/9 09:19",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322410.html",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "summary": "跨界追“光”：阿莱德拟3.6亿元收购光模块外壳制造商,C114讯 12月9日消息（南山）昨日，上海阿莱德实业集团股份有限公司发布《重大资产购买报告书(草案",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-09T17:36:36.186688+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "跨界追“光”：阿莱德拟3.6亿元收购光模块外壳制造商 12/9 09:19",
+    "translation_status": "ready"
+  },
+  {
+    "id": "2e58a35f9e225d1f",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "硅光、铌酸锂争风口，谁才是光芯片的“硬通货”？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30715691.html",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "硅光",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:37.067323+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光芯片",
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "硅光、铌酸锂争风口，谁才是光芯片的“硬通货”？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1ff26294d237bc84",
+    "source_id": "scintil",
+    "source_name": "Scintil Photonics",
+    "source_type": "企业官方新闻中心",
+    "title": "Scintil Photonics and SemiNex Collaborate on High-Power Integrated Lasers for DWDM Optical Compute Interconnects",
+    "url": "https://www.scintil-photonics.com/post/scintil-photonics-and-seminex-collaborate-on-high-power-integrated-lasers-for-dwdm-optical-compute-i",
+    "published_at": "2026-12-08T15:53:42+00:00",
+    "summary": "Scintil plans to offer the lasers in its LEAF Light™ product line, with 200 mW-per-laser prototypes targeted for 2027 and higher power to follow.",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:37:08.458513+00:00",
+    "company_scope": "optical",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [],
+    "selection_reason": "光通信专业企业的产品、合作或经营动态",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Scintil Photonics与SemiNex合作开发用于DWDM光计算互连的高功率集成激光器",
+    "translation_status": "ready"
+  },
+  {
     "id": "14864b427b827274",
     "source_id": "marvell",
     "source_name": "Marvell",
@@ -207,6 +456,97 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "祝贺猎奇智能登陆创业板：高速光模块贴片龙头迎来资本新起点",
+    "translation_status": "ready"
+  },
+  {
+    "id": "60a9c9d1ff8eb435",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "磷化铟比稀土还缺？光芯片暗藏“养成系”金贵感！",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210008-8420-30715566.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:41.246864+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片",
+      "磷化铟"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "磷化铟比稀土还缺？光芯片暗藏“养成系”金贵感！",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3cfa826c5da20d92",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "从铜互连到光互连：CPO技术升级，将给材料产业带来哪些新需求？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30715564.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-09T17:36:42.172593+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光互连",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "从铜互连到光互连：CPO技术升级，将给材料产业带来哪些新需求？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3097e5cfd1756d83",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "5亿美元！杰普特拿下北美AI光连接大单，MPO/MMC这条赛道藏不住了",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30715579.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-09T17:36:43.028485+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "MPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "5亿美元！杰普特拿下北美AI光连接大单，MPO/MMC这条赛道藏不住了",
     "translation_status": "ready"
   },
   {
@@ -912,7 +1252,7 @@
     "title": "SK hynix Prepares PCIe 6.0 SSD Production for 2027",
     "url": "https://www.thelec.net/news/articleView.html?idxno=16064",
     "published_at": "2026-12-01T08:27:55+00:00",
-    "summary": "Following Samsung Electronics and Micron Technology, SK hynix is preparing to produce enterprise solid-state drives (SSDs) supporting PCI Express (PCIe) 6.0, a high-speed data transfer standard. Industry sources expect SK hynix to begin mass production in the second half of next year.According to in",
+    "summary": "Following Samsung Electronics and Micron Technology, SK hynix is preparing to produce ente",
     "tags": [
       "高速电互联"
     ],
@@ -7220,7 +7560,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -7243,7 +7583,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "translation_status": "ready"
   },
   {
@@ -13788,6 +14128,127 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "英伟达CPO 26-27年产业节奏与封测物料瓶颈",
+    "translation_status": "ready"
+  },
+  {
+    "id": "e965c477a3d61060",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "Beacon raises $20m to deliver chip-scale laser systems on silicon",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/beacon-081226.shtml",
+    "published_at": "",
+    "summary": "Firm is commercializing integrated photonics technology to scale precision lasers for quantum computing, AI infrastructure and defense.",
+    "tags": [
+      "AI算力",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:29.637314+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "laser"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Beacon筹集$20m资金，用于提供基于硅的芯片级激光系统",
+    "translation_status": "ready"
+  },
+  {
+    "id": "ea4cd0e8e7c4aef2",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "格恩半导体：率先实现氮化镓激光芯片规模量产，三安系老兵带队冲刺A股",
+    "url": "https://www.tmtpost.com/8234451.html",
+    "published_at": "",
+    "summary": "从板房建厂到IPO辅导，三安系老兵用了五年，试图打破日德在这一细分领域的长期垄断。",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-09T17:36:41.031758+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "格恩半导体：率先实现氮化镓激光芯片规模量产，三安系老兵带队冲刺A股",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d864f73a37f9402d",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "开盘暴涨361%！江苏光模块设备龙头敲钟了，中际旭创是大客户",
+    "url": "https://www.eefocus.com/article/2132508.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-09T17:36:45.658895+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "开盘暴涨361%！江苏光模块设备龙头敲钟了，中际旭创是大客户",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f61f3a1fd87dfab0",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "中一签暴赚20万！苏州猎奇智能登陆创业板，AI光模块“卖铲人”站上风口",
+    "url": "https://www.eefocus.com/article/2132531.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-09T17:36:50.038727+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "中一签暴赚20万！苏州猎奇智能登陆创业板，AI光模块“卖铲人”站上风口",
     "translation_status": "ready"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T15:09:26.871007+00:00",
+  "run_at": "2026-12-09T17:37:46.295590+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -273,7 +273,7 @@
       "source_id": "c114",
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
-      "found": 3,
+      "found": 2,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -283,7 +283,7 @@
       "source_id": "ofweek",
       "url": "https://fiber.ofweek.com/",
       "group": "国内行业媒体",
-      "found": 6,
+      "found": 5,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -383,10 +383,11 @@
       "url": "https://www.huxiu.com/",
       "group": "科技与商业媒体",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out. (read timeout=6)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "钛媒体 / TMTPost",
@@ -527,7 +528,7 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 1,
+      "found": 2,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -570,7 +571,7 @@
       "source_id": "eefocus",
       "url": "https://www.eefocus.com/",
       "group": "国内半导体媒体",
-      "found": 4,
+      "found": 3,
       "errors": [],
       "warnings": [
         "部分详情页无法读取，保留列表标题与原文入口"
@@ -594,10 +595,12 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 1,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x72d37ca51a90>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "NIST CHIPS 美国半导体产业投资",
@@ -796,7 +799,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "页面未返回可解析的新闻列表"
+        "HTTPSConnectionPool(host='www.linkteltech.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linkteltech.com.cn', port=443) at 0x72d35bf29510>, 'Connection to www.linkteltech.com.cn timed ou"
       ],
       "warnings": [],
       "status": "error"
@@ -986,11 +989,13 @@
       "source_id": "sumitomo-electric",
       "url": "https://sumitomoelectric.com/",
       "group": "企业官方新闻中心",
-      "found": 3,
+      "found": 0,
       "errors": [],
-      "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://sumitomoelectric.com/pr-news-articles?type=2"
+      "warnings": [
+        "新闻栏目暂未读取，尝试首页公开条目"
+      ],
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "古河电工",
@@ -1113,7 +1118,7 @@
       "source_id": "globalfoundries",
       "url": "https://gf.com/",
       "group": "企业官方新闻中心",
-      "found": 1,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok",
@@ -1135,12 +1140,11 @@
       "url": "https://www.tsmc.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
-      "warnings": [
-        "新闻栏目暂未读取，尝试首页公开条目"
+      "errors": [
+        "403 Client Error: Forbidden for url: https://www.tsmc.com/"
       ],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "warnings": [],
+      "status": "error"
     },
     {
       "source": "意法半导体 ST",
@@ -1442,11 +1446,9 @@
       "source_id": "fiberhome",
       "url": "https://www.fiberhome.com/xwzx.html",
       "group": "企业官方新闻中心",
-      "found": 1,
+      "found": 2,
       "errors": [],
-      "warnings": [
-        "部分详情页无法读取，保留列表标题与原文入口"
-      ],
+      "warnings": [],
       "status": "ok"
     },
     {
@@ -1455,10 +1457,11 @@
       "url": "https://www.h3c.com/cn/About_H3C/News_Media/Company_News/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "500 Server Error: Internal Server Error for url: https://www.h3c.com/cn/About_H3C/News_Media/Company_News/"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "锐捷网络",
@@ -1605,8 +1608,8 @@
       "status": "error"
     }
   ],
-  "total_stored": 458,
-  "editorial_selected": 396,
+  "total_stored": 473,
+  "editorial_selected": 411,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,
