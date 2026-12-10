@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T17:37:46.295590+00:00",
+  "run_at": "2026-12-10T19:12:50.909833+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -27,7 +27,7 @@
       "source_id": "converge-digest",
       "url": "https://convergedigest.com/",
       "group": "海外新闻与深度观察",
-      "found": 3,
+      "found": 4,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -37,7 +37,7 @@
       "source_id": "semiconductor-engineering",
       "url": "https://semiengineering.com/knowledge_centers/data-movement/photonics/",
       "group": "海外新闻与深度观察",
-      "found": 8,
+      "found": 10,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -58,7 +58,7 @@
       "source_id": "semiconductor-today",
       "url": "https://semiconductor-today.com/",
       "group": "海外新闻与深度观察",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -68,7 +68,7 @@
       "source_id": "laser-focus-world",
       "url": "https://www.laserfocusworld.com/home",
       "group": "海外新闻与深度观察",
-      "found": 3,
+      "found": 4,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -88,11 +88,10 @@
       "source_id": "optics-org",
       "url": "https://optics.org/",
       "group": "海外新闻与深度观察",
-      "found": 0,
+      "found": 1,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "NVIDIA",
@@ -111,21 +110,22 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Marvell",
       "source_id": "marvell",
       "url": "https://www.marvell.com/company/newsroom/press-releases.html",
       "group": "企业官方新闻中心",
-      "found": 3,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "403 Client Error: Forbidden for url: https://www.marvell.com/company/newsroom/press-releases.html"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "Coherent",
@@ -133,11 +133,10 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Lumentum",
@@ -230,10 +229,12 @@
       "source_id": "oif",
       "url": "https://www.oiforum.com/",
       "group": "技术标准与学术研究",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.oiforum.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.oiforum.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "以太网联盟 / Ethernet Alliance",
@@ -273,7 +274,7 @@
       "source_id": "c114",
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
-      "found": 2,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -383,11 +384,10 @@
       "url": "https://www.huxiu.com/",
       "group": "科技与商业媒体",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out. (read timeout=6)"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "钛媒体 / TMTPost",
@@ -528,7 +528,7 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -595,12 +595,10 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x72d37ca51a90>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
-      ],
+      "found": 3,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "NIST CHIPS 美国半导体产业投资",
@@ -686,7 +684,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "520 Server Error: <none> for url: https://ayarlabs.com/news/"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -731,7 +729,7 @@
       "group": "会议与展会",
       "found": 0,
       "errors": [
-        "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -799,7 +797,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.linkteltech.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linkteltech.com.cn', port=443) at 0x72d35bf29510>, 'Connection to www.linkteltech.com.cn timed ou"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -989,13 +987,11 @@
       "source_id": "sumitomo-electric",
       "url": "https://sumitomoelectric.com/",
       "group": "企业官方新闻中心",
-      "found": 0,
+      "found": 3,
       "errors": [],
-      "warnings": [
-        "新闻栏目暂未读取，尝试首页公开条目"
-      ],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "warnings": [],
+      "status": "ok",
+      "resolved_news_url": "https://sumitomoelectric.com/pr-news-articles?type=2"
     },
     {
       "source": "古河电工",
@@ -1140,11 +1136,11 @@
       "url": "https://www.tsmc.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.tsmc.com/"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "resolved_news_url": "https://pr.tsmc.com/english/latest-news",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "意法半导体 ST",
@@ -1152,11 +1148,11 @@
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "resolved_news_url": "https://newsroom.st.com/",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "OpenLight",
@@ -1457,11 +1453,10 @@
       "url": "https://www.h3c.com/cn/About_H3C/News_Media/Company_News/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "500 Server Error: Internal Server Error for url: https://www.h3c.com/cn/About_H3C/News_Media/Company_News/"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "锐捷网络",
@@ -1608,10 +1603,10 @@
       "status": "error"
     }
   ],
-  "total_stored": 474,
-  "editorial_selected": 412,
+  "total_stored": 490,
+  "editorial_selected": 428,
   "rules_version": "2026-11-03.3",
-  "pending_title_translations": 0,
+  "pending_title_translations": 7,
   "configured": 145,
   "automatic": 132,
   "procurement_imported": 27

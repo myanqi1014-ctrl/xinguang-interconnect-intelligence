@@ -117,6 +117,376 @@
     "translation_status": "ready"
   },
   {
+    "id": "27f0da02f3aae0e0",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Lucidean Raises $44M Series A for 400G-per-Lane Optical Interconnects",
+    "url": "https://convergedigest.com/lucidean-raises-44m-series-a-for-400g-per-lane-ai-data-center-optical-interconnects/",
+    "published_at": "2026-12-10T17:05:00+00:00",
+    "summary": "Lucidean, a Santa Barbara, California-based optical interconnect startup, raised $44 million in Series A funding led by Socratic Partners to commercialize optical connectivity solutions aimed at eliminating data movement bottlenecks inside large-scale AI data centers. New strategic and institutional participants Intel Capital, Hudson River Trading, and Acclimate Ventures joined returning investors Koch Disruptive Technologies, Entrada Ventures, Foothill Ventures, M Ventures, and Cerberus Venture",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "CPO",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-10T19:11:32.129025+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical interconnect"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "bd7818a22b9a4bda",
+    "source_id": "gigalight",
+    "source_name": "易飞扬 GIGALIGHT",
+    "source_type": "企业官方新闻中心",
+    "title": "流片是资格赛，量产才是决赛",
+    "url": "https://www.gigalight.com.cn/news-events/insights-9701.html",
+    "published_at": "2026-12-10T09:07:40+00:00",
+    "summary": "——Ayar Labs与联发科在台积电COUPE上流片单波长200G光引擎，真正的闸门是封装良率与光源，国内要 […]",
+    "tags": [],
+    "collected_at": "2026-12-10T19:12:06.527662+00:00",
+    "company_scope": "optical",
+    "company_segment": "光模块与有源光缆",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [],
+    "selection_reason": "光通信专业企业的产品、合作或经营动态",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "流片是资格赛，量产才是决赛",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b7a8d4444ac42069",
+    "source_id": "gigalight",
+    "source_name": "易飞扬 GIGALIGHT",
+    "source_type": "企业官方新闻中心",
+    "title": "FAU与MPO在光模块器件封装中的应用发展趋势调研报告",
+    "url": "https://www.gigalight.com.cn/news-events/insights-9698.html",
+    "published_at": "2026-12-10T08:42:29+00:00",
+    "summary": "一、背景 随着 5G 通信、数据中心互联（DCI）、人工智能算力集群以及 400G/800G 乃至 1.6T […]",
+    "tags": [
+      "光模块",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-10T19:12:06.528088+00:00",
+    "company_scope": "optical",
+    "company_segment": "光模块与有源光缆",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 56,
+    "matched_terms": [
+      "光模块",
+      "MPO",
+      "封装"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "FAU与MPO在光模块器件封装中的应用发展趋势调研报告",
+    "translation_status": "ready"
+  },
+  {
+    "id": "531d05fdc2ead053",
+    "source_id": "semiconductor-engineering",
+    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
+    "source_type": "海外新闻与深度观察",
+    "title": "Closing The Silicon Photonics Verification Gap",
+    "url": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+    "published_at": "2026-12-10T08:06:36+00:00",
+    "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-10T19:11:33.908552+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "3aaa1c84cc987263",
+    "source_id": "semiconductor-engineering",
+    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
+    "source_type": "海外新闻与深度观察",
+    "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
+    "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
+    "published_at": "2026-12-10T08:01:28+00:00",
+    "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
+    "tags": [
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-10T19:11:33.910017+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "PCIe"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "bb778cd4e30228c5",
+    "source_id": "laser-focus-world",
+    "source_name": "激光世界 / Laser Focus World",
+    "source_type": "海外新闻与深度观察",
+    "title": "Photonic integration: Advanced packaging enables next-gen applications",
+    "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
+    "published_at": "2026-12-10T05:00:00+00:00",
+    "summary": "Photonic interposers, photonic wire bonding, and new electro-optic materials are turning advanced packaging into the engine of next-generation copackaged optics, AI infrastructure, and quantum photonics.",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2026-12-10T19:11:31.866495+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "packaging"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "bba2e3a71bf6c00b",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "GlobalFoundries Finalizes $300M U.S. Award to Advance Silicon Photonics",
+    "url": "https://convergedigest.com/globalfoundries-finalizes-300m-us-award-to-advance-silicon-photonics/",
+    "published_at": "2026-12-10T01:31:00+00:00",
+    "summary": "GlobalFoundries (GF) and the U.S. Department of Commerce have finalized an agreement for up to $300 million in research and development funding to advance domestic silicon photonics manufacturing and integration technologies. The agreement, announced December 9, 2026, supports the establishment of a U.S. Photonics Technology Center and the development of advanced optical interconnect technologies for AI infrastructure. The five-year initiative will focus on silicon photonics and advanced packagi",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "硅光",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联",
+      "网络与交换",
+      "互联封装与材料"
+    ],
+    "collected_at": "2026-12-10T19:11:32.157980+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "4166f57e6bcd6511",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership",
+    "url": "https://convergedigest.com/psiquantum-globalfoundries-expand-silicon-photonics-360m-quantum/",
+    "published_at": "2026-12-10T00:07:00+00:00",
+    "summary": "PsiQuantum and GlobalFoundries have signed a three-year extension and expansion of their silicon photonics manufacturing partnership to produce photonic integrated circuits (PICs) and electronic integrated circuits (EICs) for utility-scale, fault-tolerant quantum computers. Under the expanded nine-figure agreement, PsiQuantum expects its total investment in the program—spanning development and high-volume wafer manufacturing at GlobalFoundries’ 300mm fabrication facility in Malta, New York—to re",
+    "tags": [
+      "AI算力",
+      "硅光",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-10T19:11:32.175503+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "422c5c55752c0748",
+    "source_id": "optics-org",
+    "source_name": "光学网 / optics.org",
+    "source_type": "海外新闻与深度观察",
+    "title": "GlobalFoundries and U.S. Department of Commerce agree $300 M R&D award to advance silicon photonics",
+    "url": "https://optics.org/news/globalfoundries-and-u.s.-department-of-commerce-agree-300-m-randd-award-to-advance-silicon-photonics",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "summary": "…and PsiQuantum and GF expand silicon photonics partnership focused on quantum computing.",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-10T19:11:33.086938+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "562c73566a087846",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "专访中国电信霍晓莉:从百公里到千公里,空芯光纤走向骨干算力互联",
+    "url": "https://www.c114.com.cn/news/117/a1322489.html",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "summary": "专访中国电信霍晓莉：从百公里到千公里，空芯光纤走向骨干算力互联,C114讯 12月10日消息 从十公里到百公里到千公里，在最近两三年时间里，空芯光纤在现网的传输距离",
+    "tags": [],
+    "collected_at": "2026-12-10T19:11:37.231002+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "关键人物访谈"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "光纤"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "专访中国电信霍晓莉:从百公里到千公里,空芯光纤走向骨干算力互联",
+    "translation_status": "ready"
+  },
+  {
+    "id": "38c7b84e2f9a309c",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "17亿资金急转弯！剑桥科技“加仓”光模块产能",
+    "url": "https://fiber.ofweek.com/2026-12/ART-8100-2100-30716076.html",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-10T19:11:37.735708+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "17亿资金急转弯！剑桥科技“加仓”光模块产能",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3e144ba41478ba54",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "锐分析：从豪威收购镭芯到东山自建扩产，InP光芯片进入集中投入期",
+    "url": "https://www.c-fol.net/news/7_202612/20261210233344.html",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "summary": "光纤在线讯：资本可以一夜之间砸向一座厂房，但良率、认证和材料配套，只能靠时间堆出来。",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-10T19:11:37.004369+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "锐分析：从豪威收购镭芯到东山自建扩产，InP光芯片进入集中投入期",
+    "translation_status": "ready"
+  },
+  {
     "id": "7cd72e583f4519f1",
     "source_id": "the-elec",
     "source_name": "The Elec",
@@ -248,7 +618,7 @@
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
     "source_type": "国内行业媒体",
-    "title": "东山精密51亿元加码光模块、光芯片等项目",
+    "title": "东山精密51亿元加码光模块、光芯片等项目 12/9 09:24",
     "url": "https://www.c114.com.cn/ftth/5472/a1322413.html",
     "published_at": "2026-12-09T00:00:00+00:00",
     "summary": "东山精密51亿元加码光模块、光芯片等项目,C114讯 12月9日消息（南山）12月8日，东山精密公告，公司与苏州市吴中区人民政府签订《东山精密",
@@ -272,7 +642,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "东山精密51亿元加码光模块、光芯片等项目",
+    "title_zh": "东山精密51亿元加码光模块、光芯片等项目 12/9 09:24",
     "translation_status": "ready"
   },
   {
@@ -11239,6 +11609,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "50fd57b65b948a5f",
+    "source_id": "htgd",
+    "source_name": "亨通光电",
+    "source_type": "企业官方新闻中心",
+    "title": "2026-01 19 AI算力革命背后的技术博弈：空芯光纤成云巨头必争之地，供应短缺催生产业竞速 2026年1月8日，亚马逊云科技（AWS）核心网络副总裁马特·雷德正式宣布，经过近一年的技术验证，AWS已成功部署空芯光纤（HCF）连接旗下10个核心数据中心。这一里程…",
+    "url": "https://www.htgd.com.cn/xq/article/5786.html",
+    "published_at": "2026-01-08T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2026-12-10T19:11:57.321208+00:00",
+    "company_scope": "related",
+    "company_segment": "光纤光缆与材料",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "光纤"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026-01 19 AI算力革命背后的技术博弈：空芯光纤成云巨头必争之地，供应短缺催生产业竞速 2026年1月8日，亚马逊云科技（AWS）核心网络副总裁马特·雷德正式宣布，经过近一年的技术验证，AWS已成功部署空芯光纤（HCF）连接旗下10个核心数据中心。这一里程…",
+    "translation_status": "ready"
+  },
+  {
     "id": "fb76a01568441f6c",
     "source_id": "tmtpost",
     "source_name": "钛媒体 / TMTPost",
@@ -14281,6 +14681,98 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "中一签暴赚20万！苏州猎奇智能登陆创业板，AI光模块“卖铲人”站上风口",
+    "translation_status": "ready"
+  },
+  {
+    "id": "93de95278ef8a3db",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "硅光元年，国产芯片产业链机会来了？",
+    "url": "https://www.tmtpost.com/8236056.html",
+    "published_at": "",
+    "summary": "国产硅光产业链正走入“繁华与暗礁”并存的突围场。",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-10T19:11:41.384716+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "硅光元年，国产芯片产业链机会来了？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "bb38cc681d942224",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "1400亿苏州制造大厂，砸20亿搞光芯片",
+    "url": "https://www.eefocus.com/article/2133278.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-10T19:11:46.535339+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "1400亿苏州制造大厂，砸20亿搞光芯片",
+    "translation_status": "ready"
+  },
+  {
+    "id": "a260a41d2a851c22",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "青锋半导体双线押注CPO与玻璃基板",
+    "url": "https://www.eefocus.com/article/2133372.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "CPO",
+      "互联封装与材料"
+    ],
+    "collected_at": "2026-12-10T19:11:48.194470+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO",
+      "玻璃基板"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "青锋半导体双线押注CPO与玻璃基板",
     "translation_status": "ready"
   }
 ]
