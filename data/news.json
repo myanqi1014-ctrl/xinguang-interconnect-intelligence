@@ -649,6 +649,38 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "2026年中国电信福建公司光模块集中采购项目招标公告",
+    "url": "https://www.bidcenter.com.cn/news-458143974-1.html",
+    "published_at": "2026-12-07T00:00:00+08:00",
+    "summary": "光模块集中采购，公开正文列有10G、25G多种规格，合同有效期2年，交货地点为福建省内。",
+    "verification_note": "已读取采招网公开详情，核实标题、发布日期、产品规格及投标截止时间。发布日期仅精确到日，以当日零点表示；正文存在模板残留，采购人、编号、数量和预算部分遮蔽，未补全，也未采用摘要预算或推断当前有效状态。",
+    "checked_at": "2026-12-10",
+    "deadline": "2026-12-28T09:00:00+08:00",
+    "id": "f90dc196c8e356bd",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-10T04:04:23.617435+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "2026年中国电信福建公司光模块集中采购项目招标公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "d1ec335d674a5450",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
