@@ -117,6 +117,156 @@
     "translation_status": "ready"
   },
   {
+    "id": "937a7e9781681437",
+    "source_id": "semiconductor-engineering",
+    "source_name": "半导体工程·光子专题 / Semiconductor Engineering",
+    "source_type": "海外新闻与深度观察",
+    "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
+    "url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
+    "published_at": "2026-12-11T08:01:00+00:00",
+    "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-11T20:25:53.613334+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "silicon photonics"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "从多边形回到几何：完成硅光子验证流程",
+    "translation_status": "ready"
+  },
+  {
+    "id": "19b998c64b383a38",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "Panmnesia, OSS to Develop CXL Switch Tray for AI Data Centers",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16361",
+    "published_at": "2026-12-11T00:19:24+00:00",
+    "summary": "Panmnesia is partnering with US high-performance computing company One Stop Systems (OSS) to jointly develop a Compute Express Link (CXL) switch tray for artificial intelligence (AI) data centers.Panmnesia said Dec. 10 it will combine its proprietary PCIe 6.4-CXL 3.2 Fusion Switch with OSS\\'s expansi",
+    "tags": [
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-11T20:26:08.552783+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "CXL"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
+    "id": "df7fdfdd181cc1c6",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "铭普光磁定增12.83亿加码光通信 12/11 21:39",
+    "url": "https://www.c114.com.cn/news/16/a1322627.html",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "summary": "铭普光磁定增12.83亿加码光通信,C114讯 12月11日消息（南山）近期，铭普光磁拟发行拟募集资金不超过128290.64万元(含本",
+    "tags": [],
+    "collected_at": "2026-12-11T20:26:00.482433+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "铭普光磁定增12.83亿加码光通信 12/11 21:39",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1e6408f4a4eb29cf",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "从猎奇智能上市，看国产光模块装备的“量产突围”",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30716104.html",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-11T20:25:58.107393+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "从猎奇智能上市，看国产光模块装备的“量产突围”",
+    "translation_status": "ready"
+  },
+  {
+    "id": "8f2834dfc83b8aee",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "EUV Laser Supplier TRUMPF Targets Optical Packaging Market",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16366",
+    "published_at": "2026-12-10T22:48:30+00:00",
+    "summary": "German laser equipment maker TRUMPF said Dec. 10 it is entering the next-generation semiconductor packaging market, targeting co-packaged optics (CPO) and synthetic diamond-based technologies.“We expect the CPO market to grow over the next five to 10 years,” Berthold Schmidt, chief technology office",
+    "tags": [
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-11T20:26:08.555287+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "laser",
+      "packaging"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "EUV激光器供应商TRUMPF瞄准光器件封装市场",
+    "translation_status": "ready"
+  },
+  {
     "id": "27f0da02f3aae0e0",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -402,7 +552,7 @@
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
     "source_type": "国内行业媒体",
-    "title": "专访中国电信霍晓莉:从百公里到千公里,空芯光纤走向骨干算力互联",
+    "title": "专访中国电信霍晓莉：从百公里到千公里，空芯光纤走向骨干算力互联 12/10 10:37",
     "url": "https://www.c114.com.cn/news/117/a1322489.html",
     "published_at": "2026-12-10T00:00:00+00:00",
     "summary": "专访中国电信霍晓莉：从百公里到千公里，空芯光纤走向骨干算力互联,C114讯 12月10日消息 从十公里到百公里到千公里，在最近两三年时间里，空芯光纤在现网的传输距离",
@@ -422,7 +572,7 @@
     ],
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
-    "title_zh": "专访中国电信霍晓莉:从百公里到千公里,空芯光纤走向骨干算力互联",
+    "title_zh": "专访中国电信霍晓莉：从百公里到千公里，空芯光纤走向骨干算力互联 12/10 10:37",
     "translation_status": "ready"
   },
   {
@@ -920,6 +1070,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "6e3209557c78e5ef",
+    "source_id": "fiberhome",
+    "source_name": "烽火通信",
+    "source_type": "企业官方新闻中心",
+    "title": "光通信行业首家！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
+    "url": "https://www.fiberhome.com/xwzx/20261208/48684.html",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "summary": "烽火通信科技股份有限公司(股票代码:SH600498)主营业务立足于光通信,深入拓展至信息技术与通信技术融合而生的广泛领城,成为我国智慧城市,行业信息化,智能化应用等领域的核心企业",
+    "tags": [],
+    "collected_at": "2026-12-11T20:26:37.717796+00:00",
+    "company_scope": "related",
+    "company_segment": "互联芯片与系统",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信行业首家！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
+    "translation_status": "ready"
+  },
+  {
     "id": "6ea3e4c91f6a129f",
     "source_id": "the-elec",
     "source_name": "The Elec",
@@ -1138,6 +1316,34 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "光芯片设备厂商圣昊光电启动IPO辅导 12/7 17:04",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f4f921b0fdb95c13",
+    "source_id": "fiberhome",
+    "source_name": "烽火通信",
+    "source_type": "企业官方新闻中心",
+    "title": "Fiber for AI｜《漫话空芯》系列三｜金融交易拼速度？空芯光纤已经上场！ 2026.12.07",
+    "url": "https://www.fiberhome.com/xwzx/20261207/48678.html",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "summary": "烽火通信科技股份有限公司(股票代码:SH600498)主营业务立足于光通信,深入拓展至信息技术与通信技术融合而生的广泛领城,成为我国智慧城市,行业信息化,智能化应用等领域的核心企业",
+    "tags": [],
+    "collected_at": "2026-12-11T20:26:38.768070+00:00",
+    "company_scope": "related",
+    "company_segment": "互联芯片与系统",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "光纤"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Fiber for AI｜《漫话空芯》系列三｜金融交易拼速度？空芯光纤已经上场！ 2026.12.07",
     "translation_status": "ready"
   },
   {
@@ -7962,7 +8168,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -7985,7 +8191,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "translation_status": "ready"
   },
   {
@@ -10751,6 +10957,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "e8544b8f6590873b",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
+    "url": "https://www.tmtpost.com/8237630.html",
+    "published_at": "2026-06-30T00:00:00+00:00",
+    "summary": "宝利国际的第二曲线就在眼前。",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-11T20:26:03.622150+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
+    "translation_status": "ready"
+  },
+  {
     "id": "663b35555706f594",
     "source_id": "trendforce",
     "source_name": "TrendForce 集邦咨询",
@@ -10993,7 +11229,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
+    "title": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
     "url": "https://www.tfcsz.com/news/1036.html",
     "published_at": "2026-04-20T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -11016,7 +11252,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
+    "title_zh": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
     "translation_status": "ready"
   },
   {
@@ -14773,6 +15009,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "青锋半导体双线押注CPO与玻璃基板",
+    "translation_status": "ready"
+  },
+  {
+    "id": "07b02f6c5f2730c3",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "头部大厂数据中心白名单拆解：260+品类内外资格局，供配电、液冷、消防、光通信国产化差异",
+    "url": "https://www.eefocus.com/article/2134310.html",
+    "published_at": "",
+    "summary": "2026年AI算力基建的爆发，不止是项目数量的增长，更是供应链体系的一次深度重构，头部数据中心厂商的设备采购逻辑，已经从多品牌竞价转向白名单内闭环筛选。没有进入核心名录的品牌，哪怕价格再低，也很难触达核心项目。",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2026-12-11T20:26:08.205622+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "头部大厂数据中心白名单拆解：260+品类内外资格局，供配电、液冷、消防、光通信国产化差异",
     "translation_status": "ready"
   }
 ]

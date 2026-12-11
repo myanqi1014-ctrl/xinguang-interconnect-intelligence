@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T19:12:50.909833+00:00",
+  "run_at": "2026-12-11T20:27:02.970600+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -27,7 +27,7 @@
       "source_id": "converge-digest",
       "url": "https://convergedigest.com/",
       "group": "海外新闻与深度观察",
-      "found": 4,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -37,7 +37,7 @@
       "source_id": "semiconductor-engineering",
       "url": "https://semiengineering.com/knowledge_centers/data-movement/photonics/",
       "group": "海外新闻与深度观察",
-      "found": 10,
+      "found": 11,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -110,22 +110,21 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Marvell",
       "source_id": "marvell",
       "url": "https://www.marvell.com/company/newsroom/press-releases.html",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.marvell.com/company/newsroom/press-releases.html"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "Coherent",
@@ -133,10 +132,11 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Lumentum",
@@ -274,7 +274,7 @@
       "source_id": "c114",
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
-      "found": 3,
+      "found": 2,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -384,10 +384,11 @@
       "url": "https://www.huxiu.com/",
       "group": "科技与商业媒体",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "Response ended prematurely"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "钛媒体 / TMTPost",
@@ -528,7 +529,7 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 1,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -571,11 +572,9 @@
       "source_id": "eefocus",
       "url": "https://www.eefocus.com/",
       "group": "国内半导体媒体",
-      "found": 3,
+      "found": 2,
       "errors": [],
-      "warnings": [
-        "部分详情页无法读取，保留列表标题与原文入口"
-      ],
+      "warnings": [],
       "status": "ok"
     },
     {
@@ -595,10 +594,12 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 3,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x7209d7d18d10>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "NIST CHIPS 美国半导体产业投资",
@@ -684,7 +685,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "页面未返回可解析的新闻列表"
+        "520 Server Error: <none> for url: https://ayarlabs.com/news/"
       ],
       "warnings": [],
       "status": "error"
@@ -729,7 +730,7 @@
       "group": "会议与展会",
       "found": 0,
       "errors": [
-        "页面未返回可解析的新闻列表"
+        "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "warnings": [],
       "status": "error"
@@ -773,7 +774,7 @@
       "source_id": "hisense-broadband",
       "url": "https://hbmt.hisense.com/",
       "group": "企业官方新闻中心",
-      "found": 4,
+      "found": 3,
       "errors": [],
       "warnings": [],
       "status": "ok",
@@ -1137,9 +1138,10 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "新闻栏目暂未读取，尝试首页公开条目"
+      ],
       "status": "empty",
-      "resolved_news_url": "https://pr.tsmc.com/english/latest-news",
       "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
@@ -1148,11 +1150,11 @@
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "resolved_news_url": "https://newsroom.st.com/",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "OpenLight",
@@ -1442,7 +1444,7 @@
       "source_id": "fiberhome",
       "url": "https://www.fiberhome.com/xwzx.html",
       "group": "企业官方新闻中心",
-      "found": 2,
+      "found": 4,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -1603,10 +1605,10 @@
       "status": "error"
     }
   ],
-  "total_stored": 490,
-  "editorial_selected": 428,
+  "total_stored": 499,
+  "editorial_selected": 437,
   "rules_version": "2026-11-03.3",
-  "pending_title_translations": 0,
+  "pending_title_translations": 1,
   "configured": 145,
   "automatic": 132,
   "procurement_imported": 27
