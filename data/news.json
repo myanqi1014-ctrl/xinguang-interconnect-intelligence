@@ -117,6 +117,41 @@
     "translation_status": "ready"
   },
   {
+    "id": "c8220e9983a347e5",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Samsung Shows 4 nm CPO Engine Designed for 224 Gbps",
+    "url": "https://convergedigest.com/samsung-4nm-cpo-224-gbps-optical-engine/",
+    "published_at": "2026-12-14T17:00:22+00:00",
+    "summary": "Samsung Electronics demonstrated a co-packaged optics (CPO) engine designed to send 224 Gbps of data over seven wavelengths and uses an eighth to carry a shared 16 GHz clock. The design eliminates the need for a separate clock and data recovery circuit on each receive lane, Samsung researchers reported at IEEE IEDM 2026. The team paired a 4 nm FinFET electronic chip with a photonic chip fabricated on a 300 mm silicon photonics platform. Samsung used thermocompression bonding to join the chips an",
+    "tags": [
+      "硅光",
+      "NPO",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-14T20:22:23.816333+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "三星展示专为 224 Gbps 设计的 4 nm CPO 引擎",
+    "translation_status": "ready"
+  },
+  {
     "id": "74a7aed69936b33f",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",
@@ -144,6 +179,34 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "光模块2026年盘点：行业在狂飙与退潮中重新学会定价",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f6422e8d51241ddb",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "2026-12-14 22:37 美股光通信股涨幅扩大，Coherent涨超6%",
+    "url": "https://www.tmtpost.com/nictation/8240178.html",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "summary": "钛媒体App 12月14日，美股光通信股涨幅扩大，Coherent涨超6%，Ciena科技、迈威尔科技、Lumentum涨超5%。（科股宝播报）",
+    "tags": [],
+    "collected_at": "2026-12-14T20:22:36.910561+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026-12-14 22:37 美股光通信股涨幅扩大，Coherent涨超6%",
     "translation_status": "ready"
   },
   {
@@ -8226,7 +8289,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -8249,7 +8312,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "translation_status": "ready"
   },
   {
@@ -11287,7 +11350,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "url": "https://www.tfcsz.com/news/1036.html",
     "published_at": "2026-04-20T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -11310,7 +11373,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title_zh": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "translation_status": "ready"
   },
   {
@@ -11930,6 +11993,34 @@
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
     "title_zh": "2026-01 19 AI算力革命背后的技术博弈：空芯光纤成云巨头必争之地，供应短缺催生产业竞速 2026年1月8日，亚马逊云科技（AWS）核心网络副总裁马特·雷德正式宣布，经过近一年的技术验证，AWS已成功部署空芯光纤（HCF）连接旗下10个核心数据中心。这一里程…",
+    "translation_status": "ready"
+  },
+  {
+    "id": "9224e1a8942a81ad",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "光通信业务半年收入同增187%，实控人放解禁后累计套现超5亿元。",
+    "url": "https://www.tmtpost.com/8239961.html",
+    "published_at": "2026-01-06T00:00:00+00:00",
+    "summary": "光通信业务半年收入同增187%，实控人放解禁后累计套现超5亿元。",
+    "tags": [],
+    "collected_at": "2026-12-14T20:22:33.988687+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信业务半年收入同增187%，实控人放解禁后累计套现超5亿元。",
     "translation_status": "ready"
   },
   {
