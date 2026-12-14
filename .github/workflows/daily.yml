@@ -54,9 +54,33 @@ jobs:
           git add data/news.json data/collection_log.json config/title_translations.json
           git diff --cached --quiet || git commit -m "chore: daily official news collection"
           git push
+      - name: Prepare and validate public site
+        run: |
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+          target = Path('_site')
+          target.mkdir(exist_ok=True)
+          files = ['index.html', 'style.css', 'app.js', 'data/news.json',
+                   'data/collection_log.json', 'config/sources.json',
+                   'config/company_catalog.json', 'config/company_catalog.csv']
+          for name in files:
+              source = Path(name)
+              if not source.is_file() or source.stat().st_size == 0:
+                  raise SystemExit(f'Missing or empty site file: {name}')
+              if source.suffix == '.json':
+                  json.loads(source.read_text(encoding='utf-8'))
+              destination = target / name
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(source, destination)
+              if destination.read_bytes() != source.read_bytes():
+                  raise SystemExit(f'Site copy mismatch: {name}')
+          (target / '.nojekyll').touch()
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - uses: actions/deploy-pages@v4
         id: deployment
