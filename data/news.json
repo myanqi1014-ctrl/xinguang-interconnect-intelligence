@@ -117,6 +117,151 @@
     "translation_status": "ready"
   },
   {
+    "id": "6e8f4ffab076583e",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "QRT Develops Radiation Testing Technology for Space Data Center Chips",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16459",
+    "published_at": "2026-12-15T02:57:45+00:00",
+    "summary": "QRT is developing radiation evaluation technology for artificial intelligence (AI) semicon",
+    "tags": [],
+    "collected_at": "2026-12-15T06:17:39.686278+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "testing"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "QRT开发用于空间数据中心芯片的辐射测试技术",
+    "translation_status": "ready"
+  },
+  {
+    "id": "4342c0873737deb2",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "IEEE Approves 1.6Tb Ethernet Standard for AI Data Centers",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16417",
+    "published_at": "2026-12-15T00:08:57+00:00",
+    "summary": "The IEEE Standards Association (IEEE SA) has granted final approval to IEEE P802.3dj, a standard for 1.6-terabit Ethernet (1.6TbE).The approval is expected to help address network transmission constraints, a major performance bottleneck in AI data centers, and provide a foundation for greater data p",
+    "tags": [],
+    "collected_at": "2026-12-15T06:17:38.539977+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 88,
+    "matched_terms": [
+      "1.6T"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "IEEE批准1.6Tb以太网标准，适用于AI数据中心",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d0ddb04ed1e221e2",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "思林杰收购威湃，光通信测试的国产补位战",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30716775.html",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-15T06:17:30.840582+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯",
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信",
+      "测试"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "思林杰收购威湃，光通信测试的国产补位战",
+    "translation_status": "ready"
+  },
+  {
+    "id": "572b384cb0dda013",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "Coherent：OCS 遇冷、Marvell 搅局，光通信\"全能王\"还能上车吗？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30716667.html",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-15T06:17:32.778895+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 56,
+    "matched_terms": [
+      "光通信",
+      "OCS"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Coherent：OCS 遇冷、Marvell 搅局，光通信\"全能王\"还能上车吗？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "659033180b36451b",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "14:01 CPO概念震荡回升，光迅科技封涨停",
+    "url": "https://www.tmtpost.com/nictation/8241063.html",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "summary": "钛媒体App 12月15日，午后CPO概念震荡回升，光迅科技封涨停，华盛昌、腾景科技、华工科技、光库科技、仕佳光子等快速跟涨。（科股宝播报）",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-15T06:17:34.549215+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "14:01 CPO概念震荡回升，光迅科技封涨停",
+    "translation_status": "ready"
+  },
+  {
     "id": "c8220e9983a347e5",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -1195,7 +1340,7 @@
     "source_id": "fiberhome",
     "source_name": "烽火通信",
     "source_type": "企业官方新闻中心",
-    "title": "光通信行业首家！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
+    "title": "光通信行业标杆！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
     "url": "https://www.fiberhome.com/xwzx/20261208/48684.html",
     "published_at": "2026-12-08T00:00:00+00:00",
     "summary": "烽火通信科技股份有限公司(股票代码:SH600498)主营业务立足于光通信,深入拓展至信息技术与通信技术融合而生的广泛领城,成为我国智慧城市,行业信息化,智能化应用等领域的核心企业",
@@ -1215,7 +1360,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "光通信行业首家！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
+    "title_zh": "光通信行业标杆！烽火通信获评CDP A级，进入全球“领导力”梯队 2026.12.08",
     "translation_status": "ready"
   },
   {
@@ -8289,7 +8434,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -8312,7 +8457,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "translation_status": "ready"
   },
   {
@@ -11350,7 +11495,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
+    "title": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
     "url": "https://www.tfcsz.com/news/1036.html",
     "published_at": "2026-04-20T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -11373,7 +11518,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
+    "title_zh": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
     "translation_status": "ready"
   },
   {
