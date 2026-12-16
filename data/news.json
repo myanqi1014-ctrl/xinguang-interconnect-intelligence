@@ -117,6 +117,100 @@
     "translation_status": "ready"
   },
   {
+    "id": "ddb0209d8fe50dd9",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "Oxford Instruments Outlines Path to Mass Production of 6-Inch InP Wafers for Optical Communications",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16483",
+    "published_at": "2026-12-16T00:26:44+00:00",
+    "summary": "Oxford Instruments Plasma Technology said on Dec. 15 that it has published the fifth issue of its technology magazine, Semi Interface, covering trends in indium phosphide (InP) manufacturing. The issue outlines solutions for mass-producing optical interconnect products used in artificial intelligenc",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-16T15:01:53.334428+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical communication",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "牛津仪器概述了用于光纤通信的6英寸InP晶圆大规模生产的途径",
+    "translation_status": "ready"
+  },
+  {
+    "id": "ad3bb5946f4c6db0",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信“代际换挡”：1.6T规模出货，硅光成为默认路径，CPO从概念走向产线",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30716949.html",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光模块",
+      "硅光",
+      "CPO"
+    ],
+    "collected_at": "2026-12-16T15:01:46.872159+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 100,
+    "matched_terms": [
+      "光通信",
+      "硅光",
+      "CPO",
+      "1.6T"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信“代际换挡”：1.6T规模出货，硅光成为默认路径，CPO从概念走向产线",
+    "translation_status": "ready"
+  },
+  {
+    "id": "7e9dcec5bc07ac09",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "22:35 美股光通信板块走强，Ciena科技涨超6%",
+    "url": "https://www.tmtpost.com/nictation/8243857.html",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "summary": "钛媒体App 12月16日，美股光通信板块走强，Ciena科技涨超6%，迈威尔科技、Lumentum、Applied Optoelectronics涨超5%。（科股宝播报）",
+    "tags": [],
+    "collected_at": "2026-12-16T15:01:47.773536+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "22:35 美股光通信板块走强，Ciena科技涨超6%",
+    "translation_status": "ready"
+  },
+  {
     "id": "228478bd0a87e397",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -15461,6 +15555,67 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "头部大厂数据中心白名单拆解：260+品类内外资格局，供配电、液冷、消防、光通信国产化差异",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f7c31c100b7905f9",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "TRUMPF的激光，想删掉CPO的最后一道工序",
+    "url": "https://www.eefocus.com/article/2136936.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-16T15:01:53.566903+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "TRUMPF的激光，想删掉CPO的最后一道工序",
+    "translation_status": "ready"
+  },
+  {
+    "id": "baece0a352e33995",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "【IC风云榜候选企业128】老鹰半导体：首发单波300G InP PIN PD芯片，破解AI光互连高速接收瓶颈",
+    "url": "https://www.laoyaoba.com/n/1157040",
+    "published_at": "",
+    "summary": "老鹰半导体以行业首发的单波300G InP PIN PD芯片破解AI光互连高速接收瓶颈，实测f3dB带宽超59GHz，凭IDM全制程能力竞逐第八届IC风云榜年度技术突破奖。",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-16T15:01:59.512732+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "热点问答"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互连",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "【IC风云榜候选企业128】老鹰半导体：首发单波300G InP PIN PD芯片，破解AI光互连高速接收瓶颈",
     "translation_status": "ready"
   }
 ]
