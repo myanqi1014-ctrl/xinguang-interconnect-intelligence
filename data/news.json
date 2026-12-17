@@ -117,6 +117,219 @@
     "translation_status": "ready"
   },
   {
+    "id": "3516f5cba609e899",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "天孚通信：CPO配套产品已进入批量交付阶段，正加紧扩产 12/17 10:47",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322871.html",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "summary": "天孚通信：CPO配套产品已进入批量交付阶段，正加紧扩产,C114讯 12月17日消息（水易）近日，天孚通信在最新的投资者关系活动记录表中披露，公司CPO配套",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-17T10:44:56.040981+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "天孚通信：CPO配套产品已进入批量交付阶段，正加紧扩产 12/17 10:47",
+    "translation_status": "ready"
+  },
+  {
+    "id": "02d988bf5e211a5f",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "罗博特科：NPO尚未进入实质量产阶段 12/17 10:46",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322868.html",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "summary": "罗博特科：NPO尚未进入实质量产阶段,C114讯 12月17日消息（水易）近日，罗博特科在最新的投资者关系活动记录表中披露了公司在NPO方",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-12-17T10:44:56.888947+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 88,
+    "matched_terms": [
+      "NPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "罗博特科：NPO尚未进入实质量产阶段 12/17 10:46",
+    "translation_status": "ready"
+  },
+  {
+    "id": "a6c86accb98894f0",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信的竞争焦点，正在向上游迁移",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30717205.html",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-17T10:44:55.980410+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信的竞争焦点，正在向上游迁移",
+    "translation_status": "ready"
+  },
+  {
+    "id": "97c5708d0163e3ed",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "2026光通信嘉年华议程及“年度最佳市场工作”入围名单公布",
+    "url": "https://www.c-fol.net/news/7_202612/20261217100041.html",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "summary": "光纤在线讯：光纤在线诚邀请共赴这场属于光通信市场人的年末之约",
+    "tags": [],
+    "collected_at": "2026-12-17T10:44:55.999208+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026光通信嘉年华议程及“年度最佳市场工作”入围名单公布",
+    "translation_status": "ready"
+  },
+  {
+    "id": "a4bed06b290c056a",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "ST Lands Multibillion-Dollar AWS Deal for InP Lasers",
+    "url": "https://convergedigest.com/st-lands-multibillion-dollar-aws-deal-for-inp-lasers/",
+    "published_at": "2026-12-16T16:34:22+00:00",
+    "summary": "STMicroelectronics secured a second multiyear, multibillion-dollar agreement with Amazon Web Services (AWS) to develop and supply indium phosphide (InP) continuous-wave lasers for optical interconnects in AI data centers. ST did not disclose the contract’s exact value, shipment volumes or delivery schedule. In a separate agreement with France’s Almae Technologies, ST will take on specialist R&D personnel, a sole technology license and existing laser manufacturing capacity. ST plans to expand hig",
+    "tags": [
+      "光模块",
+      "硅光",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-17T10:44:48.528862+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "InP"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "ST 拿下价值数十亿美元的 AWS InP 激光器订单",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b99b3ca1f0c5f9b8",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "GeNopsys Delivers 800G Dynamic Optical Switch for AI Networks",
+    "url": "https://convergedigest.com/genopsys-800g-dynamic-optical-switch-ai-networks/",
+    "published_at": "2026-12-16T15:35:00+00:00",
+    "summary": "GeNopsys Technologies, a four-year-old U.S.-incorporated startup with R&D operations in Taiwan’s Hsinchu Science Park, announced the first commercial delivery of its 800G Optical Virtual Circuit Switching (OvCS) system for AI data center networking. The company describes the product as the world’s first commercially delivered 800G dynamic optical switching system. The milestone follows three customer field trials in Japan involving two telecommunications operators and a major automotive manufact",
+    "tags": [
+      "AI算力",
+      "光模块",
+      "硅光",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-17T10:44:48.557246+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "800G"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "GeNopsys 为 AI 网络提供 800G 动态光纤交换机",
+    "translation_status": "ready"
+  },
+  {
+    "id": "c044ee022c765fbf",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "UMC and Silicon Box Demonstrate Panel-Level Packaging for AI Chiplets",
+    "url": "https://convergedigest.com/umc-silicon-box-panel-level-packaging-ai-chiplets/",
+    "published_at": "2026-12-16T14:21:00+00:00",
+    "summary": "United Microelectronics Corporation (UMC) and Singapore-based Silicon Box announced a collaboration to commercialize panel-level semiconductor packaging for next-generation AI accelerators, high-performance computing (HPC) systems and other chiplet-based products. The companies successfully demonstrated the integration of Silicon Box’s panel-scale redistribution layer (RDL) interposer platform with UMC’s silicon bridge and deep trench capacitor (DTC) technologies. The combination addresses three",
+    "tags": [
+      "CPO",
+      "数据中心互联",
+      "互联封装与材料"
+    ],
+    "collected_at": "2026-12-17T10:44:48.636108+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": false,
+    "columns": [],
+    "priority": "常规跟踪",
+    "relevance_score": 0,
+    "matched_terms": [
+      "packaging"
+    ],
+    "selection_reason": "缺少明确互联主题或命中排除规则",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
     "id": "ddb0209d8fe50dd9",
     "source_id": "the-elec",
     "source_name": "The Elec",
@@ -208,6 +421,37 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "22:35 美股光通信板块走强，Ciena科技涨超6%",
+    "translation_status": "ready"
+  },
+  {
+    "id": "5c166507b2807a4e",
+    "source_id": "laser-focus-world",
+    "source_name": "激光世界 / Laser Focus World",
+    "source_type": "海外新闻与深度观察",
+    "title": "PCIe 6.0 RX LEQ Compliance Testing for High-Speed Receivers",
+    "url": "https://www.laserfocusworld.com/white-papers/whitepaper/55423190/pcie-60-rx-leq-compliance-testing-for-high-speed-receivers",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "summary": "Can your PCIe 6.0 receiver reliably recover data under worst-case conditions? Discover practical RX LEQ compliance testing methods to validate PAM4 designs, reduce risk, and build...",
+    "tags": [
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-17T10:44:51.170401+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "PCIe",
+      "testing"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "用于高速接收器的 PCIe 6.0 RX LEQ 合规性测试",
     "translation_status": "ready"
   },
   {
@@ -5489,7 +5733,7 @@
     "title": "Overcoming Silicon Photonics Process Control Challenges in the AI Era",
     "url": "https://semiengineering.com/overcoming-silicon-photonics-process-control-challenges-in-the-ai-era/",
     "published_at": "2026-11-10T08:01:10+00:00",
-    "summary": "How connected inspection, metrology and software can help manufacturers move SiPh and CPO toward high-volume production. The post Overcoming Silicon Photonics Process Control Challenges in the AI Era appeared first on Semiconductor Engineering .",
+    "summary": "How connected inspection, metrology and software can help manufacturers move SiPh and CPO toward high-volume production.",
     "tags": [
       "硅光",
       "CPO"
@@ -15616,6 +15860,39 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "【IC风云榜候选企业128】老鹰半导体：首发单波300G InP PIN PD芯片，破解AI光互连高速接收瓶颈",
+    "translation_status": "ready"
+  },
+  {
+    "id": "c665abe705765bcf",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "ST acquires InP laser capabilities from Almae, joining SiPho, BiCMOS and eNVM technologies to form ST Lumiere platform",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/st-161226.shtml",
+    "published_at": "",
+    "summary": "ST to scale high-volume manufacturing in Tours to address demand for optical interconnect connectivity from AI infrastructure",
+    "tags": [
+      "AI算力",
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-17T10:44:49.633883+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "InP",
+      "laser"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "ST 从 Almae 收购 InP 激光器技术，与 SiPho、BiCMOS 和 eNVM 技术相结合，形成 ST Lumiere 平台",
     "translation_status": "ready"
   }
 ]
