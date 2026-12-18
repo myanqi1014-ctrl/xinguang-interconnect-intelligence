@@ -117,6 +117,162 @@
     "translation_status": "ready"
   },
   {
+    "id": "ccea25fed1de589f",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "LightCounting：预计2027年以太网光模块市场温和增长47%",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322934.html",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "LightCounting：预计2027年以太网光模块市场温和增长47%,C114讯 12月18日消息（水易）近日，光通信市场研究机构LightCounting在最新的报告中",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-18T10:17:33.472961+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "LightCounting：预计2027年以太网光模块市场温和增长47%",
+    "translation_status": "ready"
+  },
+  {
+    "id": "19873fe079b85612",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "Lumentum：跳出NPO与CPO之争，外置光源才是关键",
+    "url": "https://www.c114.com.cn/ftth/5472/a1322949.html",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "Lumentum：跳出NPO与CPO之争，外置光源才是关键,C114讯 12月18日消息（水易）近日，Lumentum发布博客文章《光源：NPO、CPO与外置激",
+    "tags": [
+      "NPO",
+      "CPO"
+    ],
+    "collected_at": "2026-12-18T10:17:35.117552+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 96,
+    "matched_terms": [
+      "CPO",
+      "NPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Lumentum：跳出NPO与CPO之争，外置光源才是关键",
+    "translation_status": "ready"
+  },
+  {
+    "id": "cdc7ef575edb0a15",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "专访英伟芯CEO聂辉：国产光引擎窗口期最多三年 NPO-OIO演进或将“一步到位” 12/18 11:12",
+    "url": "https://www.c114.com.cn/news/16/a1322938.html",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "专访英伟芯CEO聂辉：国产光引擎窗口期最多三年 NPO-OIO演进或将“一步到位”,C114讯 12月18日消息（黄铄雅）大模型训练、推理驱动智算集群持续扩容，互连带宽、功耗、传输距离",
+    "tags": [
+      "NPO"
+    ],
+    "collected_at": "2026-12-18T10:17:38.153723+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "关键人物访谈"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "NPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "专访英伟芯CEO聂辉：国产光引擎窗口期最多三年 NPO-OIO演进或将“一步到位” 12/18 11:12",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1c028483f1fe3a47",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信景气度持续上行：从光芯片大单到CPO量产，产业链全面升温",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210008-8420-30717351.html",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-18T10:17:38.865014+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 100,
+    "matched_terms": [
+      "光通信",
+      "光芯片",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信景气度持续上行：从光芯片大单到CPO量产，产业链全面升温",
+    "translation_status": "ready"
+  },
+  {
+    "id": "c1ae71fc2c052f43",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Micron Plans $25 Billion HBM Packaging Complex in New York",
+    "url": "https://convergedigest.com/micron-25-billion-hbm-packaging-new-york/",
+    "published_at": "2026-12-17T17:31:14+00:00",
+    "summary": "Micron Technology announced plans to invest $25 billion in Marcy, New York, to establish its first U.S. advanced packaging facility for high-bandwidth memory (HBM), targeting production beginning in 2031. The investment will establish a domestic manufacturing corridor linking Micron’s planned DRAM fabrication campus in Clay, New York, with advanced memory packaging operations approximately 60 miles (97 km) away. The project includes a $600 million strategic agreement with Wolfspeed, encompassing",
+    "tags": [
+      "AI算力",
+      "数据中心互联",
+      "网络与交换",
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-18T10:17:28.466763+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": false,
+    "columns": [],
+    "priority": "常规跟踪",
+    "relevance_score": 0,
+    "matched_terms": [
+      "packaging"
+    ],
+    "selection_reason": "缺少明确互联主题或命中排除规则",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
+  },
+  {
     "id": "3516f5cba609e899",
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
@@ -452,6 +608,39 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "用于高速接收器的 PCIe 6.0 RX LEQ 合规性测试",
+    "translation_status": "ready"
+  },
+  {
+    "id": "af0898fcde737aa1",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "ST发布Lumiere光互连平台：集齐硅光、InP与TSV",
+    "url": "https://www.eefocus.com/article/2138804.html",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "硅光",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-18T10:17:45.207723+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光互连",
+      "硅光",
+      "InP"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "ST发布Lumiere光互连平台：集齐硅光、InP与TSV",
     "translation_status": "ready"
   },
   {
