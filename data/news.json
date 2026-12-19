@@ -89,6 +89,38 @@
     "translation_status": "ready"
   },
   {
+    "id": "57cd18f7b2ccb13b",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "WOW! Lights First 800G Wavelength Using Ribbon Optical Transport",
+    "url": "https://convergedigest.com/wow-ribbon-800g-augusta-charleston-optical-transport/",
+    "published_at": "2026-12-19T03:20:06+00:00",
+    "summary": "WOW! Internet has deployed its first 800 Gbps optical wavelength using Ribbon Communications’ optical transport infrastructure as part of a new high-capacity fiber route connecting Augusta, Georgia, and Charleston, South Carolina. The deployment leverages Ribbon’s Apollo 9608 modular optical networking platform, which supports metro, core and data center interconnect (DCI) applications. The new route expands transport capacity between two locations in WOW!’s Southeastern U.S. service territory a",
+    "tags": [
+      "光模块",
+      "数据中心互联",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-19T09:50:52.309861+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "800G"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "WOW！首个使用带状光纤传输的 800G 波长点亮",
+    "translation_status": "ready"
+  },
+  {
     "id": "c402a61808cb8555",
     "source_id": "eefocus",
     "source_name": "与非网",
@@ -13897,7 +13929,7 @@
     "title": "Broadcom on CPO/NPO: Countervailing Theories",
     "url": "https://www.fibereality.com/broadcom-on-cpo-npo-countervailing-theories/",
     "published_at": "2022-06-24T19:16:57+00:00",
-    "summary": "Last October, fibeReality wrote an article defending a proposition that Broadcom’s big expenditure push for co-packaged optics has been based on a bluff. Since that time, we have received other postulates from our contacts, one of the most intriguing being that the supplier is so involved with near package optics/CPO because of the hardships in… Continue reading Broadcom on CPO/NPO: Countervailing Theories",
+    "summary": "Last October, fibeReality wrote an article defending a proposition that Broadcom's big expenditure push for co-packaged optics has been based on a bluff.",
     "tags": [
       "NPO",
       "CPO"
@@ -14076,7 +14108,7 @@
     "title": "Broadcom’s Big Bluff on CPO",
     "url": "https://www.fibereality.com/broadcoms-big-bluff-on-cpo/",
     "published_at": "2021-10-01T12:41:32+00:00",
-    "summary": "Broadcom has appeared solidly behind its public engagement with co-packaged optics, developing switches with optical I/O. In fact, the supplier seems to be pulling out all of the stops in at least leaving the impression that it is organizing the entire firm around CPO. There are also potential blueprints to compel customers to purchase the… Continue reading Broadcom’s Big Bluff on CPO",
+    "summary": "Broadcom seems to be pulling out all the stops to leave the impression that it is organizing the entire firm around CPO. We delve into this topic in our recent blog.",
     "tags": [
       "CPO"
     ],
