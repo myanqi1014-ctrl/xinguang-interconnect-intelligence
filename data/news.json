@@ -89,6 +89,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "95ec9e38cff0cef5",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "产业丨光互联资产之战风云再起",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210007-8420-30717562.html",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-21T11:29:12.250556+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互联"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "产业丨光互联资产之战风云再起",
+    "translation_status": "ready"
+  },
+  {
     "id": "57cd18f7b2ccb13b",
     "source_id": "converge-digest",
     "source_name": "网络与光互联资讯 / Converge Digest",
@@ -153,7 +183,7 @@
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
     "source_type": "国内行业媒体",
-    "title": "LightCounting：预计2027年以太网光模块市场温和增长47%",
+    "title": "LightCounting：预计2027年以太网光模块市场温和增长47% 12/18 10:51",
     "url": "https://www.c114.com.cn/ftth/5472/a1322934.html",
     "published_at": "2026-12-18T00:00:00+00:00",
     "summary": "LightCounting：预计2027年以太网光模块市场温和增长47%,C114讯 12月18日消息（水易）近日，光通信市场研究机构LightCounting在最新的报告中",
@@ -175,7 +205,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "LightCounting：预计2027年以太网光模块市场温和增长47%",
+    "title_zh": "LightCounting：预计2027年以太网光模块市场温和增长47% 12/18 10:51",
     "translation_status": "ready"
   },
   {
@@ -183,7 +213,7 @@
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
     "source_type": "国内行业媒体",
-    "title": "Lumentum：跳出NPO与CPO之争，外置光源才是关键",
+    "title": "Lumentum：跳出NPO与CPO之争，外置光源才是关键 12/18 13:42",
     "url": "https://www.c114.com.cn/ftth/5472/a1322949.html",
     "published_at": "2026-12-18T00:00:00+00:00",
     "summary": "Lumentum：跳出NPO与CPO之争，外置光源才是关键,C114讯 12月18日消息（水易）近日，Lumentum发布博客文章《光源：NPO、CPO与外置激",
@@ -207,7 +237,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "Lumentum：跳出NPO与CPO之争，外置光源才是关键",
+    "title_zh": "Lumentum：跳出NPO与CPO之争，外置光源才是关键 12/18 13:42",
     "translation_status": "ready"
   },
   {
@@ -9153,7 +9183,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -9176,7 +9206,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
+    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
     "translation_status": "ready"
   },
   {
@@ -16146,6 +16176,36 @@
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
     "title_zh": "ST 从 Almae 收购 InP 激光器技术，与 SiPho、BiCMOS 和 eNVM 技术相结合，形成 ST Lumiere 平台",
+    "translation_status": "ready"
+  },
+  {
+    "id": "51f1ecacc3364c0e",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "三星押注的国产光芯片\"小巨人\"，完成E轮融资！",
+    "url": "https://www.eefocus.com/article/2139639.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-21T11:29:14.009920+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "三星押注的国产光芯片\"小巨人\"，完成E轮融资！",
     "translation_status": "ready"
   }
 ]
