@@ -89,6 +89,94 @@
     "translation_status": "ready"
   },
   {
+    "id": "fbe098073d88d36d",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信的“马太效应”：在技术层面意味着什么",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30717910.html",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-22T10:58:22.873256+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信的“马太效应”：在技术层面意味着什么",
+    "translation_status": "ready"
+  },
+  {
+    "id": "5a522219a765d485",
+    "source_id": "afrlaser",
+    "source_name": "光库科技",
+    "source_type": "企业官方新闻中心",
+    "title": "2026.12.22 光库科技OCS光纤阵列荣登2026年度讯石英雄榜 12月18日，IFOC讯石光通信大会·年度论坛暨第十三届光通信英雄榜颁奖典礼在珠海横琴隆重举行。光库科技OCS多通道高密度光纤阵列荣获“最具竞争力产品”奖。 查看更多",
+    "url": "https://www.afrlaser.com/medias/727.html",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "summary": "企业新闻-珠海光库科技股份有限公司",
+    "tags": [],
+    "collected_at": "2026-12-22T10:58:40.269721+00:00",
+    "company_scope": "related",
+    "company_segment": "光器件与连接",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 64,
+    "matched_terms": [
+      "光通信",
+      "OCS",
+      "光纤阵列",
+      "光纤"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2026.12.22 光库科技OCS光纤阵列荣登2026年度讯石英雄榜 12月18日，IFOC讯石光通信大会·年度论坛暨第十三届光通信英雄榜颁奖典礼在珠海横琴隆重举行。光库科技OCS多通道高密度光纤阵列荣获“最具竞争力产品”奖。 查看更多",
+    "translation_status": "ready"
+  },
+  {
+    "id": "0ee99d9c83f67ec5",
+    "source_id": "senko",
+    "source_name": "SENKO 扇港",
+    "source_type": "企业官方新闻中心",
+    "title": "SENKO and JPT Collaborate to Advance High-Volume Manufacturing of Fiber-to-Chip Connectivity",
+    "url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+    "published_at": "2026-12-21T13:51:00+00:00",
+    "summary": "This partnership combines advanced optical connectivity with precision measurement expertise to tackle key manufacturing challenges in next-generation photonic systems. HUDSON, MA, USA, December 21, 2026 – SENKO Advanced Components, a global leader in optical interconnect technology, and JPT Opto-Electronics, a leading provider in precision optical measurement and intelligent manufacturing equipment, have announced a collaboration focused on beam-angle measurement for fiber-to-chip connectivity.",
+    "tags": [
+      "CPO",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-22T10:58:43.048708+00:00",
+    "company_scope": "optical",
+    "company_segment": "光器件与连接",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [],
+    "selection_reason": "光通信专业企业的产品、合作或经营动态",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "SENKO与JPT合作推进光纤到芯片连接的大规模制造",
+    "translation_status": "ready"
+  },
+  {
     "id": "95ec9e38cff0cef5",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",
@@ -116,6 +204,38 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "产业丨光互联资产之战风云再起",
+    "translation_status": "ready"
+  },
+  {
+    "id": "21050acd053f61b1",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "光通信开始渗透 IEDM2026：三星的 CPO 展示",
+    "url": "https://www.c-fol.net/news/7_202612/20261221213127.html",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "summary": "光纤在线讯：作为半导体器件领域顶级会议，IEDM 传统上聚焦晶体管、逻辑工艺、存储与器件物理，而本届会议呈现出明显转向：产业讨论重心不再仅仅追逐晶体管微缩极限、摩尔定律延续周期，而是向数据搬运、内存带宽、先进封装、光互连、热管理、系统级可靠性延伸，系统‑技术协同优化",
+    "tags": [
+      "CPO",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-22T10:58:22.674084+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光通信",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信开始渗透 IEDM2026：三星的 CPO 展示",
     "translation_status": "ready"
   },
   {
@@ -9183,7 +9303,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -9206,7 +9326,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "translation_status": "ready"
   },
   {
@@ -16206,6 +16326,62 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "三星押注的国产光芯片\"小巨人\"，完成E轮融资！",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b10aa5e4d361ceac",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "DDR5降价，真假难辨：一位内存测试老兵做起质量验证生意",
+    "url": "https://www.tmtpost.com/8249159.html",
+    "published_at": "",
+    "summary": "“价格下跌未必意味着采购风险降低。”对渠道商而言，高价库存需消化，新进低价货源需辨真假与质量；对终端企业来说，采购成本固然重要，但隐性缺陷可能在进入服务器或数据中心后才暴露。",
+    "tags": [],
+    "collected_at": "2026-12-22T10:58:24.975715+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "测试"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "DDR5降价，真假难辨：一位内存测试老兵做起质量验证生意",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d7bdcd563ba7269f",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "投前约10亿！光通信电芯片厂商再获投资",
+    "url": "https://www.eefocus.com/article/2140525.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-22T10:58:32.120945+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "投前约10亿！光通信电芯片厂商再获投资",
     "translation_status": "ready"
   }
 ]
