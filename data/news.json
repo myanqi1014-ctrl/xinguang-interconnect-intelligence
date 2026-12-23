@@ -89,6 +89,37 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "多模光模块招标公告",
+    "url": "https://m.bidcenter.com.cn/news-1-461411124.html",
+    "published_at": "2026-12-22T00:00:00+08:00",
+    "summary": "多模光模块采购公告；公开页面仅展示标题、发布日期及附件提示，具体规格和采购内容待核验。",
+    "verification_note": "已核实采招网公开详情页标题与发布日期；日期仅精确到日，以北京时间零点表示。正文指向附件，完整内容及附件需登录或会员，未读取；未补写采购方、金额、数量、截止时间或有效状态。",
+    "checked_at": "2026-12-23",
+    "id": "465160e363a4ae94",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-23T04:11:17.998652+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "多模光模块招标公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "fbe098073d88d36d",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",

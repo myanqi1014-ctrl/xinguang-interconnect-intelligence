@@ -1603,11 +1603,11 @@
       "status": "error"
     }
   ],
-  "total_stored": 543,
-  "editorial_selected": 479,
+  "total_stored": 544,
+  "editorial_selected": 480,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,
   "automatic": 132,
-  "procurement_imported": 29
+  "procurement_imported": 30
 }
