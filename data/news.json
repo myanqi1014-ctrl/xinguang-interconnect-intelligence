@@ -30,6 +30,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "92db971f43389e25",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "18:54 英集芯：拟6.48亿元取得亿芯源半导体控股权，后者专注于高速光通信芯片等产品",
+    "url": "https://www.tmtpost.com/nictation/8250927.html",
+    "published_at": "2027-03-15T00:00:00+00:00",
+    "summary": "钛媒体App 12月23日，英集芯(688209.SH)公告称，公司拟通过协议转让、公开进场交易、定向转增等一揽子交易方式获得厦门亿芯源半导体科技有限公司65%股权，交易对价合计6.48亿元。交易完成后，公司实现对标的公司的控制并纳入合并范围。标的公司专注于高速光通信芯片、激光雷达收发芯片和主控芯片的研发和销售。（公司公告）",
+    "tags": [],
+    "collected_at": "2026-12-23T11:08:18.941228+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "18:54 英集芯：拟6.48亿元取得亿芯源半导体控股权，后者专注于高速光通信芯片等产品",
+    "translation_status": "ready"
+  },
+  {
     "id": "e6b982f0621cc34c",
     "source_id": "tmtpost",
     "source_name": "钛媒体 / TMTPost",
@@ -86,6 +114,102 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "translation_status": "ready"
+  },
+  {
+    "id": "a322a35cd8cfb14d",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "《2026年出口管制现代化法案》落地，光通信行业会被“卡脖子”吗？",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30718123.html",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-23T11:08:10.397779+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "《2026年出口管制现代化法案》落地，光通信行业会被“卡脖子”吗？",
+    "translation_status": "ready"
+  },
+  {
+    "id": "c5808cbd4c3cf6dc",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "舜宇落子鹤壁：与威讯光电签订合作协议，光互连布局再进一步",
+    "url": "https://www.c-fol.net/news/7_202612/20261223153543.html",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary": "光纤在线讯：2026年12月6日，舜宇集团鹤壁光电产业基地项目签约仪式在河南鹤壁举行。仪式上，舜宇光学科技（集团）有限公司与鹤壁经济技术开发区签订战略合作框架协议，同时与鹤壁市威讯光电有限公司签订合作协议。",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-23T11:08:10.156766+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互连"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "舜宇落子鹤壁：与威讯光电签订合作协议，光互连布局再进一步",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b82aa8ae50bd0ad0",
+    "source_id": "converge-digest",
+    "source_name": "网络与光互联资讯 / Converge Digest",
+    "source_type": "海外新闻与深度观察",
+    "title": "Sivers Wins $5.8M InP Laser Order for 800G and 1.6T Optics",
+    "url": "https://convergedigest.com/sivers-wt-inp-lasers-800g-1-6t/",
+    "published_at": "2026-12-22T17:44:06+00:00",
+    "summary": "WT Microelectronics placed a $5.8 million initial order with Sivers Semiconductors for indium phosphide (InP) lasers aimed at 800 Gbps and 1.6 Tbps pluggable optical transceivers for AI data centers. The order covers 100 mW continuous-wave distributed feedback (DFB) lasers. Sivers offers the devices as bare die or mounted on a submount, giving module manufacturers a choice of how much of the laser assembly to handle in-house. The companies signed a global distribution agreement on November 11. S",
+    "tags": [
+      "光模块",
+      "硅光",
+      "CPO",
+      "光芯片/器件",
+      "数据中心互联",
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-23T11:08:04.496382+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 96,
+    "matched_terms": [
+      "800G",
+      "1.6T",
+      "InP",
+      "laser"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Sivers 赢得 800G 和 1.6T 光学器件的 $5.8M InP 激光器订单",
     "translation_status": "ready"
   },
   {
@@ -176,6 +300,37 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "2026.12.22 光库科技OCS光纤阵列荣登2026年度讯石英雄榜 12月18日，IFOC讯石光通信大会·年度论坛暨第十三届光通信英雄榜颁奖典礼在珠海横琴隆重举行。光库科技OCS多通道高密度光纤阵列荣获“最具竞争力产品”奖。 查看更多",
+    "translation_status": "ready"
+  },
+  {
+    "id": "871272752db50c2c",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "SEMICON 日本：CPO推动光电测试技术进步",
+    "url": "https://www.c-fol.net/news/7_202612/20261222221643.html",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "summary": "光纤在线讯：从本届展会设备厂商展示的技术来看，半导体测试行业正经历一场重大转变：从传统电学测试转向集成式光电测试。",
+    "tags": [
+      "CPO"
+    ],
+    "collected_at": "2026-12-23T11:08:10.974664+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "CPO",
+      "测试"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "SEMICON 日本：CPO推动光电测试技术进步",
     "translation_status": "ready"
   },
   {
@@ -16413,6 +16568,38 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "投前约10亿！光通信电芯片厂商再获投资",
+    "translation_status": "ready"
+  },
+  {
+    "id": "1ba5323163889bab",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "Sivers receives $5.8m initial InP laser purchase order from WT",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/sivers-221226.shtml",
+    "published_at": "",
+    "summary": "PO supports production opportunities across multiple customers for high-speed 800G+ optical interconnects in AI data centers",
+    "tags": [
+      "光模块",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-23T11:08:04.709395+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "InP",
+      "laser"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Sivers 收到来自 WT 的首笔价值 $5.8m 的 InP 激光器采购订单",
     "translation_status": "ready"
   }
 ]
