@@ -117,6 +117,155 @@
     "translation_status": "ready"
   },
   {
+    "id": "a62cf2180ef1ba32",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16736",
+    "published_at": "2026-12-24T05:17:09+00:00",
+    "summary": "STMicroelectronics (ST) has launched an optical engine development and manufacturing platform for artificial intelligence (AI) data centers. By securing light source technology from a French optical semiconductor company, ST can now offer the key semiconductor technologies required for optical engin",
+    "tags": [
+      "AI算力",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-24T11:09:21.583747+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical engine"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "意法半导体推出AI数据中心光引擎平台",
+    "translation_status": "ready"
+  },
+  {
+    "id": "6337dc6820567708",
+    "source_id": "the-elec",
+    "source_name": "The Elec",
+    "source_type": "海外新闻与深度观察",
+    "title": "Panmnesia, AMD Explore CXL Memory Expansion",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16729",
+    "published_at": "2026-12-24T05:17:09+00:00",
+    "summary": "Panmnesia is working with AMD to develop artificial intelligence (AI) data center technology that enables multiple server racks to share a single large-capacity memory pool.Panmnesia said on Dec. 23 that it is exploring collaboration to integrate its proprietary PCIe 6.4-CXL 3.2 Fusion Switch with A",
+    "tags": [
+      "高速电互联"
+    ],
+    "collected_at": "2026-12-24T11:09:21.584922+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "CXL"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Panmnesia，AMD探索CXL记忆扩展",
+    "translation_status": "ready"
+  },
+  {
+    "id": "6570b99d5ba8af5c",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "客户是谁？光芯片龙头斩获近60亿订单！",
+    "url": "https://fiber.ofweek.com/2026-12/ART-8100-2100-30718297.html",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-24T11:09:12.906374+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "客户是谁？光芯片龙头斩获近60亿订单！",
+    "translation_status": "ready"
+  },
+  {
+    "id": "fc45a89c9905b6dc",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "光通信板块重挫，龙头紧急发声：“需求崩塌”是误读",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210008-12003-30718273.html",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-24T11:09:13.653504+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "光通信板块重挫，龙头紧急发声：“需求崩塌”是误读",
+    "translation_status": "ready"
+  },
+  {
+    "id": "7353385b0d7ef534",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "19:06 汇绿生态：控股子公司签订1亿元光模块生产基地项目投资合同",
+    "url": "https://www.tmtpost.com/nictation/8252367.html",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "summary": "钛媒体App 12月24日，汇绿生态公告称，公司控股子公司武汉钧恒科技与鄂州市临空经济区管委会签订项目投资合同，由湖北钧恒作为项目主体投资建设年产100万支光模块生产基地(三期)项目，项目总投资1亿元，其中固定资产投资1亿元。此前钧恒科技已向湖北钧恒增资1.1亿元，增资完成后湖北钧恒注册资本增至1.6亿元。（公司公告）",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2026-12-24T11:09:18.103452+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "19:06 汇绿生态：控股子公司签订1亿元光模块生产基地项目投资合同",
+    "translation_status": "ready"
+  },
+  {
     "id": "a322a35cd8cfb14d",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",
@@ -13552,6 +13701,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "9751e87799afc6bc",
+    "source_id": "lightmatter",
+    "source_name": "Lightmatter",
+    "source_type": "企业官方新闻中心",
+    "title": "Seeing is Believing: A Technical Deep Dive into Lightmatter’s Hardware",
+    "url": "https://lightmatter.com/blog/seeing-is-believing-a-technical-deep-dive-into-lightmatters-hardware/",
+    "published_at": "2025-09-05T23:06:28+00:00",
+    "summary": "It’s been a busy summer at Lightmatter. For the last four months, we have been demonstrating our production-ready Passage™ 3D photonic interconnect hardware to the world’s largest hyperscalers and semiconductor companies. At the recent Hot Interconnects (HOTI) and Hot Chips (HOTC) conferences, we lifted the curtain on the systems and performance data our partners have […]",
+    "tags": [
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-24T11:09:23.985377+00:00",
+    "company_scope": "optical",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "Lightmatter"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "眼见为实：A 对 Lightmatter 硬件的深入技术剖析",
+    "translation_status": "ready"
+  },
+  {
     "id": "01fe280b7070a333",
     "source_id": "fiberhome",
     "source_name": "烽火通信",
@@ -13932,6 +14111,37 @@
     "selection_reason": "光通信专业企业的产品、合作或经营动态",
     "rules_version": "2026-11-03.3",
     "title_zh": "Scintil任命Matt Crowley为首席执行官，创始人Sylvie Menezo继续领导技术开发与客户合作",
+    "translation_status": "ready"
+  },
+  {
+    "id": "ba370f376e3c2ab1",
+    "source_id": "lightmatter",
+    "source_name": "Lightmatter",
+    "source_type": "企业官方新闻中心",
+    "title": "Lightmatter and GlobalFoundries® Partner to Mass Produce Passage™ Platform",
+    "url": "https://lightmatter.com/blog/lightmatter-and-globalfoundries-partner-to-mass-produce-passage-platform/",
+    "published_at": "2024-11-18T19:14:29+00:00",
+    "summary": "Accelerating AI with World’s Fastest Silicon Photonics Interconnect We’re excited to share that we’re partnering with GlobalFoundries to mass produce Passage™, our groundbreaking 3D photonics engine. This collaboration marks a significant leap forward for AI and High Performance Compute (HPC) infrastructure, directly addressing the ever-growing demand for high-bandwidth interconnects critical for next-generation AI systems. Years […]",
+    "tags": [
+      "硅光",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-24T11:09:23.986593+00:00",
+    "company_scope": "optical",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "Lightmatter"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Lightmatter与GlobalFoundries®合作批量生产Passage™平台",
     "translation_status": "ready"
   },
   {
@@ -16694,6 +16904,34 @@
     "selection_reason": "材料或器件主题同时具有互联应用背景",
     "rules_version": "2026-11-03.3",
     "title_zh": "Sivers 收到来自 WT 的首笔价值 $5.8m 的 InP 激光器采购订单",
+    "translation_status": "ready"
+  },
+  {
+    "id": "4438960fbfccbc5f",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "年度盘点 | 光通信2026：定价逻辑重塑，算力浪潮下的景气与隐忧",
+    "url": "https://www.eefocus.com/article/2142128.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2026-12-24T11:09:30.207718+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "年度盘点 | 光通信2026：定价逻辑重塑，算力浪潮下的景气与隐忧",
     "translation_status": "ready"
   }
 ]

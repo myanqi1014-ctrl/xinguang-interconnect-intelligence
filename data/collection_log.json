@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T11:09:16.793152+00:00",
+  "run_at": "2026-12-24T11:10:26.108235+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -27,7 +27,7 @@
       "source_id": "converge-digest",
       "url": "https://convergedigest.com/",
       "group": "海外新闻与深度观察",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -230,12 +230,10 @@
       "source_id": "oif",
       "url": "https://www.oiforum.com/",
       "group": "技术标准与学术研究",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.oiforum.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.oiforum.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "以太网联盟 / Ethernet Alliance",
@@ -243,10 +241,11 @@
       "url": "https://ethernetalliance.org/",
       "group": "技术标准与学术研究",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='ethernetalliance.org', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "电气电子工程师学会数字图书馆 / IEEE Xplore",
@@ -276,17 +275,18 @@
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.c114.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.c114.com.cn', port=443) at 0x7f2bcdfde8d0>, 'Connection to www.c114.com.cn timed out. (connect timeout=6"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "维科网光通讯 / OFweek",
       "source_id": "ofweek",
       "url": "https://fiber.ofweek.com/",
       "group": "国内行业媒体",
-      "found": 5,
+      "found": 4,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -387,7 +387,7 @@
       "group": "科技与商业媒体",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out. (read timeout=6)"
+        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
       ],
       "warnings": [],
       "status": "error"
@@ -397,7 +397,7 @@
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -531,11 +531,10 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 0,
+      "found": 2,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "ETNews 电子新闻",
@@ -575,11 +574,12 @@
       "source_id": "eefocus",
       "url": "https://www.eefocus.com/",
       "group": "国内半导体媒体",
-      "found": 0,
+      "found": 1,
       "errors": [],
-      "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "warnings": [
+        "部分详情页无法读取，保留列表标题与原文入口"
+      ],
+      "status": "ok"
     },
     {
       "source": "电子工程专辑",
@@ -600,7 +600,7 @@
       "group": "国内半导体媒体",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x7fe121733050>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
+        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x7f2bceb3cb90>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
       ],
       "warnings": [],
       "status": "error"
@@ -676,11 +676,10 @@
       "source_id": "lightmatter",
       "url": "https://lightmatter.co/news/",
       "group": "企业官方新闻中心",
-      "found": 0,
+      "found": 2,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "Ayar Labs",
@@ -858,7 +857,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7fe140386350>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
+        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7f2bce2e9790>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
       ],
       "warnings": [],
       "status": "error"
@@ -1532,7 +1531,7 @@
       "group": "招标采购",
       "found": 0,
       "errors": [
-        "521 Server Error:  for url: https://zb.zhaobiao.cn/"
+        "403 Client Error: Forbidden for url: https://zb.zhaobiao.cn/"
       ],
       "warnings": [],
       "status": "error"
@@ -1608,8 +1607,8 @@
       "status": "error"
     }
   ],
-  "total_stored": 553,
-  "editorial_selected": 489,
+  "total_stored": 561,
+  "editorial_selected": 497,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,
