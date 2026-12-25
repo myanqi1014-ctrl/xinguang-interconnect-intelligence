@@ -513,6 +513,70 @@
   },
   {
     "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-461237210-5.html",
+    "published_at": "2026-12-21T10:49:12+08:00",
+    "summary": "询价采购光模块，公开明细未列出速率和数量。",
+    "verification_note": "已核实采招网详情页标题、发布时间、采购明细和截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-25",
+    "deadline": "2026-12-24T18:54:00+08:00",
+    "id": "53852bb8e27e4fd5",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-25T04:03:08.829864+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光模块询价",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "询价/比选",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-461235089-5.html",
+    "published_at": "2026-12-21T10:20:47+08:00",
+    "summary": "询价采购光模块和印制板电连接器。",
+    "verification_note": "已核实采招网详情页标题、发布时间、采购明细和截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-25",
+    "deadline": "2026-12-24T17:47:00+08:00",
+    "id": "2d87e263cf663ffb",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-25T04:03:08.829954+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光模块询价",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "询价/比选",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
     "title": "近端机光模块等备件询价采购二次公告",
     "url": "https://m.bidcenter.com.cn/news-1-461061273.html",
     "published_at": "2026-12-21T00:00:00+08:00",
