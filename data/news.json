@@ -117,6 +117,68 @@
     "translation_status": "ready"
   },
   {
+    "id": "4236f98349bd42c2",
+    "source_id": "huxiu",
+    "source_name": "虎嗅 / Huxiu",
+    "source_type": "科技与商业媒体",
+    "title": "国产硅光芯片178天闪电上市，中一签开盘赚超11万",
+    "url": "https://www.huxiu.com/article/4916964.html",
+    "published_at": "2026-12-25T08:24:46+00:00",
+    "summary": "12月25日，硅光集成芯片供应商羲禾科技登陆上交所科创板，发行价88.70元/股，首日收盘价263.50元，较发行价上涨197.07%。公司主要向光模块厂商供应400G、800G和1.6T硅光发射芯片，受益于AI集群和数据中心光互连需求增长，同时面临客户自研、供应商集中和毛利率下行等风险。",
+    "tags": [
+      "光模块",
+      "硅光",
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-12-25T11:18:46.958096+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 76,
+    "matched_terms": [
+      "光芯片",
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "国产硅光芯片178天闪电上市，中一签开盘赚超11万",
+    "translation_status": "ready"
+  },
+  {
+    "id": "b920e472f3c8a2f3",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "看见市场力量！和光荟 2026 年度光通信 “最佳市场工作” 获奖企业揭晓",
+    "url": "https://www.c-fol.net/news/7_202612/20261225144825.html",
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "summary": "光纤在线讯：产品硬实力是立足根本，而市场工作同样不可或缺。",
+    "tags": [],
+    "collected_at": "2026-12-25T11:18:19.352027+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "看见市场力量！和光荟 2026 年度光通信 “最佳市场工作” 获奖企业揭晓",
+    "translation_status": "ready"
+  },
+  {
     "id": "a62cf2180ef1ba32",
     "source_id": "the-elec",
     "source_name": "The Elec",
@@ -16996,6 +17058,34 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "年度盘点 | 光通信2026：定价逻辑重塑，算力浪潮下的景气与隐忧",
+    "translation_status": "ready"
+  },
+  {
+    "id": "4427575faad46432",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "二度出手芯片并购，加杠杆押注光通信新曲线。",
+    "url": "https://www.tmtpost.com/8253113.html",
+    "published_at": "",
+    "summary": "二度出手芯片并购，加杠杆押注光通信新曲线。",
+    "tags": [],
+    "collected_at": "2026-12-25T11:18:23.516635+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "二度出手芯片并购，加杠杆押注光通信新曲线。",
     "translation_status": "ready"
   }
 ]
