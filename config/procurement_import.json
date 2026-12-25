@@ -460,5 +460,34 @@
     "verification_note": "已核实采招网详情页标题与发布日期，发布日期仅精确到日，以北京时间零点表示。已核实正文采购数量及第5.1条应答截止时间，采购方名称与金额部分遮蔽。",
     "checked_at": "2026-12-24",
     "deadline": "2026-12-28T09:30:00+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-461237210-5.html",
+    "published_at": "2026-12-21T10:49:12+08:00",
+    "summary": "询价采购光模块，公开明细未列出速率和数量。",
+    "verification_note": "已核实采招网详情页标题、发布时间、采购明细和截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-25",
+    "deadline": "2026-12-24T18:54:00+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-461235089-5.html",
+    "published_at": "2026-12-21T10:20:47+08:00",
+    "summary": "询价采购光模块和印制板电连接器。",
+    "verification_note": "已核实采招网详情页标题、发布时间、采购明细和截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-25",
+    "deadline": "2026-12-24T17:47:00+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "H3C询报价",
+    "url": "https://www.bidcenter.com.cn/news-456891656-1.html",
+    "published_at": "2026-12-01T00:00:00+08:00",
+    "summary": "H3C 询报价清单包含千兆单模光模块及百兆多模光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期和物料清单。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-25"
   }
 ]
