@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T11:19:28.348535+00:00",
+  "run_at": "2026-12-26T10:48:36.557183+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -166,10 +166,11 @@
       "url": "https://www.eoptolink.com/cn/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.eoptolink.com', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "光迅科技",
@@ -273,11 +274,10 @@
       "source_id": "c114",
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
-      "found": 0,
+      "found": 1,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "维科网光通讯 / OFweek",
@@ -383,20 +383,23 @@
       "source_id": "huxiu",
       "url": "https://www.huxiu.com/",
       "group": "科技与商业媒体",
-      "found": 1,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "钛媒体 / TMTPost",
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 1,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "智东西 / Zhidx",
@@ -849,7 +852,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7f60a8a63e90>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
+        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7f7331286010>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
       ],
       "warnings": [],
       "status": "error"
@@ -961,11 +964,11 @@
       "url": "https://www.corning.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.corning.com', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "empty",
-      "resolved_news_url": "https://www.corning.com/worldwide/en/about-us/news-events.html",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "普睿司曼 Prysmian",
@@ -1132,11 +1135,12 @@
       "url": "https://www.tsmc.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.tsmc.com/"
+      "errors": [],
+      "warnings": [
+        "新闻栏目暂未读取，尝试首页公开条目"
       ],
-      "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "意法半导体 ST",
@@ -1599,8 +1603,8 @@
       "status": "error"
     }
   ],
-  "total_stored": 571,
-  "editorial_selected": 507,
+  "total_stored": 572,
+  "editorial_selected": 508,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,

@@ -117,6 +117,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "d5db8b52e16c2d4c",
+    "source_id": "c114",
+    "source_name": "C114通信网 / C114",
+    "source_type": "国内行业媒体",
+    "title": "两个月近 60 亿大单！国产光芯片迎来产业拐点",
+    "url": "https://www.c114.com.cn/video/5917/a1323360.html",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "summary": "两个月近 60 亿大单！国产光芯片迎来产业拐点,两个月近 60 亿订单砸向源杰科技，连续拿下三笔大功率激光器芯片采购，AI 算力竞争不只有 GPU，",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-26T10:47:37.304002+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "两个月近 60 亿大单！国产光芯片迎来产业拐点",
+    "translation_status": "ready"
+  },
+  {
     "id": "4236f98349bd42c2",
     "source_id": "huxiu",
     "source_name": "虎嗅 / Huxiu",
