@@ -489,5 +489,60 @@
     "summary": "H3C 询报价清单包含千兆单模光模块及百兆多模光模块。",
     "verification_note": "已核实采招网详情页标题、发布日期和物料清单。发布日期仅精确到日，以北京时间零点表示。",
     "checked_at": "2026-12-25"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块耦合系统招标公告",
+    "url": "https://www.bidcenter.com.cn/news-460911642-1.html",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "summary": "光模块耦合系统国内招标，公告列明开标时间为2027年1月8日14时。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。发布日期仅精确到日，以北京时间零点表示。未将开标或文件购买截止时间视为投标截止时间。",
+    "checked_at": "2026-12-26"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块-董矿1220月-采购寻源信息",
+    "url": "https://www.bidcenter.com.cn/news-461158901-5.html",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "summary": "询价采购 SFP-1GLXLC V1.1 光模块。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。发布日期仅精确到日，以北京时间零点表示。报价截止时间见询价单。",
+    "checked_at": "2026-12-26",
+    "deadline": "2026-12-22T15:22:28+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "关于光引擎3D封装服务的单一来源采购公示",
+    "url": "https://www.bidcenter.com.cn/news-458578759-1.html",
+    "published_at": "2026-12-08T00:00:00+08:00",
+    "summary": "光引擎3D封装服务拟采用单一来源方式采购。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-26"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "高密度高速光互连驱动芯片设计与流片服务成交公告",
+    "url": "https://310101.bidcenter.com.cn/bidinfo-4-a0f73512c37219a974860c2a133b870bf4b12b8a47ddefe5.html",
+    "published_at": "2026-12-01T00:00:00+08:00",
+    "summary": "高密度高速光互连驱动芯片设计与流片服务公布成交结果。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-26"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "关于硅光与半导体测试装备联合实验室设备采购项目I标中标成交结果公告",
+    "url": "https://m.bidcenter.com.cn/news-4-460684764.html",
+    "published_at": "2026-12-17T00:00:00+08:00",
+    "summary": "硅光与半导体测试装备联合实验室公布设备采购项目I标中标结果，规格型号详见招标文件。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-26"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "智能设计器件硅光验证流片服务中标公告",
+    "url": "https://m.bidcenter.com.cn/news-4-460016648.html",
+    "published_at": "2026-12-15T12:26:00+08:00",
+    "summary": "智能设计器件硅光验证流片服务公布中标结果，项目编号为 TC260N0B6。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期和项目内容。公告时间精确到分钟。",
+    "checked_at": "2026-12-26"
   }
 ]
