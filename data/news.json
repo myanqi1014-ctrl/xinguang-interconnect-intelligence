@@ -3076,6 +3076,39 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "关于硅光与半导体测试装备联合实验室设备采购项目I标的公开招标公告",
+    "url": "https://www.bidcenter.com.cn/news-458272179-1.html",
+    "published_at": "2026-12-07T00:00:00+08:00",
+    "summary": "硅光与半导体测试装备联合实验室设备采购项目I标公开招标，公告要求于2026年12月17日9时30分前递交投标文件。",
+    "verification_note": "已核实采招网公开详情页标题、页面发布时间及正文投标截止时间。发布时间仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-27",
+    "deadline": "2026-12-17T09:30:00+08:00",
+    "id": "139bbf5927f558b9",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-27T04:04:39.299470+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "关于硅光与半导体测试装备联合实验室设备采购项目I标的公开招标公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "硅光",
+      "测试"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "高速互联相关",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "d1ec335d674a5450",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
