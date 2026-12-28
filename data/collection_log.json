@@ -1606,11 +1606,11 @@
       "status": "error"
     }
   ],
-  "total_stored": 573,
-  "editorial_selected": 509,
+  "total_stored": 575,
+  "editorial_selected": 511,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,
   "automatic": 132,
-  "procurement_imported": 41
+  "procurement_imported": 43
 }

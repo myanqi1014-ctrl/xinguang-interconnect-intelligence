@@ -1105,6 +1105,37 @@
   },
   {
     "source_id": "bidcenter",
+    "title": "硅光有源90nm包晶圆流片服务项目中标公告",
+    "url": "https://m.bidcenter.com.cn/news-4-460679521.html",
+    "published_at": "2026-12-17T17:30:00+08:00",
+    "summary": "华中科技大学公布硅光有源90nm包晶圆流片服务项目中标结果。",
+    "verification_note": "已核实采招网公开详情页标题、公告时间和正文项目名称，时间精确到分钟。",
+    "checked_at": "2026-12-28",
+    "id": "6f7990aba286fb36",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-28T04:03:56.760071+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "硅光有源90nm包晶圆流片服务项目中标公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "硅光"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "中标/成交",
+    "procurement_level": "高速互联相关",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
     "title": "光模块询价",
     "url": "https://www.bidcenter.com.cn/news-460489724-5.html",
     "published_at": "2026-12-17T09:48:00+08:00",
@@ -3288,6 +3319,37 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "DFAU：国内光器件产业的升级之路",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光通信配套设备采购项目中标成交结果公示",
+    "url": "https://www.bidcenter.com.cn/newscontent-457676089-4.html",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "summary": "光通信配套设备采购项目公布评审结果，公示期为2026年12月4日至9日。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期及公示期。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-28",
+    "id": "3c6c9f9f381084ab",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-28T04:03:56.760207+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光通信配套设备采购项目中标成交结果公示",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "中标/成交",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
     "translation_status": "ready"
   },
   {
