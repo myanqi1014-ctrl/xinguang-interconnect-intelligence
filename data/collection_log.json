@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-28T08:40:31.186979+00:00",
+  "run_at": "2026-12-28T12:47:48.759631+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -89,10 +89,11 @@
       "url": "https://optics.org/",
       "group": "海外新闻与深度观察",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "页面未返回可解析的新闻列表"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "NVIDIA",
@@ -111,21 +112,22 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Marvell",
       "source_id": "marvell",
       "url": "https://www.marvell.com/company/newsroom/press-releases.html",
       "group": "企业官方新闻中心",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "403 Client Error: Forbidden for url: https://www.marvell.com/company/newsroom/press-releases.html"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "Coherent",
@@ -133,11 +135,10 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Lumentum",
@@ -230,10 +231,12 @@
       "source_id": "oif",
       "url": "https://www.oiforum.com/",
       "group": "技术标准与学术研究",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.oiforum.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.oiforum.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "以太网联盟 / Ethernet Alliance",
@@ -283,7 +286,7 @@
       "source_id": "ofweek",
       "url": "https://fiber.ofweek.com/",
       "group": "国内行业媒体",
-      "found": 4,
+      "found": 5,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -315,10 +318,11 @@
       "source_id": "fibereality",
       "url": "https://www.fibereality.com/blog/",
       "group": "市场研究机构",
-      "found": 3,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "光计数市场研究 / LightCounting",
@@ -529,7 +533,7 @@
       "source_id": "the-elec",
       "url": "https://www.thelec.net/news/articleList.html",
       "group": "海外新闻与深度观察",
-      "found": 2,
+      "found": 1,
       "errors": [],
       "warnings": [],
       "status": "ok"
@@ -596,10 +600,12 @@
       "source_id": "laoyaoba",
       "url": "https://www.laoyaoba.com/",
       "group": "国内半导体媒体",
-      "found": 3,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.laoyaoba.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laoyaoba.com', port=443) at 0x7fbdb82c7690>, 'Connection to www.laoyaoba.com timed out. (connect timeou"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "NIST CHIPS 美国半导体产业投资",
@@ -684,7 +690,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "520 Server Error: <none> for url: https://ayarlabs.com/news/"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -728,7 +734,7 @@
       "group": "会议与展会",
       "found": 0,
       "errors": [
-        "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -1146,12 +1152,11 @@
       "source_id": "st",
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok",
+      "resolved_news_url": "https://newsroom.st.com/"
     },
     {
       "source": "OpenLight",
@@ -1502,11 +1507,11 @@
       "source_id": "avicena",
       "url": "https://avicena.tech/",
       "group": "企业官方新闻中心",
-      "found": 8,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://avicena.tech/press-releases/"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Palomino Laboratories",
@@ -1537,9 +1542,7 @@
       "url": "https://www.bidcenter.com.cn/zhaobiao/zbkeyw-86676.html",
       "group": "招标采购",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.bidcenter.com.cn', port=443): Read timed out. (read timeout=6)"
-      ],
+      "errors": [],
       "warnings": [],
       "status": "empty",
       "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
@@ -1604,10 +1607,10 @@
       "status": "error"
     }
   ],
-  "total_stored": 579,
-  "editorial_selected": 515,
+  "total_stored": 582,
+  "editorial_selected": 518,
   "rules_version": "2026-11-03.3",
-  "pending_title_translations": 0,
+  "pending_title_translations": 2,
   "configured": 145,
   "automatic": 132,
   "procurement_imported": 43
