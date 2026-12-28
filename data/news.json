@@ -117,6 +117,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "9427bb22b32113c5",
+    "source_id": "c-fol",
+    "source_name": "光纤在线 / C-FOL",
+    "source_type": "国内行业媒体",
+    "title": "国内首条8英寸专业化硅光集成制造产线苏州通线 星钥光子补齐硅光规模代工短板",
+    "url": "https://www.c-fol.net/news/7_202612/20261228100010.html",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "summary": "光纤在线讯：12月26日，太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线通线仪式于江苏苏州高新区举行，星玥光子总经理丁辉文在现场解读，硅光集成光路可以把光子元器件集成在一起，实现带宽提升、能耗下降，适配下一代算力网络需求。",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-28T08:39:45.604228+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "国内首条8英寸专业化硅光集成制造产线苏州通线 星钥光子补齐硅光规模代工短板",
+    "translation_status": "ready"
+  },
+  {
     "id": "d5db8b52e16c2d4c",
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
@@ -413,6 +443,34 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "舜宇落子鹤壁：与威讯光电签订合作协议，光互连布局再进一步",
+    "translation_status": "ready"
+  },
+  {
+    "id": "fc3fbbdb142bc29a",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
+    "url": "https://www.laoyaoba.com/n/1161295",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary": "英集芯拟以6.48亿元取得厦门亿芯源65%股权并纳入合并报表，约七成资金来自并购贷款，标的整体估值10.44亿元、较净资产增值215.38%。25名老股东按原始成本退出，6名承诺方质押剩余股权，承诺2027—2030年累计净利润不低于2.2154亿元。",
+    "tags": [],
+    "collected_at": "2026-12-28T08:39:55.299523+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
     "translation_status": "ready"
   },
   {
@@ -10141,7 +10199,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "url": "https://www.tfcsz.com/news/1092.html",
     "published_at": "2026-10-21T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -10164,7 +10222,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "2026-10-21 天孚通信荣获全球及中国光器件竞争力双十强",
+    "title_zh": "天孚通信荣获全球及中国光器件竞争力双十强 了解更多 >",
     "translation_status": "ready"
   },
   {
@@ -12186,7 +12244,7 @@
     "title": "LPO vs Hybrid半DSP｜AI算力组网方案完整对比",
     "url": "https://www.gigalight.com.cn/news-events/insights-9472.html",
     "published_at": "2026-09-08T01:58:53+00:00",
-    "summary": "一、先厘清两种架构的底层定义 发射端直接用Driver驱动激光器，接收端采用线性TIA，模块内部完全去掉DSP […]",
+    "summary": "一、先厘清两种架构的底层定义 LPO（Linear‑Drive Pluggable Optics，无DSP直驱 […]",
     "tags": [
       "AI算力"
     ],
@@ -13202,7 +13260,7 @@
     "source_id": "tfc",
     "source_name": "天孚通信",
     "source_type": "企业官方新闻中心",
-    "title": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "url": "https://www.tfcsz.com/news/1036.html",
     "published_at": "2026-04-20T00:00:00+00:00",
     "summary": "天孚通信（TFC）2005年成立，2015年在中国创业板上市，是全球光互连领域领先的一站式平台型技术企业。依托高复用的技术平台与深度的产业链垂直整合能力，提供从无源光器件到有源光器件的一站式光互连解决方案。产品广泛应用于人工智能、数据中心、光纤通信、激光雷达、生物光子学等领域。",
@@ -13225,7 +13283,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "天孚通信新总部(新一代光器件项目)开工 了解更多 >",
+    "title_zh": "2026-04-20 天孚通信新总部(新一代光器件项目)开工",
     "translation_status": "ready"
   },
   {
@@ -17369,6 +17427,66 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "二度出手芯片并购，加杠杆押注光通信新曲线。",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3c02cf494b21691c",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "IDG追投、高瓴入局，SerDes 黑马半年内再获融资",
+    "url": "https://www.eefocus.com/article/2143679.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "网络与交换"
+    ],
+    "collected_at": "2026-12-28T08:39:54.568895+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "SerDes"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "IDG追投、高瓴入局，SerDes 黑马半年内再获融资",
+    "translation_status": "ready"
+  },
+  {
+    "id": "0e5164fa83a7da1b",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "全国首条！苏州8英寸硅光晶圆量产线，正式通线！",
+    "url": "https://www.eefocus.com/article/2143806.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "硅光"
+    ],
+    "collected_at": "2026-12-28T08:39:58.640227+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 88,
+    "matched_terms": [
+      "硅光"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "全国首条！苏州8英寸硅光晶圆量产线，正式通线！",
     "translation_status": "ready"
   }
 ]
