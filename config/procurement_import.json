@@ -554,5 +554,23 @@
     "verification_note": "已核实采招网公开详情页标题、页面发布时间及正文投标截止时间。发布时间仅精确到日，以北京时间零点表示。",
     "checked_at": "2026-12-27",
     "deadline": "2026-12-17T09:30:00+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "硅光有源90nm包晶圆流片服务项目中标公告",
+    "url": "https://m.bidcenter.com.cn/news-4-460679521.html",
+    "published_at": "2026-12-17T17:30:00+08:00",
+    "summary": "华中科技大学公布硅光有源90nm包晶圆流片服务项目中标结果。",
+    "verification_note": "已核实采招网公开详情页标题、公告时间和正文项目名称，时间精确到分钟。",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光通信配套设备采购项目中标成交结果公示",
+    "url": "https://www.bidcenter.com.cn/newscontent-457676089-4.html",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "summary": "光通信配套设备采购项目公布评审结果，公示期为2026年12月4日至9日。",
+    "verification_note": "已核实采招网公开详情页标题、发布日期及公示期。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2026-12-28"
   }
 ]
