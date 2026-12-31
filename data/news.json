@@ -146,6 +146,69 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-462759561-5.html",
+    "published_at": "2026-12-29T16:03:17+08:00",
+    "summary": "光模块询价，公告列明截止时间为2027年1月2日17时56分07秒。",
+    "verification_note": "已核实采招网公开详情页标题、正文发布时间和采购明细。已核实正文截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-31",
+    "deadline": "2027-01-02T17:56:07+08:00",
+    "id": "4505c22e89068125",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-31T04:09:18.260174+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光模块询价",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "询价/比选",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "铜山华润电力有限公司光模块等采购公告",
+    "url": "https://www.bidcenter.com.cn/news-462697280-5.html",
+    "published_at": "2026-12-29T12:22:32+08:00",
+    "summary": "铜山华润电力有限公司询价采购光模块，公开清单列明采购量为2，未列型号。",
+    "verification_note": "已核实采招网公开详情页标题、正文发布时间和采购明细。未见明确报价截止时间。",
+    "checked_at": "2026-12-31",
+    "id": "00df727dae76a59c",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2026-12-31T04:09:18.260264+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "铜山华润电力有限公司光模块等采购公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "ccfadd57b3153096",
     "source_id": "ofweek",
     "source_name": "维科网光通讯 / OFweek",
