@@ -619,5 +619,24 @@
     "summary": "询价标题含光模块，公开明细仅列出光纤跳线和电源适配器，光模块需求待确认。",
     "verification_note": "已核实采招网公开详情页标题、发布时间及可见明细。",
     "checked_at": "2026-12-30"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块询价",
+    "url": "https://www.bidcenter.com.cn/news-462759561-5.html",
+    "published_at": "2026-12-29T16:03:17+08:00",
+    "summary": "光模块询价，公告列明截止时间为2027年1月2日17时56分07秒。",
+    "verification_note": "已核实采招网公开详情页标题、正文发布时间和采购明细。已核实正文截止时间，项目编号部分遮蔽。",
+    "checked_at": "2026-12-31",
+    "deadline": "2027-01-02T17:56:07+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "铜山华润电力有限公司光模块等采购公告",
+    "url": "https://www.bidcenter.com.cn/news-462697280-5.html",
+    "published_at": "2026-12-29T12:22:32+08:00",
+    "summary": "铜山华润电力有限公司询价采购光模块，公开清单列明采购量为2，未列型号。",
+    "verification_note": "已核实采招网公开详情页标题、正文发布时间和采购明细。未见明确报价截止时间。",
+    "checked_at": "2026-12-31"
   }
 ]
