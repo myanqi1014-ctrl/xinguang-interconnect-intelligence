@@ -12094,7 +12094,7 @@
     "title": "NewPhotonics® and Tower Semiconductor Begin High-Volume Shipments of Laser-Integrated, Serviceable Optical Engine PICs for Scale-Out and Scale Up AI Interconnect",
     "url": "https://towersemi.com/2026/09/17/09172026/",
     "published_at": "2026-09-17T10:06:04+00:00",
-    "summary": "Home » Press Releases NewPhotonics® and Tower Semiconductor Begin High-Volume Shipments of Laser-Integrated, Serviceable Optical Engine PICs for Scale-Out and Scale Up AI Interconnect Companies commercialize scale manufacturability of 800G to 1.6T PICs in external pluggable and CPX MSA compliant NPO socket pluggable solutions built on PH18DA platform designed for high-density monolithic laser integration, SOAs, modulators […]",
+    "summary": "NewPhotonics® and Tower Semiconductor Begin High-Volume Shipments of Laser-Integrated, Serviceable Optical Engine PICs for Scale-Out and Scale Up AI Interconnect Companies commercialize scale manufacturability of 800G to 1.6T PICs in external pluggable and CPX MSA compliant NPO socket pluggable solutions built on PH18DA platform designed for high-density monolithic laser integration, SOAs, modulators and detectors MIGDAL […]",
     "tags": [
       "光模块",
       "NPO",
@@ -12246,7 +12246,7 @@
     "title": "Tower Semiconductor to Highlight its High-Volume Silicon Photonics and SiGe Solutions for AI Infrastructure, Telecom and Emerging Applications at ECOC 2026",
     "url": "https://towersemi.com/2026/09/15/09152026/",
     "published_at": "2026-09-15T09:39:27+00:00",
-    "summary": "Home » Press Releases Tower Semiconductor to Highlight its High-Volume Silicon Photonics and SiGe Solutions for AI Infrastructure, Telecom and Emerging Applications at ECOC 2026 MIGDAL HAEMEK, Israel, September 15, 2026 – Tower Semiconductor (NASDAQ/TASE: TSEM), the leading foundry for high-value analog semiconductor solutions, today announced its participation in upcoming ECOC 2026, taking place September 21–23, […]",
+    "summary": "Tower Semiconductor to Highlight its High-Volume Silicon Photonics and SiGe Solutions for AI Infrastructure, Telecom and Emerging Applications at ECOC 2026 MIGDAL HAEMEK, Israel, September 15, 2026 – Tower Semiconductor (NASDAQ/TASE: TSEM), the leading foundry for high-value analog semiconductor solutions, today announced its participation in upcoming ECOC 2026, taking place September 21–23, 2026 at FYCMA, […]",
     "tags": [
       "AI算力",
       "硅光"
@@ -17890,6 +17890,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "张江光互连黑马，再拿数亿元融资！",
+    "translation_status": "ready"
+  },
+  {
+    "id": "3954c6ea6f2bcbf5",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "高瓴领投，这家光芯片厂商融资数亿，三月两轮！",
+    "url": "https://www.eefocus.com/article/2145689.html",
+    "published_at": "",
+    "summary": "",
+    "tags": [
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-12-31T11:54:18.804600+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光芯片"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "高瓴领投，这家光芯片厂商融资数亿，三月两轮！",
     "translation_status": "ready"
   }
 ]

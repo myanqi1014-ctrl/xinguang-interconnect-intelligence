@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T11:31:33.871250+00:00",
+  "run_at": "2026-12-31T11:54:59.636736+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -89,10 +89,11 @@
       "url": "https://optics.org/",
       "group": "海外新闻与深度观察",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "页面未返回可解析的新闻列表"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "NVIDIA",
@@ -111,21 +112,22 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Marvell",
       "source_id": "marvell",
       "url": "https://www.marvell.com/company/newsroom/press-releases.html",
       "group": "企业官方新闻中心",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "403 Client Error: Forbidden for url: https://www.marvell.com/company/newsroom/press-releases.html"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "Coherent",
@@ -133,11 +135,10 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Lumentum",
@@ -231,10 +232,12 @@
       "source_id": "oif",
       "url": "https://www.oiforum.com/",
       "group": "技术标准与学术研究",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.oiforum.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.oiforum.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "以太网联盟 / Ethernet Alliance",
@@ -274,20 +277,24 @@
       "source_id": "c114",
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
-      "found": 1,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.c114.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.c114.com.cn', port=443) at 0x7f25ae7e2950>, 'Connection to www.c114.com.cn timed out. (connect timeout=6"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "维科网光通讯 / OFweek",
       "source_id": "ofweek",
       "url": "https://fiber.ofweek.com/",
       "group": "国内行业媒体",
-      "found": 5,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='fiber.ofweek.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='fiber.ofweek.com', port=443) at 0x7f25c0394e50>, 'Connection to fiber.ofweek.com timed out. (connect timeou"
+      ],
       "warnings": [],
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "讯石光通讯网 / ICCSZ",
@@ -316,10 +323,11 @@
       "source_id": "fibereality",
       "url": "https://www.fibereality.com/blog/",
       "group": "市场研究机构",
-      "found": 3,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "光计数市场研究 / LightCounting",
@@ -384,20 +392,22 @@
       "url": "https://www.huxiu.com/",
       "group": "科技与商业媒体",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "钛媒体 / TMTPost",
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 1,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "智东西 / Zhidx",
@@ -540,10 +550,11 @@
       "url": "https://en.etnews.com/",
       "group": "海外新闻与深度观察",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='en.etnews.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='en.etnews.com', port=443) at 0x7f25c03c1c50>, 'Connection to en.etnews.com timed out. (connect timeout=6)'))"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "半导体产业纵横",
@@ -805,11 +816,10 @@
       "url": "https://www.cigtech.com/cn",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.cigtech.com', port=443): Read timed out. (read timeout=12)"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "德科立",
@@ -850,11 +860,12 @@
       "source_id": "tfc",
       "url": "https://www.tfcsz.com/",
       "group": "企业官方新闻中心",
-      "found": 4,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7f25ae2f3bd0>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
+      ],
       "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://www.tfcsz.com/news1.html"
+      "status": "error"
     },
     {
       "source": "太辰光",
@@ -1145,12 +1156,11 @@
       "source_id": "st",
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
-      ],
+      "found": 2,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok",
+      "resolved_news_url": "https://newsroom.st.com/"
     },
     {
       "source": "OpenLight",
@@ -1501,11 +1511,11 @@
       "source_id": "avicena",
       "url": "https://avicena.tech/",
       "group": "企业官方新闻中心",
-      "found": 8,
+      "found": 0,
       "errors": [],
       "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://avicena.tech/press-releases/"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "Palomino Laboratories",
@@ -1601,8 +1611,8 @@
       "status": "error"
     }
   ],
-  "total_stored": 592,
-  "editorial_selected": 528,
+  "total_stored": 593,
+  "editorial_selected": 529,
   "rules_version": "2026-11-03.3",
   "pending_title_translations": 0,
   "configured": 145,
