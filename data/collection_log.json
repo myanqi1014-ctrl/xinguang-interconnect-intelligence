@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-31T11:54:59.636736+00:00",
+  "run_at": "2027-01-01T12:07:41.489014+00:00",
   "timezone_note": "04:00 UTC = 12:00 Asia/Shanghai",
   "source_results": [
     {
@@ -112,10 +112,11 @@
       "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://investors.broadcom.com/financial-information/financial-news-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Marvell",
@@ -135,10 +136,11 @@
       "url": "https://ir.coherent.com/news-events/corporate-releases",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://ir.coherent.com/news-events/corporate-releases"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "Lumentum",
@@ -278,23 +280,20 @@
       "url": "https://www.c114.com.cn/",
       "group": "国内行业媒体",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.c114.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.c114.com.cn', port=443) at 0x7f25ae7e2950>, 'Connection to www.c114.com.cn timed out. (connect timeout=6"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "维科网光通讯 / OFweek",
       "source_id": "ofweek",
       "url": "https://fiber.ofweek.com/",
       "group": "国内行业媒体",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='fiber.ofweek.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='fiber.ofweek.com', port=443) at 0x7f25c0394e50>, 'Connection to fiber.ofweek.com timed out. (connect timeou"
-      ],
+      "found": 5,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "讯石光通讯网 / ICCSZ",
@@ -393,7 +392,7 @@
       "group": "科技与商业媒体",
       "found": 0,
       "errors": [
-        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+        "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out. (read timeout=6)"
       ],
       "warnings": [],
       "status": "error"
@@ -403,11 +402,10 @@
       "source_id": "tmtpost",
       "url": "https://www.tmtpost.com/",
       "group": "科技与商业媒体",
-      "found": 0,
+      "found": 1,
       "errors": [],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "ok"
     },
     {
       "source": "智东西 / Zhidx",
@@ -550,11 +548,10 @@
       "url": "https://en.etnews.com/",
       "group": "海外新闻与深度观察",
       "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='en.etnews.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='en.etnews.com', port=443) at 0x7f25c03c1c50>, 'Connection to en.etnews.com timed out. (connect timeout=6)'))"
-      ],
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "半导体产业纵横",
@@ -693,7 +690,7 @@
       "group": "企业官方新闻中心",
       "found": 0,
       "errors": [
-        "520 Server Error: <none> for url: https://ayarlabs.com/news/"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -737,7 +734,7 @@
       "group": "会议与展会",
       "found": 0,
       "errors": [
-        "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "页面未返回可解析的新闻列表"
       ],
       "warnings": [],
       "status": "error"
@@ -760,7 +757,7 @@
       "group": "会议与展会",
       "found": 0,
       "errors": [
-        "404 Client Error: Not Found for url: https://www.cioe.cn/news.html"
+        "HTTPSConnectionPool(host='www.cioe.cn', port=443): Read timed out. (read timeout=6)"
       ],
       "warnings": [],
       "status": "error"
@@ -860,12 +857,11 @@
       "source_id": "tfc",
       "url": "https://www.tfcsz.com/",
       "group": "企业官方新闻中心",
-      "found": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.tfcsz.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tfcsz.com', port=443) at 0x7f25ae2f3bd0>, 'Connection to www.tfcsz.com timed out. (connect timeout=6)'))"
-      ],
+      "found": 3,
+      "errors": [],
       "warnings": [],
-      "status": "error"
+      "status": "ok",
+      "resolved_news_url": "https://www.tfcsz.com/news1.html"
     },
     {
       "source": "太辰光",
@@ -929,10 +925,11 @@
       "url": "https://www.castech.com/news/News-2",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [],
+      "errors": [
+        "404 Client Error: Not Found for url: https://www.castech.com/news/News-2"
+      ],
       "warnings": [],
-      "status": "empty",
-      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
+      "status": "error"
     },
     {
       "source": "长飞光纤",
@@ -1145,22 +1142,24 @@
       "url": "https://www.tsmc.com/",
       "group": "企业官方新闻中心",
       "found": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.tsmc.com/"
+      "errors": [],
+      "warnings": [
+        "新闻栏目暂未读取，尝试首页公开条目"
       ],
-      "warnings": [],
-      "status": "error"
+      "status": "empty",
+      "note": "列表已访问，未匹配到相关新闻；可能需专用接口或栏目适配，不代表该媒体没有报道。"
     },
     {
       "source": "意法半导体 ST",
       "source_id": "st",
       "url": "https://www.st.com/",
       "group": "企业官方新闻中心",
-      "found": 2,
-      "errors": [],
+      "found": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=12)"
+      ],
       "warnings": [],
-      "status": "ok",
-      "resolved_news_url": "https://newsroom.st.com/"
+      "status": "error"
     },
     {
       "source": "OpenLight",
@@ -1611,10 +1610,10 @@
       "status": "error"
     }
   ],
-  "total_stored": 594,
-  "editorial_selected": 530,
+  "total_stored": 598,
+  "editorial_selected": 534,
   "rules_version": "2026-11-03.3",
-  "pending_title_translations": 0,
+  "pending_title_translations": 1,
   "configured": 145,
   "automatic": 132,
   "procurement_imported": 50

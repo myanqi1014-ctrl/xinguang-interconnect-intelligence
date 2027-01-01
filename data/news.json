@@ -58,6 +58,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "ba871c8c868ca248",
+    "source_id": "eefocus",
+    "source_name": "与非网",
+    "source_type": "国内半导体媒体",
+    "title": "2027.01.18 ADI 以精准运动、智能感知与高速互联，助力人形机器人加速迈向现实应用",
+    "url": "https://www.eefocus.com/event/2143213.html",
+    "published_at": "2027-01-18T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2027-01-01T12:07:09.951653+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "高速互联"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "2027.01.18 ADI 以精准运动、智能感知与高速互联，助力人形机器人加速迈向现实应用",
+    "translation_status": "ready"
+  },
+  {
     "id": "e6b982f0621cc34c",
     "source_id": "tmtpost",
     "source_name": "钛媒体 / TMTPost",
@@ -143,6 +171,34 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "最高3亿美元：光迅科技子公司拟授权InP光芯片知识产权许可 11/30 16:05",
+    "translation_status": "ready"
+  },
+  {
+    "id": "f397532b1a12109e",
+    "source_id": "ofweek",
+    "source_name": "维科网光通讯 / OFweek",
+    "source_type": "国内行业媒体",
+    "title": "上海这份方案，把光通信从“管道”推到了算力核心",
+    "url": "https://fiber.ofweek.com/2026-12/ART-210001-12003-30719307.html",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "summary": "",
+    "tags": [],
+    "collected_at": "2027-01-01T12:07:00.874537+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "上海这份方案，把光通信从“管道”推到了算力核心",
     "translation_status": "ready"
   },
   {
@@ -486,6 +542,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "fc3fbbdb142bc29a",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
+    "url": "https://www.laoyaoba.com/n/1161295",
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "summary": "英集芯拟以6.48亿元取得厦门亿芯源65%股权并纳入合并报表，约七成资金来自并购贷款，标的整体估值10.44亿元、较净资产增值215.38%。25名老股东按原始成本退出，6名承诺方质押剩余股权，承诺2027—2030年累计净利润不低于2.2154亿元。",
+    "tags": [],
+    "collected_at": "2026-12-28T08:39:55.299523+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
+    "translation_status": "ready"
+  },
+  {
     "source_id": "bidcenter",
     "title": "集团公司信息技术中心26年12月光模块、光纤跳线、笔记本电脑电源适配器",
     "url": "https://www.bidcenter.com.cn/news-461948268-5.html",
@@ -754,34 +838,6 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "舜宇落子鹤壁：与威讯光电签订合作协议，光互连布局再进一步",
-    "translation_status": "ready"
-  },
-  {
-    "id": "fc3fbbdb142bc29a",
-    "source_id": "laoyaoba",
-    "source_name": "集微网",
-    "source_type": "国内半导体媒体",
-    "title": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
-    "url": "https://www.laoyaoba.com/n/1161295",
-    "published_at": "2026-12-23T00:00:00+00:00",
-    "summary": "英集芯拟以6.48亿元取得厦门亿芯源65%股权并纳入合并报表，约七成资金来自并购贷款，标的整体估值10.44亿元、较净资产增值215.38%。25名老股东按原始成本退出，6名承诺方质押剩余股权，承诺2027—2030年累计净利润不低于2.2154亿元。",
-    "tags": [],
-    "collected_at": "2026-12-28T08:39:55.299523+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "光通信"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "6.48亿追光英集芯：一张光通信牌桌票，还是一份四年对赌",
     "translation_status": "ready"
   },
   {
@@ -11600,6 +11656,34 @@
     "translation_status": "ready"
   },
   {
+    "id": "f28ff5cd7919c331",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+    "url": "https://www.tmtpost.com/8259921.html",
+    "published_at": "2026-09-30T00:00:00+00:00",
+    "summary": "经营现金流已承压。",
+    "tags": [],
+    "collected_at": "2027-01-01T12:07:04.223822+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 68,
+    "matched_terms": [
+      "光通信"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+    "translation_status": "ready"
+  },
+  {
     "id": "922d4ce72444767e",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
@@ -12460,6 +12544,72 @@
     "translation_status": "ready"
   },
   {
+    "id": "69c7ceb2dcb284df",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙",
+    "url": "https://www.laoyaoba.com/n/1103641",
+    "published_at": "2026-09-11T00:00:00+00:00",
+    "summary": "9月10日，在2026国际集成电路创新博览会——AI算力时代硅光产业峰会上，澜昆微电子首席执行官董晶晶发表《高密度AI计算光互连》主题演讲。",
+    "tags": [
+      "AI算力",
+      "硅光",
+      "数据中心互联"
+    ],
+    "collected_at": "2026-11-03T08:33:01.222976+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光互连"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙",
+    "translation_status": "ready"
+  },
+  {
+    "id": "d7861309aadc5378",
+    "source_id": "laoyaoba",
+    "source_name": "集微网",
+    "source_type": "国内半导体媒体",
+    "title": "从“铜退光进”到CPO商用 2026 IICIE硅光产业峰会解码互连新路径",
+    "url": "https://www.laoyaoba.com/n/1104848",
+    "published_at": "2026-09-11T00:00:00+00:00",
+    "summary": "9月10日，2026 IICIE国际集成电路创新博览会——AI算力时代硅光产业峰会成功举办，分为“硅光芯片设计及制造”与“AI算力时代CPO与光电异构集成”两大专场，汇聚多方力量，覆盖多领域，全方位勾勒硅光产业从技术突破到规模化落地的完整图景。",
+    "tags": [
+      "AI算力",
+      "硅光",
+      "CPO",
+      "光芯片/器件"
+    ],
+    "collected_at": "2026-11-03T08:33:02.784022+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 96,
+    "matched_terms": [
+      "硅光",
+      "CPO"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "从“铜退光进”到CPO商用 2026 IICIE硅光产业峰会解码互连新路径",
+    "translation_status": "ready"
+  },
+  {
     "id": "d419dc4c8a32714d",
     "source_id": "accelink",
     "source_name": "光迅科技",
@@ -12578,38 +12728,6 @@
     "translation_status": "pending",
     "content_type": "新闻资讯",
     "company_scope": "related"
-  },
-  {
-    "id": "69c7ceb2dcb284df",
-    "source_id": "laoyaoba",
-    "source_name": "集微网",
-    "source_type": "国内半导体媒体",
-    "title": "澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙",
-    "url": "https://www.laoyaoba.com/n/1103641",
-    "published_at": "2026-09-09T00:00:00+00:00",
-    "summary": "9月10日，在2026国际集成电路创新博览会——AI算力时代硅光产业峰会上，澜昆微电子首席执行官董晶晶发表《高密度AI计算光互连》主题演讲。",
-    "tags": [
-      "AI算力",
-      "硅光",
-      "数据中心互联"
-    ],
-    "collected_at": "2026-11-03T08:33:01.222976+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "常规跟踪",
-    "relevance_score": 48,
-    "matched_terms": [
-      "光互连"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙",
-    "translation_status": "ready"
   },
   {
     "id": "ee63da1075b6bc71",
@@ -15986,40 +16104,6 @@
     "translation_status": "ready"
   },
   {
-    "id": "d7861309aadc5378",
-    "source_id": "laoyaoba",
-    "source_name": "集微网",
-    "source_type": "国内半导体媒体",
-    "title": "从“铜退光进”到CPO商用 2026 IICIE硅光产业峰会解码互连新路径",
-    "url": "https://www.laoyaoba.com/n/1104848",
-    "published_at": "",
-    "summary": "9月10日，2026 IICIE国际集成电路创新博览会——AI算力时代硅光产业峰会成功举办，分为“硅光芯片设计及制造”与“AI算力时代CPO与光电异构集成”两大专场，汇聚多方力量，覆盖多领域，全方位勾勒硅光产业从技术突破到规模化落地的完整图景。",
-    "tags": [
-      "AI算力",
-      "硅光",
-      "CPO",
-      "光芯片/器件"
-    ],
-    "collected_at": "2026-11-03T08:33:02.784022+00:00",
-    "company_scope": "",
-    "company_segment": "",
-    "content_type": "新闻资讯",
-    "accepted": true,
-    "columns": [
-      "最新资讯"
-    ],
-    "priority": "优先选题",
-    "relevance_score": 96,
-    "matched_terms": [
-      "硅光",
-      "CPO"
-    ],
-    "selection_reason": "标题命中核心互联主题",
-    "rules_version": "2026-11-03.3",
-    "title_zh": "从“铜退光进”到CPO商用 2026 IICIE硅光产业峰会解码互连新路径",
-    "translation_status": "ready"
-  },
-  {
     "id": "ebbfbd7b9ee8031b",
     "source_id": "laoyaoba",
     "source_name": "集微网",
@@ -17953,5 +18037,37 @@
     "rules_version": "2026-11-03.3",
     "title_zh": "高瓴领投，这家光芯片厂商融资数亿，三月两轮！",
     "translation_status": "ready"
+  },
+  {
+    "id": "6cc7cc518a2776f5",
+    "source_id": "semiconductor-today",
+    "source_name": "今日半导体 / Semiconductor Today",
+    "source_type": "海外新闻与深度观察",
+    "title": "Optical communication component shortages drive up 1.6T optical transceiver costs",
+    "url": "https://semiconductor-today.com/news_items/2026/dec/trendforce-311226.shtml",
+    "published_at": "",
+    "summary": "3-inch InP substrate price up by 3.56x year-on-year to $1600 in Q4",
+    "tags": [
+      "光模块"
+    ],
+    "collected_at": "2027-01-01T12:06:53.751741+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "优先选题",
+    "relevance_score": 84,
+    "matched_terms": [
+      "1.6T",
+      "optical transceiver",
+      "optical communication"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "",
+    "translation_status": "pending"
   }
 ]
