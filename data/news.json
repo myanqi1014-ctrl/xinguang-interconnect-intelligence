@@ -147,6 +147,38 @@
   },
   {
     "source_id": "bidcenter",
+    "title": "三一港机配-历淘汰1230-思科-交换机光模块交换机询比价询比价公告",
+    "url": "https://www.bidcenter.com.cn/news-463078500-5.html",
+    "published_at": "2026-12-30T00:00:00+08:00",
+    "summary": "三一港机交换机询比价，项目名称列明思科 GLC-SX-MMD 光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。发布日期仅精确到日，以北京时间零点表示。截止时间取自公告正文。",
+    "checked_at": "2027-01-01",
+    "deadline": "2027-01-01T12:58:26+08:00",
+    "id": "61390b01442d9ddc",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2027-01-01T04:06:35.117780+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "三一港机配-历淘汰1230-思科-交换机光模块交换机询比价询比价公告",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "询价/比选",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
+    "source_id": "bidcenter",
     "title": "光模块询价",
     "url": "https://www.bidcenter.com.cn/news-462759561-5.html",
     "published_at": "2026-12-29T16:03:17+08:00",
