@@ -638,5 +638,61 @@
     "summary": "铜山华润电力有限公司询价采购光模块，公开清单列明采购量为2，未列型号。",
     "verification_note": "已核实采招网公开详情页标题、正文发布时间和采购明细。未见明确报价截止时间。",
     "checked_at": "2026-12-31"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "三一港机配-历淘汰1230-思科-交换机光模块交换机询比价询比价公告",
+    "url": "https://www.bidcenter.com.cn/news-463078500-5.html",
+    "published_at": "2026-12-30T00:00:00+08:00",
+    "summary": "三一港机交换机询比价，项目名称列明思科 GLC-SX-MMD 光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。发布日期仅精确到日，以北京时间零点表示。截止时间取自公告正文。",
+    "checked_at": "2027-01-01",
+    "deadline": "2027-01-01T12:58:26+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "竞价公告",
+    "url": "https://www.bidcenter.com.cn/news-462753586-5.html",
+    "published_at": "2026-12-29T00:00:00+08:00",
+    "summary": "竞价采购128个400G QSFP-DD FR4光模块，合同签订后10个工作日内须提供16支供评测。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2027-01-01"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "中南大学-竞价公告",
+    "url": "https://www.bidcenter.com.cn/news-462753461-5.html",
+    "published_at": "2026-12-29T00:00:00+08:00",
+    "summary": "中南大学竞价设备要求配备25G SR多模光模块和25G DAC线缆。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。发布日期仅精确到日，以北京时间零点表示。",
+    "checked_at": "2027-01-01"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "2026年中国联通上海市分公司一网统管融合项目第二次询比采购公告",
+    "url": "https://www.bidcenter.com.cn/news-462705770-5.html",
+    "published_at": "2026-12-29T13:19:29+08:00",
+    "summary": "上海联通一网统管融合项目第二次询比，清单包含10km和40km光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。",
+    "checked_at": "2027-01-01"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "本钢矿业公司主干网络设备升级改造项目第一批：核心交换机等采购公告",
+    "url": "https://www.bidcenter.com.cn/news-462476702-5.html",
+    "published_at": "2026-12-28T14:25:17+08:00",
+    "summary": "本钢矿业主干网络升级第一批采购清单包含核心交换机和光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。",
+    "checked_at": "2027-01-01"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "大华交换机询价",
+    "url": "https://www.bidcenter.com.cn/news-462466921-5.html",
+    "published_at": "2026-12-28T13:32:16+08:00",
+    "summary": "询价采购交换机及接入光模块。",
+    "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。截止时间取自公告正文。",
+    "checked_at": "2027-01-01",
+    "deadline": "2027-01-05T17:00:00+08:00"
   }
 ]
