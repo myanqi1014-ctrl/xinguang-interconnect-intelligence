@@ -143,6 +143,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "fb422a7c8b591a36",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体 / TMTPost",
+    "source_type": "科技与商业媒体",
+    "title": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。",
+    "url": "https://www.tmtpost.com/8260236.html",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "summary": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。",
+    "tags": [],
+    "collected_at": "2027-01-02T11:03:49.620216+00:00",
+    "company_scope": "",
+    "company_segment": "",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯",
+      "知识科普与深度洞察",
+      "热点问答"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "测试"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。",
+    "translation_status": "ready"
+  },
+  {
     "id": "bd350760a0a71511",
     "source_id": "c114",
     "source_name": "C114通信网 / C114",
@@ -4101,6 +4131,38 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "相信数据：为 HVM 扩展 CPO 测试",
+    "translation_status": "ready"
+  },
+  {
+    "id": "ade7767e1f25ab5e",
+    "source_id": "avicena",
+    "source_name": "Avicena",
+    "source_type": "企业官方新闻中心",
+    "title": "Avicena and Ennostar Announce Strategic Partnership for LightBundle™ microLED-Based Optical Interconnect Products",
+    "url": "https://avicena.tech/avicena-and-ennostar-announce-strategic-partnership-for-lightbundle-microled-based-optical-interconnect-products/",
+    "published_at": "2026-12-02T13:00:00+00:00",
+    "summary": "Collaboration will encompass contract manufacturing, process development and mass-production activities SUNNYVALE, Calif. — December 2, 2026 — Avicena, the pioneer in microLED-based optical interconnects, and Ennostar Corporation (“Ennostar”), a provider of LED and compound-semiconductor technologies, today announced a partnership under which Avicena will collaborate with Ennostar to manufacture and supply certain microLED-based products for use […]",
+    "tags": [
+      "光芯片/器件",
+      "数据中心互联"
+    ],
+    "collected_at": "2027-01-02T11:04:28.555084+00:00",
+    "company_scope": "optical",
+    "company_segment": "光芯片与硅光",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "optical interconnect",
+      "microLED"
+    ],
+    "selection_reason": "标题命中核心互联主题",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "Avicena和Ennostar宣布就基于microLED的LightBundle™光互连产品建立战略合作伙伴关系",
     "translation_status": "ready"
   },
   {
@@ -14332,6 +14394,36 @@
     "translation_status": "ready"
   },
   {
+    "id": "63235842b319f3d1",
+    "source_id": "htgd",
+    "source_name": "亨通光电",
+    "source_type": "企业官方新闻中心",
+    "title": "19 2026-01 AI算力革命背后的技术博弈：空芯光纤成云巨头必争之地，供应短缺催生产业竞速",
+    "url": "https://www.htgd.com.cn/article/5786.html",
+    "published_at": "2026-01-19T00:00:00+00:00",
+    "summary": "亨通集团,是一家致力于中国光纤光网、智能电网、大数据物联网、新能源新材料、金融投资等领域的国家创新型企业，拥有全资及控股公司70余家（其中三家在境内外上市）,是全球光通信与能源互联系统集成商与网络服务商，全球光纤通信前三强，中国企业500强、中国民企百强。",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2027-01-02T11:04:09.039918+00:00",
+    "company_scope": "related",
+    "company_segment": "光纤光缆与材料",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "知识科普与深度洞察"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "光纤"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "19 2026-01 AI算力革命背后的技术博弈：空芯光纤成云巨头必争之地，供应短缺催生产业竞速",
+    "translation_status": "ready"
+  },
+  {
     "id": "5edb9220c3113e98",
     "source_id": "newphotonics",
     "source_name": "NewPhotonics",
@@ -14486,6 +14578,36 @@
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
     "title_zh": "光通信业务半年收入同增187%，实控人放解禁后累计套现超5亿元。",
+    "translation_status": "ready"
+  },
+  {
+    "id": "8af07a4da58f187f",
+    "source_id": "htgd",
+    "source_name": "亨通光电",
+    "source_type": "企业官方新闻中心",
+    "title": "20 2025-12 AI算力需求引爆“光纤荒”：全球光纤价格进入上涨周期",
+    "url": "https://www.htgd.com.cn/article/5784.html",
+    "published_at": "2025-12-20T00:00:00+00:00",
+    "summary": "亨通集团,是一家致力于中国光纤光网、智能电网、大数据物联网、新能源新材料、金融投资等领域的国家创新型企业，拥有全资及控股公司70余家（其中三家在境内外上市）,是全球光通信与能源互联系统集成商与网络服务商，全球光纤通信前三强，中国企业500强、中国民企百强。",
+    "tags": [
+      "AI算力"
+    ],
+    "collected_at": "2027-01-02T11:04:10.046309+00:00",
+    "company_scope": "related",
+    "company_segment": "光纤光缆与材料",
+    "content_type": "新闻资讯",
+    "accepted": true,
+    "columns": [
+      "最新资讯"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 40,
+    "matched_terms": [
+      "光纤"
+    ],
+    "selection_reason": "材料或器件主题同时具有互联应用背景",
+    "rules_version": "2026-11-03.3",
+    "title_zh": "20 2025-12 AI算力需求引爆“光纤荒”：全球光纤价格进入上涨周期",
     "translation_status": "ready"
   },
   {
