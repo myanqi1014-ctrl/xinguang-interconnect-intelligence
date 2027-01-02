@@ -358,6 +358,38 @@
     "translation_status": "ready"
   },
   {
+    "source_id": "bidcenter",
+    "title": "光模块采购项目",
+    "url": "https://www.bidcenter.com.cn/news-463252535-5.html",
+    "published_at": "2026-12-28T00:00:00+08:00",
+    "summary": "竞价结果列出 H3C 多模光模块的成交信息。",
+    "verification_note": "已核对采招网详情页原题、发布日期及采购内容。发布日期仅精确到日，零时为占位。",
+    "checked_at": "2027-01-02",
+    "deadline": "2026-12-28T10:21:36+08:00",
+    "id": "af204c7c89b364c6",
+    "source_name": "采招网·光模块/光通信",
+    "source_type": "招标采购",
+    "content_type": "招标采购",
+    "collected_at": "2027-01-02T04:12:42.454024+00:00",
+    "ingestion_method": "公开检索补充",
+    "title_zh": "光模块采购项目",
+    "accepted": true,
+    "columns": [
+      "招标采购"
+    ],
+    "priority": "常规跟踪",
+    "relevance_score": 48,
+    "matched_terms": [
+      "光模块"
+    ],
+    "selection_reason": "采购公告标题命中光通信或算力互联设备",
+    "rules_version": "2026-11-03.3",
+    "tender_stage": "招标/采购公告",
+    "procurement_level": "一般光通信采购",
+    "company_scope": "",
+    "translation_status": "ready"
+  },
+  {
     "id": "9427bb22b32113c5",
     "source_id": "c-fol",
     "source_name": "光纤在线 / C-FOL",
@@ -18067,7 +18099,7 @@
     ],
     "selection_reason": "标题命中核心互联主题",
     "rules_version": "2026-11-03.3",
-    "title_zh": "",
-    "translation_status": "pending"
+    "title_zh": "光通信器件短缺推高 1.6T 光收发器的成本",
+    "translation_status": "ready"
   }
 ]
