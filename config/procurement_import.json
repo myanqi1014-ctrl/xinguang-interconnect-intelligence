@@ -694,5 +694,43 @@
     "verification_note": "已核实采招网详情页标题、发布日期及相关采购内容。截止时间取自公告正文。",
     "checked_at": "2027-01-01",
     "deadline": "2027-01-05T17:00:00+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "光模块采购项目",
+    "url": "https://www.bidcenter.com.cn/news-463252535-5.html",
+    "published_at": "2026-12-28T00:00:00+08:00",
+    "summary": "竞价结果列出 H3C 多模光模块的成交信息。",
+    "verification_note": "已核对采招网详情页原题、发布日期及采购内容。发布日期仅精确到日，零时为占位。",
+    "checked_at": "2027-01-02",
+    "deadline": "2026-12-28T10:21:36+08:00"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "2026年中国联通辽阳市分公司政企客户维护及备品备件采购项目询比采购公告",
+    "url": "https://www.bidcenter.com.cn/news-463174797-5.html",
+    "published_at": "2026-12-31T13:07:15+08:00",
+    "summary": "询比采购物料包含光模块。",
+    "verification_note": "已核对采招网详情页原题、发布日期及采购内容。发布时间见正文。",
+    "checked_at": "2027-01-02"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "广西大学-竞价公告",
+    "url": "https://www.bidcenter.com.cn/news-462426801-5.html",
+    "published_at": "2026-12-28T00:00:00+08:00",
+    "summary": "竞价设备要求配备万兆单模光模块及含光模块的 OLT 接口板。",
+    "verification_note": "已核对采招网详情页原题、发布日期及采购内容。发布日期仅精确到日，零时为占位。",
+    "checked_at": "2027-01-02"
+  },
+  {
+    "source_id": "bidcenter",
+    "title": "采购5台三层交换机",
+    "url": "https://www.bidcenter.com.cn/news-462518029-5.html",
+    "published_at": "2026-12-28T00:00:00+08:00",
+    "summary": "采购 5 台三层交换机，每台要求配置 2 个千兆单模光模块。",
+    "verification_note": "已核对采招网详情页原题、发布日期及采购内容。发布日期仅精确到日，零时为占位。",
+    "checked_at": "2027-01-02",
+    "deadline": "2027-01-04T16:02:52+08:00"
   }
 ]
